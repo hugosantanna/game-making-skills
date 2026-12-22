@@ -1,0 +1,25 @@
+{
+  "shot": {
+    "id": "body-profile-right",
+    "group": "Body",
+    "guide": "Strict right-side profile. Nose and toes point screen right. Match neutral stance and head level.",
+    "references": [
+      "head-front",
+      "body-front",
+      "head-profile-right"
+    ]
+  },
+  "file": "images/body-profile-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "e5f4975325d5baab557ac6d7ec7925c392a86e30ff01cf91327f266dd77b8f76",
+  "prompt": "Use case: identity-preserve\nMake one highly realistic native high-resolution 3:4 vertical full-length reference photograph of Edda Vale, 49, lighthouse keeper. Image 1 defines identity. Image 2 defines full body shape, height, exact costume, scale, framing, neutral stance and the pale grey studio floor. Image 3 shows her exact right-side profile. Take image 2 around to a true 90 degree side view, photographed directly from the woman's RIGHT side. Full body, one subject. Keep her face matching image 3. She faces the right edge with her visible right ear, nose, toes and whole torso all in STRICT PROFILE facing screen RIGHT. Keep the silver streak at her right temple. Spine upright and neutral, feet together in projection, flat on floor, arm hangs to her side without reaching ahead. Retain the natural maturity of her build, exact hip length of the ochre canvas work jacket, weathering, narrow cuffs, pocket flap near the front side seam, teal scarf, straight dark navy work trousers and plain scuffed brown lace-up ankle boots with dark lug soles. No additions, no jewelry.\nExactly one view from crown to ground, same subject size in frame as image 2, small margin top and bottom. Long lens at waist height from a distance, neutral soft even lighting and restrained soft contact shadow. No diagrams, no faces toward camera, no cropped hair, no cropped footwear, no words or watermarks.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+    "head-profile-right": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38"
+  },
+  "note": "Shows heel block, toe lift and collar height. The arm obscures the waist seam. Use the front for pocket placement."
+}

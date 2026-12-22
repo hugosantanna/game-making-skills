@@ -1,0 +1,27 @@
+[
+  {
+    "id": "main-design",
+    "group": "Body",
+    "references": [],
+    "guide": "Neutral full-body design. Splay the front legs forward, the middle pair outward and the hind pair back. All six pads lie flat. Leave a sliver of ivory between the antenna tips and between neighboring legs. Show the leg roots and both tube bands.",
+    "framing": "Look down about 35 degrees from Rill's right side, turned slightly toward the face. The right legs and notched antenna are nearest the viewer. Keep the entire silhouette in frame, from both antenna tips to all six pads, against flat ivory paper. Face screen right. Allow a small clear margin on all sides."
+  },
+  {
+    "id": "walk-reach",
+    "group": "Motion",
+    "references": [
+      "main-design"
+    ],
+    "guide": "Use image 1 for Rill's design, proportions, materials, gear and camera. Show the same courier walking screen right. An instant before the next three feet land, the right front, left middle and right hind pads bear weight just behind their respective leg sockets. The left front, right middle and left hind legs reach forward, their pads hovering a paper thickness above the ground. Keep the thorax level over the planted triangle. Use a tight contact shadow beneath each loaded pad and a narrow gap beneath each reaching pad.",
+    "framing": "Look down about 35 degrees from Rill's right side, turned slightly toward the face. The right legs and notched antenna are nearest the viewer. Keep the entire silhouette in frame, from both antenna tips to all six pads, against flat ivory paper. Match image 1's scale and margins."
+  },
+  {
+    "id": "walk-pass",
+    "group": "Motion",
+    "references": [
+      "main-design"
+    ],
+    "guide": "Use image 1 for Rill's design, proportions, materials, gear and camera. Show the same courier walking screen right. After weight transfer, the left front, right middle and left hind pads lie flat under load. The right front, left middle and right hind legs fold and swing forward past their roots with each pad one pad-width above the ground. Keep the body level over the planted triangle. Show clear space under each lifted pad and between the right hind joint and the tube.",
+    "framing": "Look down about 35 degrees from Rill's right side, turned slightly toward the face. The right legs and notched antenna are nearest the viewer. Keep the entire silhouette in frame, from both antenna tips to all six pads, against flat ivory paper. Match image 1's scale and margins."
+  }
+]

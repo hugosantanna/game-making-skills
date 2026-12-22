@@ -1,0 +1,17 @@
+{
+  "shot": {
+    "id": "head-front",
+    "group": "Head",
+    "guide": "Front, neutral jaw, level eyes, straight gaze. Read both ears, hairline and chin.",
+    "references": []
+  },
+  "file": "images/head-front.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+  "prompt": "Use case: photorealistic-natural\nCreate a single native high-resolution vertical 3:4 reference photograph, head and the very tops of shoulders. Character for an original game. A fictional woman named Edda Vale, a 49-year-old lighthouse keeper, deep warm brown skin delicately freckled over the nose and cheeks, grey-green eyes, strong broad cheekbones, gently square chin, short dense dark coily curls with one distinct naturally silver streak at her anatomical RIGHT temple (viewer left in this frontal photo), short practical hair high above both ears. Natural brow asymmetry and crow's feet. An ochre waxed canvas jacket collar and a worn dark teal triangular kerchief low around the neck. No jewelry, no hat. An exceptionally believable human face with a curious, steady gaze and lived-in texture, small honest imperfections, no glamor retouching.\nA neutral modeling reference. Camera exactly level with her eyes at 0 degrees yaw, looking straight into the lens, both ears equally visible, relaxed closed lips, jaw at rest. Entire crown and chin in frame, 5% margin above curls. Neck visible. Very fine sharp pore, iris and hair detail from the face to both ears, long portrait lens perspective around 100 mm, diffuse even daylight wrapping from camera left with gentle fill, light cool grey seamless background, true colors. No beauty filter, dramatic shadows, cinematic grading, text, border, collage, second view, watermark, or labels.",
+  "source": null,
+  "inputs": {},
+  "note": "Use the eye spacing, chin and cheek planes here. Silver is on her right, at screen left. A few flyaways reach the top edge."
+}

@@ -8,3 +8,6 @@ Thumbs.db
 /output/
 /work/
 /dist/
+*.blend
+*.blend1
+*.zip

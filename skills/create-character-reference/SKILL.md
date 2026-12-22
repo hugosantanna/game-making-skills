@@ -1,0 +1,36 @@
+---
+name: create-character-reference
+description: Create consistent, high-resolution character reference images from a description or supplied design for game art, 3D modeling, rigging and animation. Use for turnarounds, multi-angle portraits, costume and anatomy studies, expression sheets, and action poses. Ask for visual style when missing. Use a modeling skill for mesh or rig edits.
+---
+
+# Create Character Reference
+
+Turn the user's character into a coordinated set of original images another artist or model can work from. A description after `$create-character-reference` is the brief. Work in the user's language. Keep the output separate from the skill installation.
+
+## Choose the style before generating anything
+
+- Use an explicit style from the request or an explicitly designated style reference. A request for a photo, photorealism or a real-person photograph selects **ultra-realistic**. A named medium or aesthetic such as ink wash, cel shading, sculpted clay or painted low-poly selects **artistic**. Preserve specific hybrids.
+- If missing, ask **“Would you like ultra-realistic photographs or a specific art style, such as watercolor, cel shading, or clay?”** Wait for the reply before generating, preparing prompts or writing a pack. Genre, game engine, subject, period, “cinematic”, high resolution and realistic movement alone do not choose the medium.
+- If the user says only “stylized” or “non-photorealistic”, ask which look they want. If the user delegates the choice, pick and state a concrete direction. If the character description is missing too, request both in the same message. Do not ask again once the direction is clear.
+
+## Design one character
+
+1. Extract fixed facts, user-supplied sources and any approved images. Inspect supplied images first. Identify each as identity, style, construction or pose guidance. Keep these roles distinct.
+2. Use the current model's visual imagination to fill genuine gaps. Connect occupation and movement to silhouette, construction, wear and expression. Choose a few distinctive, repeatable traits. Preserve the requested age, proportions, palette, equipment and any asymmetry. Record what is invented. For historical briefs distinguish documented evidence from interpretation.
+3. Create a fresh working folder. Follow [Pack workflow](references/pack-workflow.md) to prepare a brief and a shot list. Read [Directing the views](references/directing-views.md) when composing or reviewing the shots. Choose the requested scope. Without a narrower request, aim for the full modeling and movement set. Adapt it to the actual anatomy and use case.
+
+## Make the images
+
+Use the host's native image generator with image references. In Codex with Astra, use Astra to design and review, and the built-in image generator to make the pixels. No particular model name, cloud account, engine or project is required by the pack format.
+
+- Generate a neutral front portrait first, or use the supplied approved identity. For a creature or vehicle-like character, choose the view that defines its identity best. Review the result, record the visible constants and carry them into subsequent prompts.
+- Establish a full-body neutral anchor before costume details or action. Attach the actual identity and relevant outfit images on subsequent calls. Follow the shot list's reference links. Keep the original anchor in the chain even after many edits. Never swap identity by using only the last variant.
+- Request one native high-resolution, uncropped image per view. Use separate close-ups for small features. Preserve originals and report actual pixel sizes. Keep comparable framing and light within each series. A contact sheet is an optional index. Never present upscaling or a crop of a sheet as new detail.
+- Use the highest suitable native quality available. If generation or reference conditioning is unavailable, explain the limitation. Provide the brief, view plan and usable prompts as a clearly marked **plan**, and report what still needs generation. Respect explicit prompt-only requests. Do not silently switch to a paid API.
+- Show meaningful checkpoints as the set grows. If the user requests approval of the identity, wait at that point. Otherwise inspect and continue. When a view drifts, return to the accepted anchors and retry the specific defect. Keep rejected attempts separate. If a contradiction persists, label the limitation and its effect on modeling.
+
+## Hand off to the next artist
+
+Compare views side by side at full resolution. Check facial spacing, ear and nape silhouettes, sides of markings, garment seams, hands, load-bearing feet, props and contact points. For stylized designs check the shape language and proportions as closely as likeness. Separate neutral geometry guides from deformation examples.
+
+Deliver the actual images, offline review gallery, machine-readable manifest and short handoff. Include the exact prompts and reference lineage, visible discrepancies, scale assumptions and generator used. Validate files with the helper and review the images visually. Never claim calibrated cameras, measured hidden anatomy, a rig or motion capture from generated stills. Stop at the reference stage unless the user asks to go further.

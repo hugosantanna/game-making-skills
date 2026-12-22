@@ -1,15 +1,94 @@
 # Game Making Skills
 
-A collection of reusable skills for making games with AI assistants. Each skill lives in its own folder under `skills/` so you can take just the one you need.
+Reusable skills for taking a game character from an idea to production. Each skill lives in its own folder and works independently.
 
 ## Create Character Reference
 
-Turn a character description into consistent, high-resolution views for 3D modeling and animation. Start with the face, establish the silhouette, then study the details and movements that affect the rig.
+Give [the first skill](skills/create-character-reference/SKILL.md) a description. It designs one original character, generates separate high-resolution views and collects the accepted images in an offline gallery for artists and models. Use it before building a mesh or rig.
 
-```text
-$create-character-reference Edda Vale, a 49-year-old lighthouse keeper in a weathered ochre work jacket and teal neckerchief. Ultra-realistic photography.
+<p>
+  <img src="examples/edda-vale/images/head-front.png" width="24%" alt="Edda Vale, neutral portrait">
+  <img src="examples/edda-vale/images/head-profile-right.png" width="24%" alt="Edda's right profile with a silver streak at her temple">
+  <img src="examples/edda-vale/images/body-front.png" width="24%" alt="Standing front view in the ochre jacket">
+  <img src="examples/edda-vale/images/walk-contact.png" width="24%" alt="Side view of a heel strike">
+</p>
+
+[Explore the seven-view study](examples/edda-vale/HANDOFF.md) · [Read the exact prompts](examples/edda-vale/manifest.json) · [Try a stylized creature plan](examples/rill/README.md)
+
+## Get started
+
+[Download the repository ZIP](https://github.com/maulmota/game-making-skills/archive/refs/heads/main.zip) and extract it, or clone the public repository.
+
+```sh
+git clone https://github.com/maulmota/game-making-skills.git
+cd game-making-skills
 ```
 
-If the description leaves out the visual style, the skill will ask whether you want an ultra-realistic photograph or a specific art style. The character, setting and art direction are yours to choose.
+From the repository directory, run this with Python 3.10 or later.
 
-The first skill covers the reference stage. Modeling in Blender and animation are separate steps.
+```sh
+python install.py create-character-reference
+```
+
+The installer copies just this skill and the MIT license to `$CODEX_HOME/skills`, defaulting to `~/.codex/skills`. It refuses to overwrite a previous copy. Use `--dest PATH` for a different parent directory. To install manually, copy [the complete folder](skills/create-character-reference) and include [LICENSE](LICENSE) inside it.
+
+Start a fresh Codex session. Select Astra if available and use the skill name followed by your brief.
+
+```text
+$create-character-reference Edda Vale, a 49-year-old lighthouse keeper with a silver streak at her right temple. Ochre work jacket, teal kerchief. Ultra-realistic photography. Make the seven-view study.
+```
+
+```text
+$create-character-reference Rill, a six-legged marsh courier with a notch on the right antenna. Hand-cut watercolor paper collage. Plan the main design and two walking poses. Prompts only.
+```
+
+```text
+$create-character-reference A fantasy blacksmith who repairs clock towers in a flooded capital.
+```
+
+The last example prompts you to choose ultra-realistic photography or a specific artistic style. If you only say “stylized”, the skill asks which look you have in mind. You can supply images and identify what each should guide.
+
+## What you get
+
+| Starting point | Views | Useful for |
+| --- | ---: | --- |
+| Portrait | 5 | Front, both three-quarter angles and both profiles |
+| Study | 7 | Testing one identity across the face, body, hand and a step |
+| Full, the default | 27 | Modeling, clothing, expressions, foot contacts and joint movement |
+
+Ask for a different selection when you need one. The skill adapts these human starting points to the actual character. Each image uses the approved references for the details it needs. Close-ups are generated separately so a hand or eyelid gets its own image.
+
+Open [the example gallery](examples/edda-vale/index.html) **locally after downloading**. Pin a view, open another and drag at a shared zoom. The example includes seven native 1086 × 1448 PNGs. GitHub shows HTML source in the file viewer.
+
+- `HANDOFF.md` identifies the design choices and visible discrepancies.
+- `manifest.json` carries ordered image references, file hashes, actual dimensions and prompts for the next tool or model.
+- The optional [Blender helper](skills/create-character-reference/scripts/blender_board.py) packs the verified PNG originals into a standalone reference board. It was tested in Blender 5.3.
+
+The selected assistant directs and reviews the work. Image generation needs a host with image creation and image reference support. Without those tools the skill returns a labeled prompt plan. The local scripts make no network calls. Keep private references and generated packs out of public commits.
+
+The images are visual guides. A later modeling pass must reconcile differences between angles and test movement on a rig. This skill does not produce a playable mesh or measured motion data.
+
+## Try the example in Blender
+
+From the repository root with Blender on your path, choose a fresh output filename.
+
+```sh
+python skills/create-character-reference/scripts/reference_pack.py verify examples/edda-vale
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P skills/create-character-reference/scripts/blender_board.py -- examples/edda-vale/manifest.json Edda.blend
+```
+
+PNG packs work with the Python standard library. JPEG and WebP checking also needs Pillow. The [pack workflow](skills/create-character-reference/references/pack-workflow.md) covers custom views and source records. The [directing guide](skills/create-character-reference/references/directing-views.md) explains consistency checks.
+
+## Contribute
+
+Add each new skill under `skills/<skill-name>/` with its own `SKILL.md`. Include a short invocation, output expectations and a reproducible check. Keep examples outside the installable folder. Use `output/` or a separate workspace for local experiments.
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+To exercise gallery controls, run `python tests/check_gallery.py examples/edda-vale/index.html` in an environment with Playwright and Chromium. Set `CHROMIUM_BIN` if needed.
+
+## License
+
+The [MIT license](LICENSE) covers the skill instructions, documentation, prompt text and code. The example images are original AI-generated studies included for demonstration and are outside this license. The license does not grant rights to user-supplied references or other artwork.

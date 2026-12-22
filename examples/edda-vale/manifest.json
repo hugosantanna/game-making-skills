@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "brief": {
+    "name": "Edda Vale",
+    "description": "A 49-year-old lighthouse keeper in an ochre work jacket and teal kerchief. Her clothes show years of salt air and daily use.",
+    "style": {
+      "kind": "ultra-realistic",
+      "direction": "Natural studio photography with even daylight and a cool grey backdrop."
+    },
+    "identity": [
+      "Warm brown skin, freckles across cheeks and nose, grey-green eyes, short coiled black hair with silver at the right temple.",
+      "Hip-length ochre waxed jacket, four visible center snaps, two flap pockets and a deep teal kerchief.",
+      "Straight navy trousers and scuffed brown lace-up ankle boots with dark soles."
+    ],
+    "generator": "OpenAI built-in image generator. Original fictional study.",
+    "height_cm": null,
+    "assumptions": [
+      "The jacket back, sole construction and hand details are design choices. The portrait establishes the face, the standing front establishes clothing and width, and profiles suggest depth."
+    ],
+    "limitations": [
+      "The hair grazes the top of the front portrait. Use the profile to estimate crown volume. Freckles and folds vary between views.",
+      "The hands partly overlap the coat in profile. Use the detail for shape. Check the pose and contacts on a rig before animating."
+    ]
+  },
+  "views": [
+    {
+      "shot": {
+        "id": "head-front",
+        "group": "Head",
+        "guide": "Front, neutral jaw, level eyes, straight gaze. Read both ears, hairline and chin.",
+        "references": []
+      },
+      "file": "images/head-front.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+      "prompt": "Use case: photorealistic-natural\nCreate a single native high-resolution vertical 3:4 reference photograph, head and the very tops of shoulders. Character for an original game. A fictional woman named Edda Vale, a 49-year-old lighthouse keeper, deep warm brown skin delicately freckled over the nose and cheeks, grey-green eyes, strong broad cheekbones, gently square chin, short dense dark coily curls with one distinct naturally silver streak at her anatomical RIGHT temple (viewer left in this frontal photo), short practical hair high above both ears. Natural brow asymmetry and crow's feet. An ochre waxed canvas jacket collar and a worn dark teal triangular kerchief low around the neck. No jewelry, no hat. An exceptionally believable human face with a curious, steady gaze and lived-in texture, small honest imperfections, no glamor retouching.\nA neutral modeling reference. Camera exactly level with her eyes at 0 degrees yaw, looking straight into the lens, both ears equally visible, relaxed closed lips, jaw at rest. Entire crown and chin in frame, 5% margin above curls. Neck visible. Very fine sharp pore, iris and hair detail from the face to both ears, long portrait lens perspective around 100 mm, diffuse even daylight wrapping from camera left with gentle fill, light cool grey seamless background, true colors. No beauty filter, dramatic shadows, cinematic grading, text, border, collage, second view, watermark, or labels.",
+      "source": null,
+      "inputs": {},
+      "note": "Use the eye spacing, chin and cheek planes here. Silver is on her right, at screen left. A few flyaways reach the top edge."
+    },
+    {
+      "shot": {
+        "id": "body-front",
+        "group": "Body",
+        "guide": "Front, balanced low A stance, relaxed separate fingers, level hips and both soles flat.",
+        "references": [
+          "head-front"
+        ]
+      },
+      "file": "images/body-front.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+      "prompt": "Use case: identity-preserve\nImage 1 is the identity source. Make a new, single native high-resolution, 3:4 vertical, ultra-realistic full-length modeling photograph of the exact same fictional Edda Vale. Match the mature face, complexion, short coily curls, silver patch above her anatomical right ear (viewer left in front view), grey-green eyes, ochre waxed jacket and worn deep teal kerchief. She is a 49-year-old coastal lighthouse keeper. A practical athletic build, natural middle-aged proportions, roughly 7.5 heads tall. Develop her weathered ochre waxed canvas work jacket as hip length, with a simple center row of dark brass snaps, two large lower patch pockets with flaps, long sleeves and narrow cuffs, no insignia. Straight deep navy work trousers, brown leather lace-up ankle work boots with dark rubber soles. No tools, gloves or bag.\nStraight-on full-body reference stance, balanced and deliberately neutral low A pose. Spine straight, chin level, eyes to lens. BOTH arms held a little away from torso at about 25 degrees, elbows soft, hands empty and relaxed with individually readable fingers, no overlap with jacket. Feet hip-width apart with both soles resting flat. Crown and both complete boots in frame, small clear margins above and below. Camera level at navel height, straight upright verticals, long lens from a distance, virtually flat perspective. Plain continuous pale cool grey studio wall and floor, diffuse soft daylight, subtle contact shadows and real textile texture, face and boots equally in focus. One subject, one view. No text, borders, embellishments or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad"
+      },
+      "note": "Sets jacket length, snap count and boot spacing. The arms are close to the sides. Allow extra clearance when posing."
+    },
+    {
+      "shot": {
+        "id": "head-profile-right",
+        "group": "Head",
+        "guide": "Camera on the character's right. Nose points toward screen right. Strict 90 degree profile. One eye visible. Read brow, lips, jaw and back of skull.",
+        "references": [
+          "head-front"
+        ]
+      },
+      "file": "images/head-profile-right.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38",
+      "prompt": "Use case: identity-preserve\nImage 1 is the identity reference. Create one native high-resolution 3:4 vertical close-up reference photograph of the same Edda Vale in a strict 90 degree profile photographed from HER RIGHT side. She faces the RIGHT EDGE of the picture, nose pointing horizontally to screen right. We see her right cheek, ONE eye, her near right ear, and that one natural white-silver streak of curls directly ahead of and above the visible ear. The far eyebrow, eye and ear are completely hidden by the head. Absolute side-on view, chin level, eyes looking straight ahead to screen right, jaw relaxed, lips closed. She did not twist her neck, the whole camera has moved around her.\nPreserve this specific fictional 49-year-old woman's face, warm brown skin with subtle freckles, fine lines around her eye, strong cheekbones, softly squared chin, short dense tightly coiled black hair and grey-green eye. Same deep teal kerchief and ochre canvas jacket collar, no jewelry. Show the complete silhouette of the top and back of skull, ear, jaw and neck to the shoulder seam. Leave a small margin on all sides of the hair, including flyaways. Long portrait lens at eye height from a distance with bright soft even daylight, neutral pale cool grey backdrop just like the identity photo. Sharp natural texture, no retouching, no labels or diagrams, one photograph only.",
+      "source": null,
+      "inputs": {
+        "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad"
+      },
+      "note": "The near ear, temple streak and jaw are visible together. Use the forehead, nose and chin silhouette for depth."
+    },
+    {
+      "shot": {
+        "id": "body-profile-right",
+        "group": "Body",
+        "guide": "Strict right-side profile. Nose and toes point screen right. Match neutral stance and head level.",
+        "references": [
+          "head-front",
+          "body-front",
+          "head-profile-right"
+        ]
+      },
+      "file": "images/body-profile-right.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "e5f4975325d5baab557ac6d7ec7925c392a86e30ff01cf91327f266dd77b8f76",
+      "prompt": "Use case: identity-preserve\nMake one highly realistic native high-resolution 3:4 vertical full-length reference photograph of Edda Vale, 49, lighthouse keeper. Image 1 defines identity. Image 2 defines full body shape, height, exact costume, scale, framing, neutral stance and the pale grey studio floor. Image 3 shows her exact right-side profile. Take image 2 around to a true 90 degree side view, photographed directly from the woman's RIGHT side. Full body, one subject. Keep her face matching image 3. She faces the right edge with her visible right ear, nose, toes and whole torso all in STRICT PROFILE facing screen RIGHT. Keep the silver streak at her right temple. Spine upright and neutral, feet together in projection, flat on floor, arm hangs to her side without reaching ahead. Retain the natural maturity of her build, exact hip length of the ochre canvas work jacket, weathering, narrow cuffs, pocket flap near the front side seam, teal scarf, straight dark navy work trousers and plain scuffed brown lace-up ankle boots with dark lug soles. No additions, no jewelry.\nExactly one view from crown to ground, same subject size in frame as image 2, small margin top and bottom. Long lens at waist height from a distance, neutral soft even lighting and restrained soft contact shadow. No diagrams, no faces toward camera, no cropped hair, no cropped footwear, no words or watermarks.",
+      "source": null,
+      "inputs": {
+        "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+        "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+        "head-profile-right": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38"
+      },
+      "note": "Shows heel block, toe lift and collar height. The arm obscures the waist seam. Use the front for pocket placement."
+    },
+    {
+      "shot": {
+        "id": "body-back",
+        "group": "Body",
+        "guide": "Straight rear, same low A, same heel spacing. Show seams, fasteners and heel shapes.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/body-back.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "b90b4e67a3305c5b19dd63ed6209629ef0ecbe0fad5e567b6bedec8dbe02ad90",
+      "prompt": "Use case: identity-preserve\nCreate one native high-resolution vertical 3:4 photograph. Image 1 defines the person. Image 2 defines the exact design, body proportions, A stance and soft studio lighting. Move the camera to directly BEHIND this same woman, Edda Vale, 49-year-old lighthouse keeper. A 180-degree full length strict rear view from the back of the head to the heels. Only the back, no face in view, spine upright, shoulders level, looking directly away, arms held slightly off the body and fingers relaxed as before. Preserve the close curl pattern tapering naturally to her nape, her little isolated right-temple silver streak mostly hidden ahead of her RIGHT ear (screen right in this rear view). Preserve the ochre waxed work jacket, slightly crinkled, hem ending at hips, narrow stitched cuffs, teal kerchief just visible inside collar. Plausible plain back to the coat with one horizontal shoulder yoke seam and two shaping seams down towards hem. No pockets, snaps, symbols, hood or extra objects on the back. Straight navy work trousers and backs of the worn brown ankle boots, level heel blocks.\nUse the same framing and scale as image 2. Leave clear room above crown and below both heels. Feet hip width flat on the ground. Natural sharp details and real fabric grain. Waist-high long lens at a distance, pale cool gray studio floor and backdrop, gentle soft diffuse natural lighting. No text or decoration. One single full-length photograph.",
+      "source": null,
+      "inputs": {
+        "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+        "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103"
+      },
+      "note": "The back yoke and two shaping seams are proposed construction. Align the hem and heels with the front."
+    },
+    {
+      "shot": {
+        "id": "hand-back",
+        "group": "Detail",
+        "guide": "Back of relaxed anatomical right hand. Show individual fingers, thumb, nails, wrist and cuff.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/hand-back.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "57f056d58fb2087c463f3f00d7fee4d0c00cce03446fef72eeb1aed013d8683a",
+      "prompt": "Use case: identity-preserve\nA single new native high-resolution vertical 3:4 close-up photograph of the back of the anatomical RIGHT hand of Edda Vale, the 49-year-old lighthouse keeper. Image 1 is for the exact character skin tone and age, image 2 for the sleeves, cuff stitching, weathered cloth and hand proportions. This is one isolated anatomical modeling detail of the person still wearing her coat. No face, no torso or second hand. Her lower forearm enters vertically from TOP of the frame in the worn ochre canvas sleeve with a plain narrow stitched cuff unchanged from image 2. Match the tone and weathering of this waxed workwear with no added snaps or straps. Just below the cuff you see the complete right wrist and the whole back of the right hand down to every single fingertip, lightly separated in a relaxed open shape. Fingers point DOWN, nails toward lens, the right thumb appears on screen RIGHT, pinkie screen LEFT and middle finger reaches furthest down. All four fingers and one thumb anatomically correct. Hand is held nearly parallel to the film plane with a little gravity in the finger joints. Warm brown skin, visible fine tendon relief, slight veins, a few subtle sun freckles and realistic creases across the knuckles, short clean working nails, no polish or rings.\nShow the entire silhouette with enough margin around all five digits. Pale cool grey seamless studio background, daylight softbox, true color, crisp texture, no dramatic shadows. Natural documentary realism. No diagrams, text or watermarks.",
+      "source": null,
+      "inputs": {
+        "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+        "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103"
+      },
+      "note": "Back of right hand with five distinct digits. Thumb on screen right with fingers down. The close-up shows two cuff stitch lines."
+    },
+    {
+      "shot": {
+        "id": "walk-contact",
+        "group": "Motion",
+        "guide": "Side view walking screen right. Right heel just landing, left toe trailing, left arm forward. Show both contacts.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-profile-right"
+        ]
+      },
+      "file": "images/walk-contact.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "cb3a591b66182762b6863b99a5832fc78d4484479c7ff3812a6a17b2e3e79fb0",
+      "prompt": "Use case: identity-preserve\nCreate a new single high-resolution 3:4 portrait format full length photograph of Edda Vale in motion, for a realistic animation pose reference. Image 1 establishes her face, warm complexion, age 49, black short tightly coiled hair with a streak of silver over her right ear. Image 2 is the outfit authority. Image 3 is the exact side view, camera, profile of her face, and body to use. Show the same woman in the same grey seamless studio, strict side view from her RIGHT side. Her face is in profile looking screen RIGHT, grey green eye on the path ahead. She is walking at an ordinary purposeful pace toward the right edge. Freeze the instant of DOUBLE SUPPORT in a normal heel-to-toe walk.\nThe leg nearest the camera is her RIGHT leg, reaching forward with heel just touching down toward screen RIGHT, its toes slightly raised. The far left leg extends behind toward screen LEFT with its ball of the foot pressed on the floor and heel lifting, clearly visible flexible boot sole. Her near (right) arm swings BACK BEHIND her hip toward screen LEFT, her far (left) arm counter-swings FORWARD, just in front of the jacket toward screen RIGHT. Hands relaxed, fingers naturally curved. Arms and legs in opposition. A moderate stride, small natural counter-rotation in shoulders and pelvis. Calm expression and upright torso. No running. Physically convincing balance. No motion blur. Preserve her exact weathered ochre waxed jacket, pocket flap, teal kerchief, navy trousers and brown ankle work boots. Show fabric folding at the moving knee, hip and elbow. \nOne person only, full view from top of curls to both whole boots with room beyond toes. Soft contact shadows on a single level floor. Same long lens waist-high camera as image 3 and same even diffuse daylight, sharp focus. No text, watermark or diagrams.",
+      "source": null,
+      "inputs": {
+        "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+        "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+        "body-profile-right": "e5f4975325d5baab557ac6d7ec7925c392a86e30ff01cf91327f266dd77b8f76"
+      },
+      "note": "Right heel and trailing left forefoot meet the floor. Near arm swings back. Stride is long. Use the opposing limbs and elbow folds as pose cues only."
+    }
+  ],
+  "missing": []
+}

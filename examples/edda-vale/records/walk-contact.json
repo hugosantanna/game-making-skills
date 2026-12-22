@@ -1,0 +1,25 @@
+{
+  "shot": {
+    "id": "walk-contact",
+    "group": "Motion",
+    "guide": "Side view walking screen right. Right heel just landing, left toe trailing, left arm forward. Show both contacts.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-profile-right"
+    ]
+  },
+  "file": "images/walk-contact.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "cb3a591b66182762b6863b99a5832fc78d4484479c7ff3812a6a17b2e3e79fb0",
+  "prompt": "Use case: identity-preserve\nCreate a new single high-resolution 3:4 portrait format full length photograph of Edda Vale in motion, for a realistic animation pose reference. Image 1 establishes her face, warm complexion, age 49, black short tightly coiled hair with a streak of silver over her right ear. Image 2 is the outfit authority. Image 3 is the exact side view, camera, profile of her face, and body to use. Show the same woman in the same grey seamless studio, strict side view from her RIGHT side. Her face is in profile looking screen RIGHT, grey green eye on the path ahead. She is walking at an ordinary purposeful pace toward the right edge. Freeze the instant of DOUBLE SUPPORT in a normal heel-to-toe walk.\nThe leg nearest the camera is her RIGHT leg, reaching forward with heel just touching down toward screen RIGHT, its toes slightly raised. The far left leg extends behind toward screen LEFT with its ball of the foot pressed on the floor and heel lifting, clearly visible flexible boot sole. Her near (right) arm swings BACK BEHIND her hip toward screen LEFT, her far (left) arm counter-swings FORWARD, just in front of the jacket toward screen RIGHT. Hands relaxed, fingers naturally curved. Arms and legs in opposition. A moderate stride, small natural counter-rotation in shoulders and pelvis. Calm expression and upright torso. No running. Physically convincing balance. No motion blur. Preserve her exact weathered ochre waxed jacket, pocket flap, teal kerchief, navy trousers and brown ankle work boots. Show fabric folding at the moving knee, hip and elbow. \nOne person only, full view from top of curls to both whole boots with room beyond toes. Soft contact shadows on a single level floor. Same long lens waist-high camera as image 3 and same even diffuse daylight, sharp focus. No text, watermark or diagrams.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+    "body-profile-right": "e5f4975325d5baab557ac6d7ec7925c392a86e30ff01cf91327f266dd77b8f76"
+  },
+  "note": "Right heel and trailing left forefoot meet the floor. Near arm swings back. Stride is long. Use the opposing limbs and elbow folds as pose cues only."
+}

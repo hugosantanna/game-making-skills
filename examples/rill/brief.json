@@ -1,0 +1,25 @@
+{
+  "name": "Rill",
+  "description": "An adult six-legged marsh courier with an insect's low, quick walk.",
+  "style": {
+    "kind": "artistic",
+    "direction": "Hand-cut watercolor paper collage. Layer translucent pond-green washes over warm ivory paper, with dark indigo limbs and a small burnt-orange accent. Show scissors' edges, paper tooth and thin shadows at overlapping joints."
+  },
+  "identity": [
+    "Low, streamlined body with a wedge head, flat thorax and reed-shaped abdomen in a 1:2:2 length ratio",
+    "Two long, leaf-tipped antennae with exactly one torn V-shaped notch on the outer edge of Rill's anatomical right tip. The left tip is intact",
+    "Six legs in three pairs rooted on the thorax. Each leg has a short pivot piece, two long tapered segments and a flat, oval marsh pad. No arms or wings",
+    "One narrow burnt-orange waterproof dispatch tube tied down lengthwise on the abdomen by two reed bands, clear of the hind legs"
+  ],
+  "generator": "Pending. Prompt-only request.",
+  "height_cm": null,
+  "assumptions": [
+    "The body shapes and proportions, joint construction, marsh pads, palette, tube and fastening are proposed design choices.",
+    "The notch shape and position on the right antenna tip are proposed. Right always means Rill's own right.",
+    "An alternating tripod walk is proposed to show both sets of supporting feet, one forward reach and one mid-swing clearance pose."
+  ],
+  "limitations": [
+    "No images were generated or reviewed. The planned attachments refer to the main design once accepted.",
+    "Scale is relative. Two poses illustrate foot placement and clearance. Joint limits, timing and foot sliding require a rig test."
+  ]
+}

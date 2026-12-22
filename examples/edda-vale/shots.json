@@ -1,0 +1,62 @@
+[
+  {
+    "id": "head-front",
+    "group": "Head",
+    "guide": "Front, neutral jaw, level eyes, straight gaze. Read both ears, hairline and chin.",
+    "references": []
+  },
+  {
+    "id": "body-front",
+    "group": "Body",
+    "guide": "Front, balanced low A stance, relaxed separate fingers, level hips and both soles flat.",
+    "references": [
+      "head-front"
+    ]
+  },
+  {
+    "id": "head-profile-right",
+    "group": "Head",
+    "guide": "Camera on the character's right. Nose points toward screen right. Strict 90 degree profile. One eye visible. Read brow, lips, jaw and back of skull.",
+    "references": [
+      "head-front"
+    ]
+  },
+  {
+    "id": "body-profile-right",
+    "group": "Body",
+    "guide": "Strict right-side profile. Nose and toes point screen right. Match neutral stance and head level.",
+    "references": [
+      "head-front",
+      "body-front",
+      "head-profile-right"
+    ]
+  },
+  {
+    "id": "body-back",
+    "group": "Body",
+    "guide": "Straight rear, same low A, same heel spacing. Show seams, fasteners and heel shapes.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  {
+    "id": "hand-back",
+    "group": "Detail",
+    "guide": "Back of relaxed anatomical right hand. Show individual fingers, thumb, nails, wrist and cuff.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  {
+    "id": "walk-contact",
+    "group": "Motion",
+    "guide": "Side view walking screen right. Right heel just landing, left toe trailing, left arm forward. Show both contacts.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-profile-right"
+    ]
+  }
+]

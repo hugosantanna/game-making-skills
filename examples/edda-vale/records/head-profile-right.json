@@ -1,0 +1,21 @@
+{
+  "shot": {
+    "id": "head-profile-right",
+    "group": "Head",
+    "guide": "Camera on the character's right. Nose points toward screen right. Strict 90 degree profile. One eye visible. Read brow, lips, jaw and back of skull.",
+    "references": [
+      "head-front"
+    ]
+  },
+  "file": "images/head-profile-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38",
+  "prompt": "Use case: identity-preserve\nImage 1 is the identity reference. Create one native high-resolution 3:4 vertical close-up reference photograph of the same Edda Vale in a strict 90 degree profile photographed from HER RIGHT side. She faces the RIGHT EDGE of the picture, nose pointing horizontally to screen right. We see her right cheek, ONE eye, her near right ear, and that one natural white-silver streak of curls directly ahead of and above the visible ear. The far eyebrow, eye and ear are completely hidden by the head. Absolute side-on view, chin level, eyes looking straight ahead to screen right, jaw relaxed, lips closed. She did not twist her neck, the whole camera has moved around her.\nPreserve this specific fictional 49-year-old woman's face, warm brown skin with subtle freckles, fine lines around her eye, strong cheekbones, softly squared chin, short dense tightly coiled black hair and grey-green eye. Same deep teal kerchief and ochre canvas jacket collar, no jewelry. Show the complete silhouette of the top and back of skull, ear, jaw and neck to the shoulder seam. Leave a small margin on all sides of the hair, including flyaways. Long portrait lens at eye height from a distance with bright soft even daylight, neutral pale cool grey backdrop just like the identity photo. Sharp natural texture, no retouching, no labels or diagrams, one photograph only.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad"
+  },
+  "note": "The near ear, temple streak and jaw are visible together. Use the forehead, nose and chin silhouette for depth."
+}

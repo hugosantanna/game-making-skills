@@ -1,0 +1,21 @@
+{
+  "shot": {
+    "id": "body-front",
+    "group": "Body",
+    "guide": "Front, balanced low A stance, relaxed separate fingers, level hips and both soles flat.",
+    "references": [
+      "head-front"
+    ]
+  },
+  "file": "images/body-front.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+  "prompt": "Use case: identity-preserve\nImage 1 is the identity source. Make a new, single native high-resolution, 3:4 vertical, ultra-realistic full-length modeling photograph of the exact same fictional Edda Vale. Match the mature face, complexion, short coily curls, silver patch above her anatomical right ear (viewer left in front view), grey-green eyes, ochre waxed jacket and worn deep teal kerchief. She is a 49-year-old coastal lighthouse keeper. A practical athletic build, natural middle-aged proportions, roughly 7.5 heads tall. Develop her weathered ochre waxed canvas work jacket as hip length, with a simple center row of dark brass snaps, two large lower patch pockets with flaps, long sleeves and narrow cuffs, no insignia. Straight deep navy work trousers, brown leather lace-up ankle work boots with dark rubber soles. No tools, gloves or bag.\nStraight-on full-body reference stance, balanced and deliberately neutral low A pose. Spine straight, chin level, eyes to lens. BOTH arms held a little away from torso at about 25 degrees, elbows soft, hands empty and relaxed with individually readable fingers, no overlap with jacket. Feet hip-width apart with both soles resting flat. Crown and both complete boots in frame, small clear margins above and below. Camera level at navel height, straight upright verticals, long lens from a distance, virtually flat perspective. Plain continuous pale cool grey studio wall and floor, diffuse soft daylight, subtle contact shadows and real textile texture, face and boots equally in focus. One subject, one view. No text, borders, embellishments or watermark.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad"
+  },
+  "note": "Sets jacket length, snap count and boot spacing. The arms are close to the sides. Allow extra clearance when posing."
+}

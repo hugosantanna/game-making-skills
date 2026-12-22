@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "hand-back",
+    "group": "Detail",
+    "guide": "Back of relaxed anatomical right hand. Show individual fingers, thumb, nails, wrist and cuff.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  "file": "images/hand-back.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "57f056d58fb2087c463f3f00d7fee4d0c00cce03446fef72eeb1aed013d8683a",
+  "prompt": "Use case: identity-preserve\nA single new native high-resolution vertical 3:4 close-up photograph of the back of the anatomical RIGHT hand of Edda Vale, the 49-year-old lighthouse keeper. Image 1 is for the exact character skin tone and age, image 2 for the sleeves, cuff stitching, weathered cloth and hand proportions. This is one isolated anatomical modeling detail of the person still wearing her coat. No face, no torso or second hand. Her lower forearm enters vertically from TOP of the frame in the worn ochre canvas sleeve with a plain narrow stitched cuff unchanged from image 2. Match the tone and weathering of this waxed workwear with no added snaps or straps. Just below the cuff you see the complete right wrist and the whole back of the right hand down to every single fingertip, lightly separated in a relaxed open shape. Fingers point DOWN, nails toward lens, the right thumb appears on screen RIGHT, pinkie screen LEFT and middle finger reaches furthest down. All four fingers and one thumb anatomically correct. Hand is held nearly parallel to the film plane with a little gravity in the finger joints. Warm brown skin, visible fine tendon relief, slight veins, a few subtle sun freckles and realistic creases across the knuckles, short clean working nails, no polish or rings.\nShow the entire silhouette with enough margin around all five digits. Pale cool grey seamless studio background, daylight softbox, true color, crisp texture, no dramatic shadows. Natural documentary realism. No diagrams, text or watermarks.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103"
+  },
+  "note": "Back of right hand with five distinct digits. Thumb on screen right with fingers down. The close-up shows two cuff stitch lines."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Edda Vale",
+  "description": "A 49-year-old lighthouse keeper in an ochre work jacket and teal kerchief. Her clothes show years of salt air and daily use.",
+  "style": {
+    "kind": "ultra-realistic",
+    "direction": "Natural studio photography with even daylight and a cool grey backdrop."
+  },
+  "identity": [
+    "Warm brown skin, freckles across cheeks and nose, grey-green eyes, short coiled black hair with silver at the right temple.",
+    "Hip-length ochre waxed jacket, four visible center snaps, two flap pockets and a deep teal kerchief.",
+    "Straight navy trousers and scuffed brown lace-up ankle boots with dark soles."
+  ],
+  "generator": "OpenAI built-in image generator. Original fictional study.",
+  "height_cm": null,
+  "assumptions": [
+    "The jacket back, sole construction and hand details are design choices. The portrait establishes the face, the standing front establishes clothing and width, and profiles suggest depth."
+  ],
+  "limitations": [
+    "The hair grazes the top of the front portrait. Use the profile to estimate crown volume. Freckles and folds vary between views.",
+    "The hands partly overlap the coat in profile. Use the detail for shape. Check the pose and contacts on a rig before animating."
+  ]
+}

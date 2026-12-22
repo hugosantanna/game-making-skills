@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "body-back",
+    "group": "Body",
+    "guide": "Straight rear, same low A, same heel spacing. Show seams, fasteners and heel shapes.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  "file": "images/body-back.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "b90b4e67a3305c5b19dd63ed6209629ef0ecbe0fad5e567b6bedec8dbe02ad90",
+  "prompt": "Use case: identity-preserve\nCreate one native high-resolution vertical 3:4 photograph. Image 1 defines the person. Image 2 defines the exact design, body proportions, A stance and soft studio lighting. Move the camera to directly BEHIND this same woman, Edda Vale, 49-year-old lighthouse keeper. A 180-degree full length strict rear view from the back of the head to the heels. Only the back, no face in view, spine upright, shoulders level, looking directly away, arms held slightly off the body and fingers relaxed as before. Preserve the close curl pattern tapering naturally to her nape, her little isolated right-temple silver streak mostly hidden ahead of her RIGHT ear (screen right in this rear view). Preserve the ochre waxed work jacket, slightly crinkled, hem ending at hips, narrow stitched cuffs, teal kerchief just visible inside collar. Plausible plain back to the coat with one horizontal shoulder yoke seam and two shaping seams down towards hem. No pockets, snaps, symbols, hood or extra objects on the back. Straight navy work trousers and backs of the worn brown ankle boots, level heel blocks.\nUse the same framing and scale as image 2. Leave clear room above crown and below both heels. Feet hip width flat on the ground. Natural sharp details and real fabric grain. Waist-high long lens at a distance, pale cool gray studio floor and backdrop, gentle soft diffuse natural lighting. No text or decoration. One single full-length photograph.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103"
+  },
+  "note": "The back yoke and two shaping seams are proposed construction. Align the hem and heels with the front."
+}
