@@ -28,8 +28,10 @@ h1{font:normal clamp(48px,6vw,96px)/1.05 Georgia,serif;letter-spacing:-.045em;ma
 .intro small{display:block;color:var(--muted);margin-top:9px}
 .bar{margin:0 0 22px;border-top:1px solid var(--line);padding-top:20px}
 nav{gap:6px}
-nav button,dialog button{font-size:14px;border:1px solid var(--line);background:none;border-radius:24px;padding:7px 16px}
+nav button,dialog button,#orbit{font-size:14px;border:1px solid var(--line);background:none;border-radius:24px;padding:7px 16px}
 nav button[aria-pressed=true],nav button:hover{color:white;background:var(--teal);border-color:var(--teal)}
+#orbit{background:var(--teal);border-color:var(--teal);color:white;white-space:nowrap}
+#orbit:hover{background:var(--ink)}
 #hint{font-size:14px;color:var(--muted)}
 #board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(12px,1.5vw,28px)}
 article:not([hidden]){display:flex;flex-direction:column}
@@ -39,6 +41,7 @@ article.selected .photo{box-shadow:0 0 0 3px var(--gold)}
 .caption{flex:1;display:flex;flex-direction:column;padding:16px 0 0}
 .caption span{color:var(--gold);font-size:11px}
 h2{font:normal clamp(22px,2vw,32px)/1.2 Georgia,serif;margin:5px 0 8px;letter-spacing:-.02em}
+.caption small{display:block;color:var(--teal);font:13px ui-monospace,monospace;margin-bottom:9px}
 .caption p{font-size:14px;color:var(--muted);margin-bottom:14px}
 .pin{padding:10px 0 0;background:none;border:0;border-top:1px solid var(--line);text-align:left;color:var(--teal);font-size:14px;font-weight:600;margin-top:auto}
 .pin:before{content:"+ ";font:18px monospace}
@@ -73,42 +76,144 @@ figcaption a{display:inline-block;color:white;margin-right:10px;font-weight:600}
 <main>
 <header>
 <strong><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2H2v8M18 2h8v8M10 26H2v-8M18 26h8v-8"/><circle cx="14" cy="14" r="7"/><path d="M7 14h14M14 7v14"/></svg>Character reference</strong>
-<div class="links"><a href="HANDOFF.md">Artist notes</a><a href="manifest.json">Manifest</a></div>
+<div class="links"><button id="orbit" hidden>Compare angles</button><a href="HANDOFF.md">Artist notes</a><a href="manifest.json">Manifest</a></div>
 </header>
 <div class="intro">
-<div><div class="eyebrow">7 views &nbsp;·&nbsp; Complete</div><h1>Edda Vale</h1></div>
+<div><div class="eyebrow">24 views &nbsp;·&nbsp; Complete</div><h1>Edda Vale</h1></div>
 <div><p>A 49-year-old lighthouse keeper in an ochre work jacket and teal kerchief. Her clothes show years of salt air and daily use.</p><small>Natural studio photography with even daylight and a cool grey backdrop.</small></div>
 </div>
 <div class="bar"><nav aria-label="View group"></nav><span id="hint" role="status">Open an image at full resolution.</span></div>
-<section id="board" aria-label="Reference images"><article data-group="Head" id="head-front">
+<section id="board" aria-label="Reference images"><article data-group="Head" id="head-front" data-azimuth="0">
 <a class="photo" href="images/head-front.png" aria-label="Inspect Head front">
 <img src="images/head-front.png" alt="Head front" loading="lazy" width="1086" height="1448"></a>
 <div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
-<h2>Head front</h2><p>Use the eye spacing, chin and cheek planes here. Silver is on her right, at screen left. A few flyaways reach the top edge.</p>
+<h2>Head front</h2><small title="Target direction, not a measured camera">Az +0° · El +0°</small><p>Use the eye spacing, chin and cheek planes here. Silver is on her right, at screen left. A few flyaways reach the top edge.</p>
 <button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
-<article data-group="Body" id="body-front">
-<a class="photo" href="images/body-front.png" aria-label="Inspect Body front">
-<img src="images/body-front.png" alt="Body front" loading="lazy" width="1086" height="1448"></a>
-<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
-<h2>Body front</h2><p>Sets jacket length, snap count and boot spacing. The arms are close to the sides. Allow extra clearance when posing.</p>
+<article data-group="Head" id="head-three-quarter-right" data-azimuth="45">
+<a class="photo" href="images/head-three-quarter-right.png" aria-label="Inspect Head three quarter right">
+<img src="images/head-three-quarter-right.png" alt="Head three quarter right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head three quarter right</h2><small title="Target direction, not a measured camera">Az +45° · El +0°</small><p>Shows the near cheek plane and silver patch. The eyes track toward the camera. Follow the neutral front for gaze.</p>
 <button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
-<article data-group="Head" id="head-profile-right">
+<article data-group="Head" id="head-profile-right" data-azimuth="90">
 <a class="photo" href="images/head-profile-right.png" aria-label="Inspect Head profile right">
 <img src="images/head-profile-right.png" alt="Head profile right" loading="lazy" width="1086" height="1448"></a>
 <div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
-<h2>Head profile right</h2><p>The near ear, temple streak and jaw are visible together. Use the forehead, nose and chin silhouette for depth.</p>
+<h2>Head profile right</h2><small title="Target direction, not a measured camera">Az +90° · El +0°</small><p>The near ear, temple streak and jaw are visible together. Use the forehead, nose and chin silhouette for depth.</p>
 <button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
-<article data-group="Body" id="body-profile-right">
+<article data-group="Head" id="head-rear-right" data-azimuth="135">
+<a class="photo" href="images/head-rear-right.png" aria-label="Inspect Head rear right">
+<img src="images/head-rear-right.png" alt="Head rear right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head rear right</h2><small title="Target direction, not a measured camera">Az +135° · El +0°</small><p>Right ear, angle of the jaw and hair behind the ear. The streak peeks out in front of the ear.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-back" data-azimuth="180">
+<a class="photo" href="images/head-back.png" aria-label="Inspect Head back">
+<img src="images/head-back.png" alt="Head back" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head back</h2><small title="Target direction, not a measured camera">Az +180° · El +0°</small><p>Both ears frame the tapered nape. Use this collar height and the two profiles to shape the back of the head.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-rear-left" data-azimuth="225">
+<a class="photo" href="images/head-rear-left.png" aria-label="Inspect Head rear left">
+<img src="images/head-rear-left.png" alt="Head rear left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head rear left</h2><small title="Target direction, not a measured camera">Az -135° · El +0°</small><p>Left ear and cheek silhouette meet the jaw and nape. Keep this temple dark.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-profile-left" data-azimuth="270">
+<a class="photo" href="images/head-profile-left.png" aria-label="Inspect Head profile left">
+<img src="images/head-profile-left.png" alt="Head profile left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head profile left</h2><small title="Target direction, not a measured camera">Az -90° · El +0°</small><p>Left ear and jaw read cleanly. This temple is dark. Compare the two profiles for depth, with the front governing facial width.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-three-quarter-left" data-azimuth="315">
+<a class="photo" href="images/head-three-quarter-left.png" aria-label="Inspect Head three quarter left">
+<img src="images/head-three-quarter-left.png" alt="Head three quarter left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head three quarter left</h2><small title="Target direction, not a measured camera">Az -45° · El +0°</small><p>Check the left eye socket and cheek projection. Only a sliver of silver is visible on the far side.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-high">
+<a class="photo" href="images/head-high.png" aria-label="Inspect Head high">
+<img src="images/head-high.png" alt="Head high" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head high</h2><small title="Target direction, not a measured camera">Az +0° · El +35°</small><p>Top of the brow and hairline from above. Some chin tuck may contribute to this projection. Align the eyes using the neutral front.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-low">
+<a class="photo" href="images/head-low.png" aria-label="Inspect Head low">
+<img src="images/head-low.png" alt="Head low" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head low</h2><small title="Target direction, not a measured camera">Az +0° · El -25°</small><p>Shows the underside of the nose, lower lip and chin. Verify the neck angle against both profiles.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-crown">
+<a class="photo" href="images/head-crown.png" aria-label="Inspect Head crown">
+<img src="images/head-crown.png" alt="Head crown" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head crown</h2><small title="Target direction, not a measured camera">Az +0° · El +90°</small><p>Forehead at the bottom, silver on the lower left. Use this for the footprint of the curls, not scalp measurements.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-front" data-azimuth="0">
+<a class="photo" href="images/body-front.png" aria-label="Inspect Body front">
+<img src="images/body-front.png" alt="Body front" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body front</h2><small title="Target direction, not a measured camera">Az +0° · El +0°</small><p>Sets jacket length, snap count and boot spacing. The arms are close to the sides. Allow extra clearance when posing.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-three-quarter-right" data-azimuth="45">
+<a class="photo" href="images/body-three-quarter-right.png" aria-label="Inspect Body three quarter right">
+<img src="images/body-three-quarter-right.png" alt="Body three quarter right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body three quarter right</h2><small title="Target direction, not a measured camera">Az +45° · El +0°</small><p>Near shoulder and pocket show the depth of the coat. The front panel keeps four snaps and the stripe is above the right ear.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-profile-right" data-azimuth="90">
 <a class="photo" href="images/body-profile-right.png" aria-label="Inspect Body profile right">
 <img src="images/body-profile-right.png" alt="Body profile right" loading="lazy" width="1086" height="1448"></a>
 <div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
-<h2>Body profile right</h2><p>Shows heel block, toe lift and collar height. The arm obscures the waist seam. Use the front for pocket placement.</p>
+<h2>Body profile right</h2><small title="Target direction, not a measured camera">Az +90° · El +0°</small><p>Shows heel block, toe lift and collar height. The arm obscures the waist seam. Use the front for pocket placement.</p>
 <button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
-<article data-group="Body" id="body-back">
+<article data-group="Body" id="body-rear-right" data-azimuth="135">
+<a class="photo" href="images/body-rear-right.png" aria-label="Inspect Body rear right">
+<img src="images/body-rear-right.png" alt="Body rear right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body rear right</h2><small title="Target direction, not a measured camera">Az +135° · El +0°</small><p>The sleeve clears the right shaping seam. Follow the horizontal yoke into the armhole. The boots show the side of the near heel.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-back" data-azimuth="180">
 <a class="photo" href="images/body-back.png" aria-label="Inspect Body back">
 <img src="images/body-back.png" alt="Body back" loading="lazy" width="1086" height="1448"></a>
 <div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
-<h2>Body back</h2><p>The back yoke and two shaping seams are proposed construction. Align the hem and heels with the front.</p>
+<h2>Body back</h2><small title="Target direction, not a measured camera">Az +180° · El +0°</small><p>The back yoke and two shaping seams are proposed construction. Align the hem and heels with the front.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-rear-left" data-azimuth="225">
+<a class="photo" href="images/body-rear-left.png" aria-label="Inspect Body rear left">
+<img src="images/body-rear-left.png" alt="Body rear left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body rear left</h2><small title="Target direction, not a measured camera">Az -135° · El +0°</small><p>Shows the other seam, sleeve and back of the boot. Use the straight back to set the seam distance.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-profile-left" data-azimuth="270">
+<a class="photo" href="images/body-profile-left.png" aria-label="Inspect Body profile left">
+<img src="images/body-profile-left.png" alt="Body profile left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body profile left</h2><small title="Target direction, not a measured camera">Az -90° · El +0°</small><p>Use the opposite profiles to compare torso depth and sleeve drape. The boots overlap in projection and the left temple is dark.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-three-quarter-left" data-azimuth="315">
+<a class="photo" href="images/body-three-quarter-left.png" aria-label="Inspect Body three quarter left">
+<img src="images/body-three-quarter-left.png" alt="Body three quarter left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body three quarter left</h2><small title="Target direction, not a measured camera">Az -45° · El +0°</small><p>Shows the far pocket turning around the torso. The fingers and eye direction differ slightly from the neutral front.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-high">
+<a class="photo" href="images/body-high.png" aria-label="Inspect Body high">
+<img src="images/body-high.png" alt="Body high" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body high</h2><small title="Target direction, not a measured camera">Az +0° · El +25°</small><p>Shows shoulder planes, collar opening and laces. Perspective shortens the legs and the eyes track upward. Use the level front and profiles for scale.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-low">
+<a class="photo" href="images/body-low.png" aria-label="Inspect Body low">
+<img src="images/body-low.png" alt="Body low" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body low</h2><small title="Target direction, not a measured camera">Az +0° · El -10°</small><p>Low frontal check of the jaw, cuff openings and boot contact. The camera tilt and head pitch are approximate.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-back-high">
+<a class="photo" href="images/body-back-high.png" aria-label="Inspect Body back high">
+<img src="images/body-back-high.png" alt="Body back high" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body back high</h2><small title="Target direction, not a measured camera">Az +180° · El +25°</small><p>Shows the roll of the back collar, upper yoke and shoulder slope. Keep the hem length from the level rear view.</p>
 <button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
 <article data-group="Detail" id="hand-back">
 <a class="photo" href="images/hand-back.png" aria-label="Inspect Hand back">
@@ -122,7 +227,7 @@ figcaption a{display:inline-block;color:white;margin-right:10px;font-weight:600}
 <div class="caption"><span>Motion &nbsp; / &nbsp; 1086 × 1448</span>
 <h2>Walk contact</h2><p>Right heel and trailing left forefoot meet the floor. Near arm swings back. Stride is long. Use the opposing limbs and elbow folds as pose cues only.</p>
 <button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article></section>
-<aside><h2>Before modeling</h2><p>Height is unknown. Work in relative proportions until a scale is chosen.</p><ul><li>The hair grazes the top of the front portrait. Use the profile to estimate crown volume. Freckles and folds vary between views.</li><li>The hands partly overlap the coat in profile. Use the detail for shape. Check the pose and contacts on a rig before animating.</li></ul></aside>
+<aside><h2>Before modeling</h2><p>Height is unknown. Work in relative proportions until a scale is chosen.</p><ul><li>The hair grazes the top of the front portrait. Use the profile to estimate crown volume. Freckles and folds vary between views.</li><li>The hands partly overlap the coat in profile. Use the detail for shape. Check the pose and contacts on a rig before animating.</li><li>Azimuth and elevation are requested targets. Camera tracking, slight head tilts and hand positions vary. Check the profile silhouettes before fitting any close-up.</li><li>Hair hides the true skull shape. The visible seam lines and jacket volume guide the costume, not the concealed anatomy.</li></ul></aside>
 <footer><span>Character reference &nbsp; / &nbsp; Edda Vale</span><a href="#board">Back to views ↑</a></footer>
 </main>
 <dialog aria-label="Image comparison">
@@ -207,11 +312,13 @@ function pane(t) {
   frame.onpointercancel = () => { drag = null; };
   const caption = document.createElement("figcaption"), a = document.createElement("a");
   a.href = img.src; a.textContent = title(t) + " ↗"; a.target = "_blank"; a.rel = "noopener";
-  caption.append(a, t.querySelector("p").textContent);
+  const angles = t.querySelector("small");
+  caption.append(a, angles ? angles.textContent + " · " : "", t.querySelector("p").textContent);
   figure.append(frame, caption);
   return figure;
 }
 function show(t) {
+  turn = null;
   current = t;
   if (t === pinned) {
     pinned = null;
@@ -224,11 +331,37 @@ function show(t) {
   if (!dialog.open) { setZoom(1); dialog.showModal(); }
   transform();
 }
+const pairs = [];
+const seen = new Set();
+for (const head of tiles.filter(t => t.dataset.group === "Head" && t.hasAttribute("data-azimuth"))) {
+  const az = head.dataset.azimuth;
+  const body = tiles.find(t => t.dataset.group === "Body" && t.dataset.azimuth === az);
+  if (body && !seen.has(az)) {
+    pairs.push({head, body, az: Number(az)});
+    seen.add(az);
+  }
+}
+let turn = null;
+function showAngle(index) {
+  turn = (index + pairs.length) % pairs.length;
+  const {head, body, az} = pairs[turn];
+  pair.replaceChildren(pane(head), pane(body));
+  $("#position").textContent = (az > 180 ? az - 360 : az) + "°  ·  " + (turn + 1) + " / " + pairs.length;
+  $("#prev").disabled = $("#next").disabled = false;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
 function move(step) {
+  if (turn !== null) { showAngle(turn + step); return; }
   const set = visible();
   if (set.length) show(set[(set.indexOf(current) + step + set.length) % set.length]);
 }
 if (typeof dialog.showModal === "function") {
+  if (pairs.length > 1) {
+    $("#orbit").hidden = false;
+    $("#orbit").onclick = () => showAngle(0);
+    dialog.onclose = () => { turn = null; };
+  }
   for (const t of tiles) {
     t.querySelector(".photo").onclick = e => {
       if (!e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); show(t); }

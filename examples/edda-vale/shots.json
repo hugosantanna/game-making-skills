@@ -3,7 +3,11 @@
     "id": "head-front",
     "group": "Head",
     "guide": "Front, neutral jaw, level eyes, straight gaze. Read both ears, hairline and chin.",
-    "references": []
+    "references": [],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
   },
   {
     "id": "body-front",
@@ -11,15 +15,62 @@
     "guide": "Front, balanced low A stance, relaxed separate fingers, level hips and both soles flat.",
     "references": [
       "head-front"
-    ]
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
   },
   {
     "id": "head-profile-right",
     "group": "Head",
-    "guide": "Camera on the character's right. Nose points toward screen right. Strict 90 degree profile. One eye visible. Read brow, lips, jaw and back of skull.",
+    "guide": "Camera on the character's right. Nose points toward screen right. Strict profile. One eye visible. Read brow, lips, jaw and back of skull. Do not mirror markings.",
     "references": [
       "head-front"
-    ]
+    ],
+    "target": {
+      "azimuth_deg": 90,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "head-three-quarter-right",
+    "group": "Head",
+    "guide": "Camera on the character's right. Nose points toward screen right. Halfway between front and profile. Keep both eyes visible. Show cheek projection.",
+    "references": [
+      "head-front",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 45,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "head-profile-left",
+    "group": "Head",
+    "guide": "Camera on the character's left. Nose points toward screen left. Strict profile. One eye visible. Read brow, lips, jaw and back of skull. Do not mirror markings.",
+    "references": [
+      "head-front",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": -90,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "head-three-quarter-left",
+    "group": "Head",
+    "guide": "Camera on the character's left. Nose points toward screen left. Halfway between front and profile. Keep both eyes visible. Show cheek projection.",
+    "references": [
+      "head-front",
+      "head-profile-left"
+    ],
+    "target": {
+      "azimuth_deg": -45,
+      "elevation_deg": 0
+    }
   },
   {
     "id": "body-profile-right",
@@ -29,7 +80,25 @@
       "head-front",
       "body-front",
       "head-profile-right"
-    ]
+    ],
+    "target": {
+      "azimuth_deg": 90,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "body-profile-left",
+    "group": "Body",
+    "guide": "Strict left-side profile. Nose and toes point screen left. Match neutral stance and head level.",
+    "references": [
+      "head-front",
+      "body-front",
+      "head-profile-left"
+    ],
+    "target": {
+      "azimuth_deg": -90,
+      "elevation_deg": 0
+    }
   },
   {
     "id": "body-back",
@@ -38,7 +107,201 @@
     "references": [
       "head-front",
       "body-front"
-    ]
+    ],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "head-back",
+    "group": "Head",
+    "guide": "Rear. Show ear height, hair mass, nape and collar. Keep the face hidden.",
+    "references": [
+      "head-front",
+      "body-back",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "head-rear-right",
+    "group": "Head",
+    "guide": "Rear three-quarter from the right. Halfway from profile to back. Show near ear, back of jaw and nape.",
+    "references": [
+      "head-front",
+      "head-profile-right",
+      "head-back"
+    ],
+    "target": {
+      "azimuth_deg": 135,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "body-three-quarter-right",
+    "group": "Body",
+    "guide": "Front three-quarter from the right. Nose and toes point screen right. Show depth and layer overlap.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-profile-right",
+      "head-three-quarter-right"
+    ],
+    "target": {
+      "azimuth_deg": 45,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "body-rear-right",
+    "group": "Body",
+    "guide": "Rear three-quarter from the right. Show back construction, near shoulder, side seam and heel.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-back",
+      "body-profile-right",
+      "head-rear-right"
+    ],
+    "target": {
+      "azimuth_deg": 135,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "head-rear-left",
+    "group": "Head",
+    "guide": "Rear three-quarter from the left. Halfway from profile to back. Show near ear, back of jaw and nape.",
+    "references": [
+      "head-front",
+      "head-profile-left",
+      "head-back"
+    ],
+    "target": {
+      "azimuth_deg": -135,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "body-three-quarter-left",
+    "group": "Body",
+    "guide": "Front three-quarter from the left. Nose and toes point screen left. Show depth and layer overlap.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-profile-left",
+      "head-three-quarter-left"
+    ],
+    "target": {
+      "azimuth_deg": -45,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "body-rear-left",
+    "group": "Body",
+    "guide": "Rear three-quarter from the left. Show back construction, near shoulder, side seam and heel.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-back",
+      "body-profile-left",
+      "head-rear-left"
+    ],
+    "target": {
+      "azimuth_deg": -135,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "head-high",
+    "group": "Head",
+    "guide": "Look down from the front. Read hairline, brow depth, upper eyelids and nose bridge.",
+    "references": [
+      "head-front",
+      "head-profile-right",
+      "head-profile-left"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 35
+    }
+  },
+  {
+    "id": "head-low",
+    "group": "Head",
+    "guide": "Look up from the front. Read nostrils, lower lip, underside of jaw and chin-to-neck transition.",
+    "references": [
+      "head-front",
+      "head-profile-right",
+      "head-profile-left"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": -25
+    }
+  },
+  {
+    "id": "head-crown",
+    "group": "Head",
+    "guide": "Overhead. Show entire hair footprint. Forehead at bottom of frame, nape at top.",
+    "references": [
+      "head-front",
+      "head-back",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 90
+    }
+  },
+  {
+    "id": "body-high",
+    "group": "Body",
+    "guide": "Look down from in front. Read shoulder breadth, collar opening and boot tops.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 25
+    }
+  },
+  {
+    "id": "body-back-high",
+    "group": "Body",
+    "guide": "Look down from behind. Show how shoulders, back layers and equipment overlap.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-back",
+      "head-back"
+    ],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 25
+    }
+  },
+  {
+    "id": "body-low",
+    "group": "Body",
+    "guide": "Low frontal angle. Read hem depth, sleeve openings, jaw and boot silhouette.",
+    "references": [
+      "head-front",
+      "body-front",
+      "head-low",
+      "body-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": -10
+    }
   },
   {
     "id": "hand-back",

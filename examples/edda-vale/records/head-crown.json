@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-crown",
+    "group": "Head",
+    "guide": "Overhead. Show entire hair footprint. Forehead at bottom of frame, nape at top.",
+    "references": [
+      "head-front",
+      "head-back",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 90
+    }
+  },
+  "file": "images/head-crown.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "c47bfcb4cb1a3c581bf206e276389024ca6f0c5dffee5797bb34330d42bbb604",
+  "prompt": "Use case: identity-preserve\nMake a single, richly detailed 3:4 portrait-format photograph of the CROWN from directly vertically overhead for a hair sculptor. This is a TOP DOWN plan view showing the actual shape of the HAIR on top of the head. Edda, the exact same fictional woman as in the front portrait (image 1), back of head (image 2) and right profile (image 3), stands completely upright on a cool pale grey studio floor. She looks straight forward parallel to floor. Camera directly above the center of her skull, pointing vertically straight down at the floor at 90 degrees. A TRUE BIRD'S EYE view. No face visible except maybe the very tip of the nose at the bottom. Forehead points toward the BOTTOM of the photograph, nape toward the TOP. Her right temple is near the lower LEFT of the picture and this is where the single small natural patch of silver coils belongs. Top of head, tightly coiled short black raised curls, whorl and flyaways fill almost the entire frame, right and left ears just visible from above, leave margin around the entire head. The shoulders in the ochre work jacket project to either side, a hint of deep teal kerchief around the neck if visible. Long lens with little distortion, detailed natural texture of hair and subtle diffuse daylight. Do not show a rear or frontal view, letters, diagrams or labels. One plain overhead photograph only.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "head-back": "8823ae0a0ea8ef5804389a08fd2bdbfe6b951681925210677f2cc0f2665d7132",
+    "head-profile-right": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38"
+  },
+  "note": "Forehead at the bottom, silver on the lower left. Use this for the footprint of the curls, not scalp measurements."
+}

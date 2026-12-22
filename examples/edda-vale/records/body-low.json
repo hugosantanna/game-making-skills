@@ -1,0 +1,31 @@
+{
+  "shot": {
+    "id": "body-low",
+    "group": "Body",
+    "guide": "Low frontal angle. Read hem depth, sleeve openings, jaw and boot silhouette.",
+    "references": [
+      "head-front",
+      "body-front",
+      "head-low",
+      "body-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": -10
+    }
+  },
+  "file": "images/body-low.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "b565fae31bd08a2215b16c054a30fa8a062c4f1a897772b497307f91573ba310",
+  "prompt": "Use case: identity-preserve\nCreate one native high-resolution 3:4 vertical full-length studio photograph of Edda Vale for a realistic 3D character turnaround. The inputs in order are head-front, body-front, head-low, body-profile-right. Image 1 is the identity authority, image 2 defines outfit, neutral stance and proportions, the other references guide the requested camera position and continuity. This is a new view of the very same 49-year-old woman standing still. She keeps her same relaxed low A pose. Feet level, parallel and hip width apart on the same plane. Spine upright. Arms a little away from sides, hands relaxed, eyes and head aligned straight ahead with the chest. Do not follow the camera with her eyes or turn her head.\nLow frontal view with a camera at FLOOR LEVEL several meters away, looking UP approximately 10 degrees from in front of her. Boots close to the level horizon, not enlarged, with a sliver of clear grey floor under both boots. Parallel feet balanced naturally, no walking. Straight-on centered view, no lateral rotation, looking forward and above camera, never down at it. Show the underside of the chin, base of nose and the visible cuff openings. Reference 3 gives the jaw and nose from below as an identity guide. Reference 4 only for depths of the jacket, footwear and body thickness. Her single silver patch of curls above her right ear is at screen LEFT. Aim for a realistic human-eye impression from below the height of the jacket hem, minimal perspective distortion, distant long lens.\nKeep her short coiled black hair, warm brown complexion and unmistakable facial proportions exactly as in the appropriate portrait. Same worn ochre waxed canvas jacket ending at hip, plain narrow cuffs, exactly four visible center snaps and two low single-snap flap pockets on the front when visible. Same teal kerchief tucked in, straight deep navy work trousers, brown scuffed lace-up ankle boots with dark lug soles and low heel blocks. No new accessories, no extra pockets. Leave a clear small margin above the complete crown and under the complete boots. Match the scale and natural soft diffuse light, pale cool grey studio backdrop and gentle ground contact shadows of image 2. Long lens from a distance, subtle perspective and high clarity from face to shoes. One full-length person in one frame, no typography, grid, watermark or collage.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+    "head-low": "b57d25b57bb8aa9e6224f18488941120246e34ba6a6cc9c66d9e2258c9c5c10d",
+    "body-profile-right": "e5f4975325d5baab557ac6d7ec7925c392a86e30ff01cf91327f266dd77b8f76"
+  },
+  "note": "Low frontal check of the jaw, cuff openings and boot contact. The camera tilt and head pitch are approximate."
+}

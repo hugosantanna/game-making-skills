@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "head-three-quarter-right",
+    "group": "Head",
+    "guide": "Camera on the character's right. Nose points toward screen right. Halfway between front and profile. Keep both eyes visible. Show cheek projection.",
+    "references": [
+      "head-front",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 45,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-three-quarter-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "d33137612de4beb1f34feec55c9ddad1b44a0cb50cb3e7b9a13902759ab01f2b",
+  "prompt": "Use case: identity-preserve\nOne single native high-resolution 3:4 vertical photographic head study of Edda Vale. References in order: head-front, head-profile-right. The front portrait defines the identity, other views give shape, side and clothing context. Create a new camera view for 3D modeling. Move the camera around this SAME still woman. Keep her gaze straight ahead relative to her own chest, chin neutral and jaw relaxed with lips closed. No change to her posture or expression.\nNeutral front three-quarter portrait. Place the camera precisely HALFWAY between the two reference cameras, 45 degrees around to her anatomical RIGHT, at eye level. The nose points toward screen RIGHT but both eyes are fully readable, the far cheek is foreshortened and the near ear is clearly visible. The whole shoulder line rotates with the head. The silver streak is fully visible just above the near right ear, just as in the profile reference.\nMatch the exact same 49-year-old keeper, short tight dark coily curls with a single silver streak at the anatomical RIGHT temple only, grey-green eyes, warm brown freckled skin with lifelike fine texture, robust cheekbones, gently square jaw, deep teal kerchief and ochre waxed jacket collar. Natural fine detail from ear to ear, flyaways, tiny lines. No jewelry. Match the even diffuse daylight on the plain pale cool grey background of the originals, long portrait lens, restrained perspective. Frame the entire head including all of the hair with a clear small margin around crown and sides, show to base of neck with just the tops of shoulders. One camera, one photograph. No text, graphics, watermark, facial retouching or borders.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "head-profile-right": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38"
+  },
+  "note": "Shows the near cheek plane and silver patch. The eyes track toward the camera. Follow the neutral front for gaze."
+}

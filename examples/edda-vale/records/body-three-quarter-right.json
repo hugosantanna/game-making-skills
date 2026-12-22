@@ -1,0 +1,31 @@
+{
+  "shot": {
+    "id": "body-three-quarter-right",
+    "group": "Body",
+    "guide": "Front three-quarter from the right. Nose and toes point screen right. Show depth and layer overlap.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-profile-right",
+      "head-three-quarter-right"
+    ],
+    "target": {
+      "azimuth_deg": 45,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/body-three-quarter-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "c43e831736596148e5240528e7983668516bfe2a94721ad4c9017feb61b90a97",
+  "prompt": "Use case: identity-preserve\nCreate one native high-resolution 3:4 vertical full-length studio photograph of Edda Vale for a realistic 3D character turnaround. The inputs in order are head-front, body-front, body-profile-right, head-three-quarter-right. Image 1 is the identity authority, image 2 defines outfit, neutral stance and proportions, the other references guide the requested camera position and continuity. This is a new view of the very same 49-year-old woman standing still. She keeps her same relaxed low A pose. Feet level, parallel and hip width apart on the same plane. Spine upright. Arms a little away from sides, hands relaxed, eyes and head aligned straight ahead with the chest. Do not follow the camera with her eyes or turn her head.\nPlace the camera level at waist height halfway between image 2 and image 3. A precise 45 degree FRONT three-quarter view from her anatomical right. The front and right side of her coat are both visible, her entire face is as seen in the close-up reference image 4. Chest, nose and toes all point diagonally toward screen RIGHT at the same angle. Balanced weight with no step. A silver streak of curls above her near right ear is prominent.\nKeep her short coiled black hair, warm brown complexion and unmistakable facial proportions exactly as in the appropriate portrait. Same worn ochre waxed canvas jacket ending at hip, plain narrow cuffs, exactly four visible center snaps and two low single-snap flap pockets on the front when visible. Same teal kerchief tucked in, straight deep navy work trousers, brown scuffed lace-up ankle boots with dark lug soles and low heel blocks. No new accessories, no extra pockets. Leave a clear small margin above the complete crown and under the complete boots. Match the scale and natural soft diffuse light, pale cool grey studio backdrop and gentle ground contact shadows of image 2. Long lens from a distance, subtle perspective and high clarity from face to shoes. One full-length person in one frame, no typography, grid, watermark or collage.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+    "body-profile-right": "e5f4975325d5baab557ac6d7ec7925c392a86e30ff01cf91327f266dd77b8f76",
+    "head-three-quarter-right": "d33137612de4beb1f34feec55c9ddad1b44a0cb50cb3e7b9a13902759ab01f2b"
+  },
+  "note": "Near shoulder and pocket show the depth of the coat. The front panel keeps four snaps and the stripe is above the right ear."
+}

@@ -17,6 +17,8 @@
   ],
   "limitations": [
     "The hair grazes the top of the front portrait. Use the profile to estimate crown volume. Freckles and folds vary between views.",
-    "The hands partly overlap the coat in profile. Use the detail for shape. Check the pose and contacts on a rig before animating."
+    "The hands partly overlap the coat in profile. Use the detail for shape. Check the pose and contacts on a rig before animating.",
+    "Azimuth and elevation are requested targets. Camera tracking, slight head tilts and hand positions vary. Check the profile silhouettes before fitting any close-up.",
+    "Hair hides the true skull shape. The visible seam lines and jacket volume guide the costume, not the concealed anatomy."
   ]
 }

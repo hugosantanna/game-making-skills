@@ -12,17 +12,17 @@ with sync_playwright() as p:
         issues = []
         page.on("pageerror", lambda e: issues.append(str(e)))
         page.goto(gallery)
-        assert page.locator("article").count() == 7
+        assert page.locator("article").count() == 24
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
         for photo in page.locator("article img").all():
             photo.scroll_into_view_if_needed()
             photo.evaluate("async img => {await img.decode(); if(img.naturalWidth<1000) throw Error(img.src)}")
         page.locator("nav").get_by_text("Head", exact=True).click()
-        assert page.locator("article:visible").count() == 2
+        assert page.locator("article:visible").count() == 11
         page.locator("#head-front button").click()
         page.locator("#head-profile-right .photo").click()
         assert page.locator("dialog[open] figure").count() == 2
-        assert page.locator("#next").is_disabled()
+        assert page.locator("#next").is_enabled()
         page.locator("#in").click()
         assert page.locator("#fit").inner_text().startswith("150%")
         panes = page.locator(".window")
@@ -39,13 +39,21 @@ with sync_playwright() as p:
         page.locator("nav").get_by_text("Body", exact=True).click()
         page.locator("#body-front .pin").click()
         page.keyboard.press("ArrowRight")
-        assert page.locator("dialog figure").last.locator("img").get_attribute("alt") == "Body profile right"
+        assert page.locator("dialog figure").last.locator("img").get_attribute("alt") == "Body three quarter right"
         page.locator("#close").click()
         page.locator("nav").get_by_text("All", exact=True).click()
         page.locator("#head-front button").click()
         page.locator("#body-back .photo").click()
         assert page.locator("dialog figure").count() == 1
+        page.locator("#close").click()
+        page.locator("#orbit").click()
+        for shot in ["front", "three-quarter-right", "profile-right", "rear-right", "back", "rear-left",
+                     "profile-left", "three-quarter-left", "front"]:
+            names = page.locator("dialog img").evaluate_all("imgs => imgs.map(img => img.getAttribute('src'))")
+            assert names == [f"images/head-{shot}.png", f"images/body-{shot}.png"], names
+            page.keyboard.press("ArrowRight")
+        page.locator("#close").click()
         assert not issues, issues
-        print(f"{width}: 7 originals, group filtering, pin / unpin, synced zoom, pan, arrows and close passed")
+        print(f"{width}: 24 originals, group filtering, pin / unpin, synced zoom, pan, arrows, close and paired turn passed")
         page.close()
     browser.close()

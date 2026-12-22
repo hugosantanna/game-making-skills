@@ -5,7 +5,11 @@
     "guide": "Front, balanced low A stance, relaxed separate fingers, level hips and both soles flat.",
     "references": [
       "head-front"
-    ]
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
   },
   "file": "images/body-front.png",
   "format": "png",

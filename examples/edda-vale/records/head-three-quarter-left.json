@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "head-three-quarter-left",
+    "group": "Head",
+    "guide": "Camera on the character's left. Nose points toward screen left. Halfway between front and profile. Keep both eyes visible. Show cheek projection.",
+    "references": [
+      "head-front",
+      "head-profile-left"
+    ],
+    "target": {
+      "azimuth_deg": -45,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-three-quarter-left.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "dfa4443888fdfb79249e53c0068ed9ec1258f48d6ca3c4ea4bd1604ef19ddd08",
+  "prompt": "Use case: identity-preserve\nOne single native high-resolution 3:4 vertical photographic head study of Edda Vale. References in order: head-front, head-profile-left. The front portrait defines the identity, other views give shape, side and clothing context. Create a new camera view for 3D modeling. Move the camera around this SAME still woman. Keep her gaze straight ahead relative to her own chest, chin neutral and jaw relaxed with lips closed. No change to her posture or expression.\nNeutral front three-quarter portrait. Place the camera precisely HALFWAY between the two reference cameras, 45 degrees around to her anatomical LEFT, at eye level. The nose points toward screen LEFT but both eyes are fully readable, the far cheek is foreshortened and the near ear is clearly visible. The whole shoulder line rotates with the head. The near temple on screen right is dark and matches image 2. The silver lock sits on the far right temple hidden by the skull. Do not mirror this asymmetry.\nMatch the exact same 49-year-old keeper, short tight dark coily curls with a single silver streak at the anatomical RIGHT temple only, grey-green eyes, warm brown freckled skin with lifelike fine texture, robust cheekbones, gently square jaw, deep teal kerchief and ochre waxed jacket collar. Natural fine detail from ear to ear, flyaways, tiny lines. No jewelry. Match the even diffuse daylight on the plain pale cool grey background of the originals, long portrait lens, restrained perspective. Frame the entire head including all of the hair with a clear small margin around crown and sides, show to base of neck with just the tops of shoulders. One camera, one photograph. No text, graphics, watermark, facial retouching or borders.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "head-profile-left": "aaa95047753402b200305335cc8516e19d7b7fb2fbd35dcdc1231fe604386426"
+  },
+  "note": "Check the left eye socket and cheek projection. Only a sliver of silver is visible on the far side."
+}

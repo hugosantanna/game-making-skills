@@ -2,10 +2,14 @@
   "shot": {
     "id": "head-profile-right",
     "group": "Head",
-    "guide": "Camera on the character's right. Nose points toward screen right. Strict 90 degree profile. One eye visible. Read brow, lips, jaw and back of skull.",
+    "guide": "Camera on the character's right. Nose points toward screen right. Strict profile. One eye visible. Read brow, lips, jaw and back of skull. Do not mirror markings.",
     "references": [
       "head-front"
-    ]
+    ],
+    "target": {
+      "azimuth_deg": 90,
+      "elevation_deg": 0
+    }
   },
   "file": "images/head-profile-right.png",
   "format": "png",

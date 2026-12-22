@@ -7,7 +7,11 @@
       "head-front",
       "body-front",
       "head-profile-right"
-    ]
+    ],
+    "target": {
+      "azimuth_deg": 90,
+      "elevation_deg": 0
+    }
   },
   "file": "images/body-profile-right.png",
   "format": "png",

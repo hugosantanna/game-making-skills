@@ -12,7 +12,7 @@ import struct
 import sys
 import zlib
 
-from views import GROUPS, SETS, make_prompt, shot_list
+from views import GROUPS, RING, SETS, make_prompt, shot_list
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 ID = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*")
@@ -73,6 +73,13 @@ def check_shots(shots):
         require(key not in seen, f"Duplicate shot: {key}")
         require(s.get("group") in GROUPS and nonempty(s.get("guide")), f"Check group and guide for {key}")
         require("framing" not in s or nonempty(s["framing"]), f"Invalid framing for {key}")
+        if "target" in s:
+            target = s["target"]
+            require(isinstance(target, dict) and s["group"] in ("Head", "Body"),
+                    f"Use camera targets for neutral Head or Body shots: {key}")
+            for axis, limit in (("azimuth_deg", 180), ("elevation_deg", 90)):
+                value = target.get(axis)
+                require(type(value) in (int, float) and -limit <= value <= limit, f"Invalid {axis} for {key}")
         refs = s.get("references")
         require(isinstance(refs, list) and all(nonempty(r) and r in seen for r in refs)
                 and len(set(refs)) == len(refs), f"{key} must refer to distinct, earlier shots")
@@ -202,18 +209,66 @@ def scale_note(brief):
     return f"Design height {brief['height_cm']} cm ({brief['height_basis']})."
 
 
+CONVENTION = {
+    "basis": "Intended camera directions, not calibrated measurements.",
+    "azimuth": "0 front, +90 character right, -90 character left, 180 back.",
+    "elevation": "0 level, positive above, negative below.",
+    "blender": "Subject faces -Y, +Z up. Right profile camera on -X. Overhead image has forehead at bottom."
+}
+
+
+def target_label(shot):
+    target = shot.get("target")
+    if not target:
+        return ""
+    return f"Az {target['azimuth_deg']:+g}° · El {target['elevation_deg']:+g}°"
+
+
+def review_order(record):
+    s = record["shot"]
+    t = s.get("target")
+    return (GROUPS.index(s["group"]), t is None, bool(t and t["elevation_deg"]),
+            t["azimuth_deg"] % 360 if t else 0)
+
+
+def coverage(shots):
+    result = {}
+    for group in ("Head", "Body"):
+        aimed = [s for s in shots if s["group"] == group and "target" in s]
+        if not aimed:
+            continue
+        level = [s for s in aimed if s["target"]["elevation_deg"] == 0]
+        angles = {s["target"]["azimuth_deg"] % 360 for s in level}
+        ordered = sorted(aimed, key=lambda s: review_order({"shot": s}))
+        result[group] = dict(
+            camera_frames=[s["id"] for s in ordered],
+            level_ids=[s["id"] for s in sorted(level, key=lambda s: s["target"]["azimuth_deg"] % 360)],
+            missing_45deg=[az for az in RING if az % 360 not in angles],
+            other_elevations=[s["id"] for s in ordered if s["target"]["elevation_deg"] != 0],
+        )
+    return result
+
+
 def gallery(brief, records, state):
     esc = html.escape
     tiles = []
-    for key, rec in records.items():
+    for rec in sorted(records.values(), key=review_order):
+        key = rec["shot"]["id"]
+        angle = target_label(rec["shot"])
+        target = rec["shot"].get("target")
+        orbit = ""
+        if target and target["elevation_deg"] == 0:
+            orbit = f' data-azimuth="{target["azimuth_deg"] % 360:g}"'
+        if angle:
+            angle = f'<small title="Target direction, not a measured camera">{esc(angle)}</small>'
         title = esc(key.replace("-", " ").capitalize())
         group = esc(rec["shot"]["group"])
         size = f'{rec["width"]} × {rec["height"]}'
-        tiles.append(f'''<article data-group="{group}" id="{key}">
+        tiles.append(f'''<article data-group="{group}" id="{key}"{orbit}>
 <a class="photo" href="{rec['file']}" aria-label="Inspect {title}">
 <img src="{rec['file']}" alt="{title}" loading="lazy" width="{rec['width']}" height="{rec['height']}"></a>
 <div class="caption"><span>{group} &nbsp; / &nbsp; {size}</span>
-<h2>{title}</h2><p>{esc(rec['note'])}</p>
+<h2>{title}</h2>{angle}<p>{esc(rec['note'])}</p>
 <button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>''')
     values = dict(name=esc(brief["name"]), style=esc(brief["style"]["direction"]),
                   description=esc(brief["description"]), count=str(len(records)),
@@ -242,12 +297,22 @@ def handoff(brief, records, missing):
               "Generated views are approximate. They do not establish calibrated depth, a skeleton or motion timing.", "",
               "Open [the gallery](index.html) to compare the originals. The [manifest](manifest.json) records "
               "the exact prompts, input order and file hashes.", ""]
+    rings = coverage([r["shot"] for r in records.values()])
+    if rings:
+        lines += ["## Camera targets", "", *CONVENTION.values(), ""]
+        for group, info in rings.items():
+            gaps = ", ".join(str(a) + "°" for a in info["missing_45deg"])
+            note = "Missing at eye or waist level — " + gaps if gaps else "All eight 45° directions represented"
+            lines.append(f"- {group} · {note} · {len(info['other_elevations'])} additional elevations")
+        lines.append("")
     for group in GROUPS:
-        items = [r for r in records.values() if r["shot"]["group"] == group]
+        items = [r for r in sorted(records.values(), key=review_order) if r["shot"]["group"] == group]
         if items:
             lines += [f"### {group}", ""]
             for r in items:
-                lines.append(f'- [{r["shot"]["id"]}]({r["file"]}) · {r["width"]} × {r["height"]} · {literal(r["note"])}')
+                angle = target_label(r["shot"])
+                label = " · " + angle if angle else ""
+                lines.append(f'- [{r["shot"]["id"]}]({r["file"]}){label} · {r["width"]} × {r["height"]} · {literal(r["note"])}')
             lines.append("")
     return "\n".join(lines)
 
@@ -259,7 +324,8 @@ def outputs(folder, partial):
     require(records, "No reviewed images yet. Use plan for a text-only handoff")
     require(not missing or partial, f"Missing {missing}. Use --partial to label an unfinished pack")
     status = "partial" if missing else "complete"
-    manifest = dict(schema=1, status=status, brief=brief, views=list(records.values()), missing=missing)
+    manifest = dict(schema=1, status=status, brief=brief, views=list(records.values()), missing=missing,
+                    camera_convention=CONVENTION, coverage=coverage([r["shot"] for r in records.values()]))
     state = f"Partial · {len(missing)} missing" if missing else "Complete"
     return {"manifest.json": dump(manifest), "index.html": gallery(brief, records, state),
             "HANDOFF.md": handoff(brief, records, missing)}
@@ -271,6 +337,17 @@ def verify(folder, partial=False):
         actual = child(folder, name).read_text(encoding="utf-8")
         require(actual == text, f"Stale or modified {name}. Review the inputs, then run build")
     return json.loads(files["manifest.json"])
+
+
+def require_modeling(manifest):
+    """Require the biped preset directions even if the edited plan was shorter."""
+    def angle(s):
+        t = s["target"]
+        return (s["group"], t["azimuth_deg"] % 360, t["elevation_deg"])
+
+    present = {angle(r["shot"]) for r in manifest["views"] if "target" in r["shot"]}
+    missing = [s["id"] for s in shot_list("modeling") if angle(s) not in present]
+    require(not missing, f"Missing neutral modeling directions: {', '.join(missing)}")
 
 
 def main():
@@ -291,6 +368,9 @@ def main():
             origin.add_argument("--prompt-file", type=Path, help="Exact text used for this image")
             origin.add_argument("--suggested", action="store_true", help="Used the generated prompt verbatim")
             origin.add_argument("--provided", help="Source or credit for an existing reference")
+        if name == "verify":
+            command.add_argument("--require-modeling", action="store_true",
+                                 help="Require all 22 neutral biped camera targets")
         if name in ("build", "verify"):
             command.add_argument("--partial", action="store_true")
     args = parser.parse_args()
@@ -303,11 +383,14 @@ def main():
         print(f"Built {folder / 'index.html'}")
     elif args.cmd == "verify":
         result = verify(folder, args.partial)
+        if args.require_modeling:
+            require_modeling(result)
+            print('All 22 neutral modeling directions represented')
         print(f"Verified {len(result['views'])} views ({result['status']})")
     else:
         brief, shots = plan(folder)
         if args.cmd == "plan":
-            print(dump(dict(status="plan only", brief=brief,
+            print(dump(dict(status="plan only", brief=brief, camera_convention=CONVENTION, coverage=coverage(shots),
                             shots=[dict(s, prompt=make_prompt(brief, s)) for s in shots])), end="")
             return
         shot = next((s for s in shots if s["id"] == args.id), None)

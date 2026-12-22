@@ -13,7 +13,7 @@ Give [the first skill](skills/create-character-reference/SKILL.md) a description
   <img src="examples/edda-vale/images/walk-contact.png" width="24%" alt="Side view of a heel strike">
 </p>
 
-[Explore the seven-view study](examples/edda-vale/HANDOFF.md) · [Read the exact prompts](examples/edda-vale/manifest.json) · [Try a stylized creature plan](examples/rill/README.md)
+[Explore the 24-view study](examples/edda-vale/HANDOFF.md) · [Read the exact prompts](examples/edda-vale/manifest.json) · [Try a stylized creature plan](examples/rill/README.md)
 
 ## Get started
 
@@ -22,6 +22,14 @@ Give [the first skill](skills/create-character-reference/SKILL.md) a description
 ```sh
 git clone https://github.com/maulmota/game-making-skills.git
 cd game-making-skills
+```
+
+To skip the example images on a slow connection, use a sparse clone instead.
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/maulmota/game-making-skills.git
+cd game-making-skills
+git sparse-checkout set skills/create-character-reference
 ```
 
 From the repository directory, run this with Python 3.10 or later.
@@ -35,7 +43,7 @@ The installer copies just this skill and the MIT license to `$CODEX_HOME/skills`
 Start a fresh Codex session. Select Astra if available and use the skill name followed by your brief.
 
 ```text
-$create-character-reference Edda Vale, a 49-year-old lighthouse keeper with a silver streak at her right temple. Ochre work jacket, teal kerchief. Ultra-realistic photography. Make the seven-view study.
+$create-character-reference Edda Vale, a 49-year-old lighthouse keeper with a silver streak at her right temple. Ochre work jacket, teal kerchief. Ultra-realistic photography. Prepare a modeling set for Blender CLI.
 ```
 
 ```text
@@ -54,11 +62,12 @@ The last example prompts you to choose ultra-realistic photography or a specific
 | --- | ---: | --- |
 | Portrait | 5 | Front, both three-quarter angles and both profiles |
 | Study | 7 | Testing one identity across the face, body, hand and a step |
-| Full, the default | 27 | Modeling, clothing, expressions, foot contacts and joint movement |
+| Modeling | 22 | Two complete 360° turns, plus six high, low and overhead views |
+| Full, the default | 38 | All modeling views plus clothing, hands, footwear, expressions, foot contacts and joint movement |
 
 Ask for a different selection when you need one. The skill adapts these human starting points to the actual character. Each image uses the approved references for the details it needs. Close-ups are generated separately so a hand or eyelid gets its own image.
 
-Open [the example gallery](examples/edda-vale/index.html) **locally after downloading**. Pin a view, open another and drag at a shared zoom. The example includes seven native 1086 × 1448 PNGs. GitHub shows HTML source in the file viewer.
+Open [the example gallery](examples/edda-vale/index.html) **locally after downloading**. Choose **Compare angles** and use the arrow keys to turn the face and body together. To compare any two views, pin one, open another and drag at a shared zoom. The example includes 24 native 1086 × 1448 PNGs. Edda has all 22 neutral views plus a hand study and a walking pose. GitHub shows HTML source in the file viewer.
 
 - `HANDOFF.md` identifies the design choices and visible discrepancies.
 - `manifest.json` carries ordered image references, file hashes, actual dimensions and prompts for the next tool or model.
@@ -73,9 +82,13 @@ The images are visual guides. A later modeling pass must reconcile differences b
 From the repository root with Blender on your path, choose a fresh output filename.
 
 ```sh
-python skills/create-character-reference/scripts/reference_pack.py verify examples/edda-vale
+python skills/create-character-reference/scripts/reference_pack.py verify examples/edda-vale --require-modeling
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P skills/create-character-reference/scripts/blender_board.py -- examples/edda-vale/manifest.json Edda.blend
 ```
+
+In `Edda.blend`, choose **Head angles** or **Body angles** and enter Camera View with Numpad 0. Step through frames 1–8 to turn through 360° in 45° increments. Frames 9–11 check the forms from above and below. Each camera has its original image packed as a viewport background. Return to **Character references** for the full board.
+
+For Blender CLI, use the [frame selection example](skills/create-character-reference/references/pack-workflow.md#optional-blender-board). The manifest records signed camera targets and the exact frame order. The camera transforms are starting estimates. Fit landmarks and scale before modeling.
 
 PNG packs work with the Python standard library. JPEG and WebP checking also needs Pillow. The [pack workflow](skills/create-character-reference/references/pack-workflow.md) covers custom views and source records. The [directing guide](skills/create-character-reference/references/directing-views.md) explains consistency checks.
 

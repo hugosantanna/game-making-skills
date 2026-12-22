@@ -6,7 +6,11 @@
     "references": [
       "head-front",
       "body-front"
-    ]
+    ],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 0
+    }
   },
   "file": "images/body-back.png",
   "format": "png",

@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-back",
+    "group": "Head",
+    "guide": "Rear. Show ear height, hair mass, nape and collar. Keep the face hidden.",
+    "references": [
+      "head-front",
+      "body-back",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-back.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "8823ae0a0ea8ef5804389a08fd2bdbfe6b951681925210677f2cc0f2665d7132",
+  "prompt": "Use case: identity-preserve\nOne single native high-resolution 3:4 vertical photographic head study of Edda Vale. References in order: head-front, body-back, head-profile-right. The front portrait defines the identity, other views give shape, side and clothing context. Create a new camera view for 3D modeling. Move the camera around this SAME still woman. Keep her gaze straight ahead relative to her own chest, chin neutral and jaw relaxed with lips closed. No change to her posture or expression.\nStrict rear head study. Exactly 180 degrees from front at eye height, like the camera and pose of image 2. Face entirely invisible, both ears equally visible. Show the hair mass tapering into the nape, individual curls at the back of the head, the top of the collar, both shoulders level. Match the volume of hair in the side profile image 3, and the width and neckline of the full-body rear in image 2. The single silver streak at the RIGHT temple is hidden in front of the right ear. No silver strands across the nape.\nMatch the exact same 49-year-old keeper, short tight dark coily curls with a single silver streak at the anatomical RIGHT temple only, grey-green eyes, warm brown freckled skin with lifelike fine texture, robust cheekbones, gently square jaw, deep teal kerchief and ochre waxed jacket collar. Natural fine detail from ear to ear, flyaways, tiny lines. No jewelry. Match the even diffuse daylight on the plain pale cool grey background of the originals, long portrait lens, restrained perspective. Frame the entire head including all of the hair with a clear small margin around crown and sides, show to base of neck with just the tops of shoulders. One camera, one photograph. No text, graphics, watermark, facial retouching or borders.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "body-back": "b90b4e67a3305c5b19dd63ed6209629ef0ecbe0fad5e567b6bedec8dbe02ad90",
+    "head-profile-right": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38"
+  },
+  "note": "Both ears frame the tapered nape. Use this collar height and the two profiles to shape the back of the head."
+}

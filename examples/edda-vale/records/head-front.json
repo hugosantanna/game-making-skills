@@ -3,7 +3,11 @@
     "id": "head-front",
     "group": "Head",
     "guide": "Front, neutral jaw, level eyes, straight gaze. Read both ears, hairline and chin.",
-    "references": []
+    "references": [],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
   },
   "file": "images/head-front.png",
   "format": "png",

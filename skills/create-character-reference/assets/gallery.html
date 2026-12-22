@@ -28,8 +28,10 @@ h1{font:normal clamp(48px,6vw,96px)/1.05 Georgia,serif;letter-spacing:-.045em;ma
 .intro small{display:block;color:var(--muted);margin-top:9px}
 .bar{margin:0 0 22px;border-top:1px solid var(--line);padding-top:20px}
 nav{gap:6px}
-nav button,dialog button{font-size:14px;border:1px solid var(--line);background:none;border-radius:24px;padding:7px 16px}
+nav button,dialog button,#orbit{font-size:14px;border:1px solid var(--line);background:none;border-radius:24px;padding:7px 16px}
 nav button[aria-pressed=true],nav button:hover{color:white;background:var(--teal);border-color:var(--teal)}
+#orbit{background:var(--teal);border-color:var(--teal);color:white;white-space:nowrap}
+#orbit:hover{background:var(--ink)}
 #hint{font-size:14px;color:var(--muted)}
 #board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(12px,1.5vw,28px)}
 article:not([hidden]){display:flex;flex-direction:column}
@@ -39,6 +41,7 @@ article.selected .photo{box-shadow:0 0 0 3px var(--gold)}
 .caption{flex:1;display:flex;flex-direction:column;padding:16px 0 0}
 .caption span{color:var(--gold);font-size:11px}
 h2{font:normal clamp(22px,2vw,32px)/1.2 Georgia,serif;margin:5px 0 8px;letter-spacing:-.02em}
+.caption small{display:block;color:var(--teal);font:13px ui-monospace,monospace;margin-bottom:9px}
 .caption p{font-size:14px;color:var(--muted);margin-bottom:14px}
 .pin{padding:10px 0 0;background:none;border:0;border-top:1px solid var(--line);text-align:left;color:var(--teal);font-size:14px;font-weight:600;margin-top:auto}
 .pin:before{content:"+ ";font:18px monospace}
@@ -73,7 +76,7 @@ figcaption a{display:inline-block;color:white;margin-right:10px;font-weight:600}
 <main>
 <header>
 <strong><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2H2v8M18 2h8v8M10 26H2v-8M18 26h8v-8"/><circle cx="14" cy="14" r="7"/><path d="M7 14h14M14 7v14"/></svg>Character reference</strong>
-<div class="links"><a href="HANDOFF.md">Artist notes</a><a href="manifest.json">Manifest</a></div>
+<div class="links"><button id="orbit" hidden>Compare angles</button><a href="HANDOFF.md">Artist notes</a><a href="manifest.json">Manifest</a></div>
 </header>
 <div class="intro">
 <div><div class="eyebrow">{{count}} views &nbsp;·&nbsp; {{state}}</div><h1>{{name}}</h1></div>
@@ -166,11 +169,13 @@ function pane(t) {
   frame.onpointercancel = () => { drag = null; };
   const caption = document.createElement("figcaption"), a = document.createElement("a");
   a.href = img.src; a.textContent = title(t) + " ↗"; a.target = "_blank"; a.rel = "noopener";
-  caption.append(a, t.querySelector("p").textContent);
+  const angles = t.querySelector("small");
+  caption.append(a, angles ? angles.textContent + " · " : "", t.querySelector("p").textContent);
   figure.append(frame, caption);
   return figure;
 }
 function show(t) {
+  turn = null;
   current = t;
   if (t === pinned) {
     pinned = null;
@@ -183,11 +188,37 @@ function show(t) {
   if (!dialog.open) { setZoom(1); dialog.showModal(); }
   transform();
 }
+const pairs = [];
+const seen = new Set();
+for (const head of tiles.filter(t => t.dataset.group === "Head" && t.hasAttribute("data-azimuth"))) {
+  const az = head.dataset.azimuth;
+  const body = tiles.find(t => t.dataset.group === "Body" && t.dataset.azimuth === az);
+  if (body && !seen.has(az)) {
+    pairs.push({head, body, az: Number(az)});
+    seen.add(az);
+  }
+}
+let turn = null;
+function showAngle(index) {
+  turn = (index + pairs.length) % pairs.length;
+  const {head, body, az} = pairs[turn];
+  pair.replaceChildren(pane(head), pane(body));
+  $("#position").textContent = (az > 180 ? az - 360 : az) + "°  ·  " + (turn + 1) + " / " + pairs.length;
+  $("#prev").disabled = $("#next").disabled = false;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
 function move(step) {
+  if (turn !== null) { showAngle(turn + step); return; }
   const set = visible();
   if (set.length) show(set[(set.indexOf(current) + step + set.length) % set.length]);
 }
 if (typeof dialog.showModal === "function") {
+  if (pairs.length > 1) {
+    $("#orbit").hidden = false;
+    $("#orbit").onclick = () => showAngle(0);
+    dialog.onclose = () => { turn = null; };
+  }
   for (const t of tiles) {
     t.querySelector(".photo").onclick = e => {
       if (!e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); show(t); }

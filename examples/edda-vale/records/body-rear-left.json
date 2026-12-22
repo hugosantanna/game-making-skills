@@ -1,0 +1,33 @@
+{
+  "shot": {
+    "id": "body-rear-left",
+    "group": "Body",
+    "guide": "Rear three-quarter from the left. Show back construction, near shoulder, side seam and heel.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-back",
+      "body-profile-left",
+      "head-rear-left"
+    ],
+    "target": {
+      "azimuth_deg": -135,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/body-rear-left.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "6f43d996a1278ff52e1495a343b72d34736e8987d83b0db7829ede4995b6946d",
+  "prompt": "Use case: identity-preserve\nCreate one native high-resolution 3:4 vertical full-length studio photograph of Edda Vale for a realistic 3D character turnaround. The inputs in order are head-front, body-front, body-back, body-profile-left, head-rear-left. Image 1 is the identity authority, image 2 defines outfit, neutral stance and proportions, the other references guide the requested camera position and continuity. This is a new view of the very same 49-year-old woman standing still. She keeps her same relaxed low A pose. Feet level, parallel and hip width apart on the same plane. Spine upright. Arms a little away from sides, hands relaxed, eyes and head aligned straight ahead with the chest. Do not follow the camera with her eyes or turn her head.\nREAR three-quarter view, from BEHIND and on her left side. Camera at waist height, moved 135 degrees from front, exactly midway between rear view in image 3 and side profile image 4. We see her back, the back of her head, one ear, the left side of her jacket, much of its back and the backs and sides of her two boots. The boots point diagonally AWAY toward the LEFT edge of the frame, parallel. Both feet flat on the ground. Keep her head turned away in the exact orientation of reference image 5. Never look back over her shoulder. Match especially the one horizontal shoulder yoke seam and two long curved shaping seams on the plain coat back in image 3. No belt, no flaps on the back. Her left temple is dark.\nKeep her short coiled black hair, warm brown complexion and unmistakable facial proportions exactly as in the appropriate portrait. Same worn ochre waxed canvas jacket ending at hip, plain narrow cuffs, exactly four visible center snaps and two low single-snap flap pockets on the front when visible. Same teal kerchief tucked in, straight deep navy work trousers, brown scuffed lace-up ankle boots with dark lug soles and low heel blocks. No new accessories, no extra pockets. Leave a clear small margin above the complete crown and under the complete boots. Match the scale and natural soft diffuse light, pale cool grey studio backdrop and gentle ground contact shadows of image 2. Long lens from a distance, subtle perspective and high clarity from face to shoes. One full-length person in one frame, no typography, grid, watermark or collage.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "body-front": "4b0ad7c6fd97953b9ac985bf64205df889dfa68803f5f69a5e42b20f7bee1103",
+    "body-back": "b90b4e67a3305c5b19dd63ed6209629ef0ecbe0fad5e567b6bedec8dbe02ad90",
+    "body-profile-left": "799d3a27ed0e6bb77463350af8a5b36fa0369f1979fcb19102e01840c2b76be8",
+    "head-rear-left": "f104fb01ddeda45dc5f70da85d07133ece2fe4adfec6036fc9cf0aef121521a8"
+  },
+  "note": "Shows the other seam, sleeve and back of the boot. Use the straight back to set the seam distance."
+}

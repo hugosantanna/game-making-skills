@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "head-profile-left",
+    "group": "Head",
+    "guide": "Camera on the character's left. Nose points toward screen left. Strict profile. One eye visible. Read brow, lips, jaw and back of skull. Do not mirror markings.",
+    "references": [
+      "head-front",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": -90,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-profile-left.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "aaa95047753402b200305335cc8516e19d7b7fb2fbd35dcdc1231fe604386426",
+  "prompt": "Use case: identity-preserve\nOne single native high-resolution 3:4 vertical photographic head study of Edda Vale. References in order: head-front, head-profile-right. The front portrait defines the identity, other views give shape, side and clothing context. Create a new camera view for 3D modeling. Move the camera around this SAME still woman. Keep her gaze straight ahead relative to her own chest, chin neutral and jaw relaxed with lips closed. No change to her posture or expression.\nStrict 90 degree LEFT profile. Nose points exactly to screen LEFT. We see her left ear, left eyebrow and left cheek, and only one eye. IMPORTANT: The silver lock is on the FAR side of her head and completely hidden. The hair at this near left temple is natural dark coily black with at most a few stray grey hairs. Do not mirror the silver marking. Use image 2 only for nose, lip, chin and back-of-skull depth on the opposite side. The entire facial silhouette points left, eye-level lens.\nMatch the exact same 49-year-old keeper, short tight dark coily curls with a single silver streak at the anatomical RIGHT temple only, grey-green eyes, warm brown freckled skin with lifelike fine texture, robust cheekbones, gently square jaw, deep teal kerchief and ochre waxed jacket collar. Natural fine detail from ear to ear, flyaways, tiny lines. No jewelry. Match the even diffuse daylight on the plain pale cool grey background of the originals, long portrait lens, restrained perspective. Frame the entire head including all of the hair with a clear small margin around crown and sides, show to base of neck with just the tops of shoulders. One camera, one photograph. No text, graphics, watermark, facial retouching or borders.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "head-profile-right": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38"
+  },
+  "note": "Left ear and jaw read cleanly. This temple is dark. Compare the two profiles for depth, with the front governing facial width."
+}

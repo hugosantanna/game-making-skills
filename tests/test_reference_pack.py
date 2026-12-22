@@ -69,11 +69,42 @@ class PackTests(unittest.TestCase):
         self.init("full", ok=False)
         plan = json.loads(self.command("plan", self.folder))
         self.assertEqual(plan["status"], "plan only")
-        self.assertEqual(len(plan["shots"]), 27)
+        self.assertEqual(len(plan["shots"]), 38)
         self.assertFalse((self.folder / "manifest.json").exists())
         self.assertEqual({x["group"] for x in plan["shots"]}, {"Head", "Body", "Detail", "Motion", "Expression"})
         for shot in plan["shots"]:
             self.assertIn(self.design["style"]["direction"], shot["prompt"])
+
+    def test_modeling_camera_directions_and_frame_order(self):
+        self.init("modeling")
+        plan = json.loads(self.command("plan", self.folder))
+        self.assertEqual(len(plan["shots"]), 22)
+        shots = {s["id"]: s for s in plan["shots"]}
+        for group in ("Head", "Body"):
+            coverage = plan["coverage"][group]
+            ids = coverage["camera_frames"]
+            self.assertEqual(coverage["missing_45deg"], [])
+            self.assertEqual(len(ids), 11)
+            self.assertEqual([shots[key]["target"]["azimuth_deg"] for key in ids[:8]],
+                             [0, 45, 90, 135, 180, -135, -90, -45])
+            elevations = {shots[key]["target"]["elevation_deg"] for key in ids[8:]}
+            self.assertTrue(min(elevations) < 0 < max(elevations))
+            self.assertEqual(set(ids), {k for k in shots if shots[k]["group"] == group})
+        self.assertEqual(shots["head-crown"]["target"]["elevation_deg"], 90)
+
+    def test_camera_gaps_are_detected_independently_of_image_count(self):
+        self.init("modeling")
+        path = self.folder / "shots.json"
+        shots = read(path)
+        target = next(s["target"] for s in shots if s["id"] == "body-rear-left")
+        target["azimuth_deg"] = 135
+        write(path, shots)
+        report = json.loads(self.command("plan", self.folder))["coverage"]
+        self.assertEqual(report["Body"]["missing_45deg"], [-135])
+        self.assertEqual(report["Head"]["missing_45deg"], [])
+        target["elevation_deg"] = 91
+        write(path, shots)
+        self.command("plan", self.folder, ok=False)
 
     def test_nonhuman_plan_supports_collage_and_explicit_framing(self):
         plan = json.loads(self.command("plan", ROOT / "examples" / "rill"))
@@ -94,6 +125,8 @@ class PackTests(unittest.TestCase):
         self.command("build", self.folder, "--partial")
         self.command("verify", self.folder, ok=False)
         self.command("verify", self.folder, "--partial")
+        self.assertIn("Missing neutral modeling directions", self.command(
+            "verify", self.folder, "--partial", "--require-modeling", ok=False))
         m = read(self.folder / "manifest.json")
         self.assertEqual((m["status"], len(m["missing"])), ("partial", 4))
         self.assertEqual(m["views"][0]["source"], "Original supplied by the artist")

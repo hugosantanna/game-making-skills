@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-rear-right",
+    "group": "Head",
+    "guide": "Rear three-quarter from the right. Halfway from profile to back. Show near ear, back of jaw and nape.",
+    "references": [
+      "head-front",
+      "head-profile-right",
+      "head-back"
+    ],
+    "target": {
+      "azimuth_deg": 135,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-rear-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "807ce5747d30339abffb7a6ea778fd7a2e755457dcc3114f00597032b4911c40",
+  "prompt": "Use case: identity-preserve\nOne single native high-resolution 3:4 vertical photographic head study of Edda Vale. References in order: head-front, head-profile-right, head-back. The front portrait defines the identity, other views give shape, side and clothing context. Create a new camera view for 3D modeling. Move the camera around this SAME still woman. Keep her gaze straight ahead relative to her own chest, chin neutral and jaw relaxed with lips closed. No change to her posture or expression.\nRear three-quarter view from behind the right shoulder. Eye-height camera is 135 degrees around the still woman's right from the front, exactly halfway between the true profile of reference 2 and the strict back of reference 3. Most of the photo shows the BACK of her skull and the near right ear, on the right of the frame. See the nape, near jawline edge and a sliver of cheek pointing toward the right edge of frame. No turning back to camera. Face and eyes are hidden. The white streak at her right temple may just be visible directly in front of the near right ear, at the far edge on screen RIGHT.\nMatch the exact same 49-year-old keeper, short tight dark coily curls with a single silver streak at the anatomical RIGHT temple only, grey-green eyes, warm brown freckled skin with lifelike fine texture, robust cheekbones, gently square jaw, deep teal kerchief and ochre waxed jacket collar. Natural fine detail from ear to ear, flyaways, tiny lines. No jewelry. Match the even diffuse daylight on the plain pale cool grey background of the originals, long portrait lens, restrained perspective. Frame the entire head including all of the hair with a clear small margin around crown and sides, show to base of neck with just the tops of shoulders. One camera, one photograph. No text, graphics, watermark, facial retouching or borders.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "head-profile-right": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38",
+    "head-back": "8823ae0a0ea8ef5804389a08fd2bdbfe6b951681925210677f2cc0f2665d7132"
+  },
+  "note": "Right ear, angle of the jaw and hair behind the ear. The streak peeks out in front of the ear."
+}

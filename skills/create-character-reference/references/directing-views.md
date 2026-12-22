@@ -25,6 +25,23 @@ Name **the character's side**. In a front portrait, the right temple appears on 
 
 Use a long lens as a **visual instruction**. Record requested angles as targets. Without measured cameras the images will not line up perfectly. Keep the face authority with the close views, scale and garment widths with the neutral body, and construction with the matching detail. Note exceptions explicitly.
 
+## Fill the gaps that matter in 3D
+
+For a neutral biped, give the head and body their own complete turn. Use eight level views of each, ordered from front toward the character's right, through back, then around the left. Establish the front, profiles and back before relying on rear three-quarter studies. The back of the jaw and the sleeve-to-yoke seam can be invisible in straight silhouettes.
+
+| Additional view | Camera target | Evidence to look for |
+| --- | --- | --- |
+| Head from above | Front +35° elevation | Top of brow and nose, ears appearing higher than eyes |
+| Head from below | Front −25° | Nostril base and underside of the jaw |
+| Crown | Directly above +90° | Hair footprint, nose toward bottom and nape toward top of image |
+| Body from above | Front +25° | Collar opening, shoulder seams, tops of footwear |
+| Body from below | Front −10° | Hem, cuff openings and sole contact |
+| Body from above and behind | Rear +25° | Back of collar, shoulder slope and attachments |
+
+A high-angle prompt can return another front portrait with direct eye contact. Name the evidence the new view must expose and retry only that angle. When the head tilts instead of the camera moving, note which surfaces remain useful. Restrict angle metadata to the neutral views. Keep pose and expression references out of geometry measurements.
+
+For an occluded region, request a targeted extra view such as a raised arm showing the sleeve gusset, a bare hand next to its glove, or an isolated bag and attachment. Add intermediate azimuths only where a silhouette remains ambiguous. Many near-duplicates can amplify identity drift.
+
 ## Use image references deliberately
 
 A useful follow-up prompt identifies the function of each image, the single change, the constants and the visual test. Here is a working prompt.

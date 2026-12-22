@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-low",
+    "group": "Head",
+    "guide": "Look up from the front. Read nostrils, lower lip, underside of jaw and chin-to-neck transition.",
+    "references": [
+      "head-front",
+      "head-profile-right",
+      "head-profile-left"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": -25
+    }
+  },
+  "file": "images/head-low.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "b57d25b57bb8aa9e6224f18488941120246e34ba6a6cc9c66d9e2258c9c5c10d",
+  "prompt": "Use case: identity-preserve\nOne single native high-resolution 3:4 vertical photographic head study of Edda Vale. References in order: head-front, head-profile-right, head-profile-left. The front portrait defines the identity, other views give shape, side and clothing context. Create a new camera view for 3D modeling. Move the camera around this SAME still woman. Keep her gaze straight ahead relative to her own chest, chin neutral and jaw relaxed with lips closed. No change to her posture or expression.\nTrue low camera position in front about 25 degrees below the horizontal, looking UP to her face in the midline, no bank or roll. Eye line horizontal, looking into the distance ABOVE camera. Chin neutral. Show both nostrils and base of nose, underside of chin and jaw and throat, the lower contour of the lips, the lower eyelid. No head twist, no smile or frown and no peering down. See just the top of the shoulders and all of her hair. Silver patch at screen left. This is deliberately a view of the underside of the face to guide a sculpt.\nMatch the exact same 49-year-old keeper, short tight dark coily curls with a single silver streak at the anatomical RIGHT temple only, grey-green eyes, warm brown freckled skin with lifelike fine texture, robust cheekbones, gently square jaw, deep teal kerchief and ochre waxed jacket collar. Natural fine detail from ear to ear, flyaways, tiny lines. No jewelry. Match the even diffuse daylight on the plain pale cool grey background of the originals, long portrait lens, restrained perspective. Frame the entire head including all of the hair with a clear small margin around crown and sides, show to base of neck with just the tops of shoulders. One camera, one photograph. No text, graphics, watermark, facial retouching or borders.",
+  "source": null,
+  "inputs": {
+    "head-front": "92053ca20e4957fc3ac5b6b8e5fe53c64e33ce0c0da1a466df2d5ed9decd7bad",
+    "head-profile-right": "aa410baf74937ba80317e224f4b8300f76a2b57cfcce783d305b535bc2b37c38",
+    "head-profile-left": "aaa95047753402b200305335cc8516e19d7b7fb2fbd35dcdc1231fe604386426"
+  },
+  "note": "Shows the underside of the nose, lower lip and chin. Verify the neck angle against both profiles."
+}

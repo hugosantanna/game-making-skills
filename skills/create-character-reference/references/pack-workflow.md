@@ -35,9 +35,12 @@ python TOOL prompt PACK head-front
 | --- | --- |
 | `portrait` | 5 head views, front and both three-quarter and profile sides |
 | `study` | 7 views, face and body front and right profile, body back, hand detail and walking contact |
-| `full` | 27 views, including the nape, both body sides, costume, hands, footwear, expressions, gait and interactions |
+| `modeling` | 22 neutral views, two 8-angle turns plus six views from above and below |
+| `full` | 38 views, all 22 neutral views plus costume, hands, footwear, expressions, gait and interactions |
 
 Edit `PACK/shots.json` to fit the brief before recording the affected views. Keep the requested scope, even when it is one shot. Each entry has a unique lowercase hyphenated `id`, a `group`, a specific `guide` and an ordered `references` list of earlier IDs. Optionally add a `framing` string to override the group camera instructions, especially for nonhuman subjects. Remove unused dependencies when trimming a set. The group choices are Source, Head, Body, Detail, Expression and Motion.
+
+For a neutral Head or Body shot, the optional `target` object stores `azimuth_deg` from −180 to 180 and `elevation_deg` from −90 to 90. Use 0 for front, +90 for the character's right, −90 for left and 180 for back. Elevation is positive above level. These are requested angles. Use the actual references to judge alignment. A source or pose of unknown angle needs no target.
 
 For an approved supplied portrait, record it as `head-front` with `--provided`. For another included source, prepend a Source entry and add its ID to the views that actually use it. State its role explicitly in those prompts. Keep credit and permission notes in the source description. If a source cannot travel, keep the working pack private. Describe any omitted external source and the resulting reproducibility limit in the authorized handoff.
 
@@ -65,11 +68,13 @@ python TOOL build PACK
 python TOOL verify PACK
 ```
 
+For the standard biped modeling or full set, add `--require-modeling` to the verify command. This independently checks for all 22 neutral camera targets, even after edits to the plan. Substituting an action shot or a second front for a missing profile will leave a gap. A passing check confirms the metadata. Inspect every image for the actual direction and visible landmarks.
+
 Use `--partial` on **both** commands to show an unfinished set. The output lists missing views. With no accepted image, deliver a plan. Rebuild after updating notes. Verify again after transfer.
 
-- Open `index.html` locally. Choose a group, pin a view, open a second and pan at shared zoom. Use the caption links for the original pixels. Arrow keys switch views and Escape closes comparison.
+- Open `index.html` locally. Use **Compare angles** to step the head and body through matching level views. With fewer than two pairs this control stays hidden. For a manual comparison, choose a group, pin a view, open a second and pan at shared zoom. Use the caption links for the original pixels. Arrow keys switch views and Escape closes comparison.
 - Give the user the pack folder, the gallery and `HANDOFF.md`. Keep `brief.json`, `shots.json`, `records/` and `images/` alongside them. Review the files for anything private before sharing. Publishing is a separate user decision.
-- A downstream model can read `manifest.json` schema 1. Read `status` and `missing`, then `brief` and ordered `views`. Each view has a relative `file`, pixel `width` and `height`, `sha256`, `shot` with its guide and ordered references, input hashes, a `prompt` or `source` and a review `note`. Complete means all planned files are present. Image quality still needs judgment.
+- A downstream model can read `manifest.json` schema 1. Read `status` and `missing`, then `brief` and ordered `views`. Each view has a relative `file`, pixel `width` and `height`, `sha256`, `shot` with its guide and ordered references, input hashes, a `prompt` or `source` and a review `note`. A neutral shot can also contain its `target`. The `camera_convention` and `coverage` fields give the axes, missing level directions and camera IDs in frame order for each group. Complete means all planned files are present. Image quality still needs judgment.
 
 ### Optional Blender board
 
@@ -79,4 +84,21 @@ When useful for a Blender handoff, run this with a complete verified PNG pack in
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P BOARD -- PACK/manifest.json references.blend
 ```
 
-This creates named image empties grouped by purpose, with originals packed for offline review. Open Front Orthographic and frame all if needed. The layout is a reference board. Reconcile scale and camera differences before modeling. A general pack does not require Blender.
+The initial scene has named image empties grouped by purpose. Open Front Orthographic and frame all if needed. For shots with targets, select **Head angles** or **Body angles** in the scene menu. Switch to Camera View (Numpad 0), then step through the timeline. Each frame selects an orthographic camera with the matching packed image behind the mesh. Frames are viewpoints, not animation time. Camera backgrounds appear in the viewport. They are not part of a final render.
+
+The character faces −Y, +Z is up and the right profile camera is on −X. Each scene has its own origin and a starting camera scale of two units. The head and body have independent framing. Fit the projected size and position of a candidate mesh to stable landmarks before evaluating silhouettes. Never infer real height from that starting scale. Use the renderer's transparent output and the original image file for pixel comparisons in background jobs.
+
+A Blender Python agent can select the view by ID with no dependence on collection order. With `pack` loaded from the manifest, use the following in the opened file.
+
+```python
+import bpy
+
+scene = bpy.data.scenes["Head angles"]
+view_id = "head-profile-right"
+frame = pack["coverage"]["Head"]["camera_frames"].index(view_id) + 1
+scene.frame_set(frame)
+assert scene.camera["reference_id"] == view_id
+original = scene.camera.data.background_images[0].image
+```
+
+The helper saves to a new file and reopens it to verify packed bytes, camera directions, image assignments and switching. Only use the 22-view check when those angles fit the subject. A general pack does not require Blender.
