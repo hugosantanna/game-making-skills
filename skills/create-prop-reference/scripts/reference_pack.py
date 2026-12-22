@@ -13,6 +13,7 @@ import sys
 import zlib
 from urllib.parse import urlsplit
 
+import blueprint
 from prop_views import (CONVENTION, GROUPS, RING, ROLES, SETS, make_prompt, shot_list,
                         source_id, with_sources)
 
@@ -345,7 +346,7 @@ def origin(rec, originals):
     return "Provided" if rec.get("source") else "Generated"
 
 
-def gallery(brief, records, state):
+def gallery(brief, records, state, drawing):
     esc = html.escape
     originals = {source_id(ref): ref for ref in brief["references"]}
     tiles = []
@@ -380,6 +381,7 @@ def gallery(brief, records, state):
 <div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button>{compare}</div></div></article>''')
     supplied = sum(bool(r["source"]) for r in records.values())
     values = dict(name=esc(brief["name"]), style=esc(brief["style"]["direction"]),
+                  drawing='<a href="blueprint.svg">Blueprint</a>' if drawing else "",
                   front=esc(brief["front"]), contact=esc(brief["contact"]), rest=esc(brief["rest_state"]),
                   supplied=str(supplied), generated=str(len(records) - supplied),
                   description=esc(brief["description"]), count=str(len(records)),
@@ -389,7 +391,7 @@ def gallery(brief, records, state):
     return re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], template)
 
 
-def handoff(brief, records, missing):
+def handoff(brief, records, missing, drawing):
     # Keep user text literal in Markdown. Paths are built only from validated IDs.
     def literal(text):
         return re.sub(r"([\\*_#\[\]()~|!>+\x60])", r"\\\1", html.escape(text.replace("\n", " "), quote=False))
@@ -399,6 +401,12 @@ def handoff(brief, records, missing):
              literal(brief["style"]["direction"]), "", literal(scale_note(brief)), ""]
     if missing:
         lines += ["**Partial study.** Still missing " + ", ".join(missing) + ".", ""]
+    if drawing:
+        lines += ["## Blueprint", "", "[Open the drawing](blueprint.svg) · [Dimensions and landmarks](blueprint.json)",
+                  "", f"Drawing status — {drawing['status']}. Values use millimeters. The brief uses centimeters.",
+                  "Use only documented or specified sizes as firm constraints. Check estimated features separately.",
+                  "", "For Claude Code run `/create-3d-prop` with the path to this pack. Keep the original photos, "
+                  "art direction and resting dimensions together through the Blender CLI build.", ""]
     lines += ["## Sources", ""]
     for key, rec in records.items():
         if not rec["source"]:
@@ -452,11 +460,15 @@ def outputs(folder, partial):
     require(records, "No reviewed images yet. Use plan for a text-only handoff")
     require(not missing or partial, f"Missing {missing}. Use --partial to label an unfinished pack")
     status = "partial" if missing else "complete"
+    path = child(folder, "drawing.json")
+    files, drawing = blueprint.generate(brief, records, read(path) if path.exists() else None)
     manifest = dict(schema=1, subject="prop", status=status, brief=brief, views=list(records.values()), missing=missing,
                     camera_convention=CONVENTION, coverage=coverage([r["shot"] for r in records.values()]))
+    if drawing:
+        manifest["blueprint"] = drawing
     state = f"Partial · {len(missing)} missing" if missing else "Complete"
-    return {"manifest.json": dump(manifest), "index.html": gallery(brief, records, state),
-            "HANDOFF.md": handoff(brief, records, missing)}
+    return {**files, "manifest.json": dump(manifest), "index.html": gallery(brief, records, state, drawing),
+            "HANDOFF.md": handoff(brief, records, missing, drawing)}
 
 
 def verify(folder, partial=False):
@@ -491,6 +503,8 @@ def main():
             origin.add_argument("--suggested", action="store_true", help="Used the generated prompt verbatim")
             origin.add_argument("--provided", help="Source or credit for an existing reference")
         if name == "verify":
+            command.add_argument("--require-blueprint", action="store_true",
+                                 help="Require dimensioned front, right and top drawings")
             command.add_argument("--require-modeling", action="store_true",
                                  help="Require all 12 neutral prop camera targets")
         if name in ("build", "verify"):
@@ -505,6 +519,9 @@ def main():
         print(f"Built {folder / 'index.html'}")
     elif args.cmd == "verify":
         result = verify(folder, args.partial)
+        if args.require_blueprint:
+            blueprint.require_drawing(result)
+            print("Verified dimensioned front, right and top drawings")
         if args.require_modeling:
             require_modeling(result)
             print('All 12 neutral prop modeling directions represented')

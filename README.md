@@ -119,7 +119,7 @@ PNG packs work with the Python standard library. JPEG and WebP checking also nee
 | :---: | :---: | :---: |
 | [![Broadside of a bronze oil lamp](examples/bronze-lamp/images/front.jpg)](examples/bronze-lamp/images/front.jpg) | [![Proposed view between the two photographs](examples/bronze-lamp/images/front-right.png)](examples/bronze-lamp/images/front-right.png) | [![Lamp from the finger ring end](examples/bronze-lamp/images/right.jpg)](examples/bronze-lamp/images/right.jpg) |
 
-**[Browse the bronze lamp](examples/bronze-lamp/README.md)** · [Modeling notes](examples/bronze-lamp/HANDOFF.md) · [Exact prompts and inputs](examples/bronze-lamp/manifest.json) · [Try a linocut bell without photos](examples/tide-bell/README.md)
+**[Browse the bronze lamp](examples/bronze-lamp/README.md)** · [Dimensioned blueprint](examples/bronze-lamp/blueprint.svg) · [Modeling notes](examples/bronze-lamp/HANDOFF.md) · [Exact prompts and inputs](examples/bronze-lamp/manifest.json) · [Try a linocut bell without photos](examples/tide-bell/README.md)
 
 Install from a checkout containing the skill with `python install.py create-prop-reference`. Start a fresh session and give it a brief.
 
@@ -129,7 +129,7 @@ $create-prop-reference Find a real Byzantine bronze oil lamp in a museum collect
 
 Choose one defining view, a five-view study or twelve modeling angles. The full set adds four detail studies, a view in use and an optional second state. Adapt the views to the object. The [workflow](skills/create-prop-reference/references/pack-workflow.md) covers source credits, prompt-only plans, verification and Blender.
 
-Open `examples/bronze-lamp/index.html` locally. Choose **Compare inputs** under a generated angle to step through the photographs that guided it. The [example](examples/bronze-lamp/README.md#verify-the-pack) includes reproducible checks for the gallery and twelve Blender cameras.
+Open `examples/bronze-lamp/index.html` locally. Choose **Compare inputs** under a generated angle to step through the photographs that guided it. Choose **Blueprint** for front, right and top drawings at one scale. The [drawing workflow](skills/create-prop-reference/references/blueprint.md) separates measured sizes from estimates. The [example](examples/bronze-lamp/README.md#verify-the-pack) includes reproducible checks for the gallery and twelve Blender cameras.
 
 ## Contribute
 

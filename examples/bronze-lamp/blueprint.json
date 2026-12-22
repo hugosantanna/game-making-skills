@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "name": "Bronze oil lamp",
+  "unit": "mm",
+  "origin": "Center of the resting bounding box in X and Y, bottom in Z. Front is −Y, right +X, up +Z.",
+  "rest_state": "Upright, shell lid shut, unlit, off its stand.",
+  "front": "Broadside with the nozzle on the left and the ring on the right.",
+  "contact": "The rim of the round foot bears on the surface. Leave the recessed socket clear.",
+  "dimensions_mm": {
+    "width": 178.0,
+    "depth": 78.0,
+    "height": 184.0
+  },
+  "evidence": {
+    "width": "documented",
+    "depth": "documented",
+    "height": "documented"
+  },
+  "dimension_basis": "The Metropolitan Museum of Art, Fletcher Fund, 1947, accession 47.100.43. Lamp only.",
+  "status": "dimensioned",
+  "views": {
+    "front": {
+      "id": "front",
+      "file": "images/front.jpg",
+      "sha256": "09aec8aaf0d5b6973a4d1116b3c4a18f648b90643ff71bd7a06e809236d552a7",
+      "origin": "provided",
+      "outline": [
+        "M61 181 Q61 178 64 176 L70 164 Q71 161 70 158 H102 Q101 162 103 165 L109 176 Q112 178 111 182 Q108 184 86 184 Q65 184 61 181 Z",
+        "M110 115 C117 103 130 102 139 110 C149 121 144 140 132 143 C122 146 114 140 110 133 Z M119 124 C118 110 133 106 137 119 C142 136 125 143 120 132 Q118 128 119 124 Z",
+        "M141 112 L137 57 L142 51 L146 111 Q146 115 141 112 Z",
+        "M112 109 Q122 106 123 96 Q126 73 144 45 L159 23 L163 26 Q148 48 146 58 C141 78 138 101 123 111 L117 115 Z",
+        "M157 23 Q156 20 160 20 L162 17 Q162 8 169 8 L171 5 C170 1 174 -1 177 1 Q180 4 175 7 L174 9 Q176 13 169 18 L166 22 Q168 26 163 27 Z",
+        "M0 113 Q5 111 20 113 Q33 114 39 117 Q44 122 56 118 Q64 116 73 111 L99 109 C116 110 122 126 119 142 C116 156 100 162 87 162 Q75 162 65 158 Q54 154 32 151 Q13 149 6 138 Q1 129 0 113 Z",
+        "M98 109 Q101 101 107 101 L118 104 L121 112 L113 119 Q108 114 98 112 Z",
+        "M70 113 C71 105 79 100 86 100 Q98 100 102 109 L100 113 Q86 116 70 113 Z"
+      ],
+      "details": [
+        "M1 113 Q16 118 38 117 M5 116 Q22 118 32 116 M5 122 Q14 128 32 124 C47 128 63 121 75 116",
+        "M86 100 Q73 104 73 113 M86 100 Q78 105 77 114 M86 100 Q82 105 82 114 M86 100 L87 114 M86 100 Q92 103 92 114 M86 100 Q96 103 97 113 M86 100 Q100 104 100 111",
+        "M63 176 Q87 181 109 176 M65 173 Q84 177 107 173 M69 165 Q86 169 103 165 M71 162 Q86 165 101 162 M62 180 Q87 184 111 180",
+        "M119 115 Q128 101 140 115 M125 141 Q140 144 143 128 M128 97 Q135 65 157 32 M160 20 L166 23 M162 17 L169 19 M169 8 L174 10",
+        "M96 158 C113 150 117 144 116 132 M104 115 Q110 109 118 110"
+      ],
+      "basis": "Interpreted from the broadside, reverse and overhead photographs. Lid shut. Lamp off the stand."
+    },
+    "right": {
+      "id": "right",
+      "file": "images/right.jpg",
+      "sha256": "c80a348cb85d7345db4433e3b926443f2dd7ba20b2e61c5381968afc0f1dcd98",
+      "origin": "provided",
+      "outline": [
+        "M13 181 Q12 179 15 175 L21 164 L21 158 H57 L57 164 L63 175 Q67 181 64 182 Q39 186 13 181 Z",
+        "M4 137 C4 115 21 108 39 108 C57 108 74 115 74 137 C74 155 57 162 39 162 C21 162 4 154 4 137 Z",
+        "M22 113 Q25 100 39 100 Q53 100 56 113 Q40 118 22 113 Z",
+        "M34 25 C23 45 0 68 0 89 C0 105 10 113 30 113 L48 113 C68 113 78 105 78 89 C78 68 55 45 44 25 Z M39 33 L45 44 Q40 47 33 44 Z M31 48 Q34 51 35 63 L22 60 Z M47 48 Q44 51 43 63 L56 60 Z M18 64 L23 65 L22 76 L35 71 L34 87 Q28 83 25 89 L23 91 L28 92 Q35 95 31 102 C3 109 6 78 18 64 Z M60 64 L55 65 L56 76 L43 71 L44 87 Q50 83 53 89 L55 91 L50 92 Q43 95 47 102 C75 109 72 78 60 64 Z",
+        "M31 25 Q28 21 33 20 Q29 10 36 8 L35 5 Q35 0 39 0 Q43 0 43 5 L42 8 Q49 10 45 20 Q50 21 47 25 Z",
+        "M35 106 Q39 102 43 106 L44 142 Q42 149 39 149 Q36 149 34 142 Z",
+        "M37 65 Q39 62 41 65 L41 116 L37 116 Z"
+      ],
+      "details": [
+        "M16 175 Q38 180 62 175 M19 168 Q39 171 59 168 M13 179 Q39 183 65 179 M13 147 Q22 156 35 157 M65 147 Q56 156 43 157",
+        "M31 23 H47 M33 20 H45 M36 8 H42 M34 26 L44 26 M8 100 Q18 112 31 106 M70 100 Q60 112 47 106",
+        "M28 88 A2 2 0 1 0 32 88 A2 2 0 1 0 28 88 M46 88 A2 2 0 1 0 50 88 A2 2 0 1 0 46 88",
+        "M35 110 L35 141 M43 110 L43 141 M24 92 L29 90 M54 92 L49 90"
+      ],
+      "basis": "Interpretation of the ring end and nozzle end. Crest width sets the schematic depth envelope."
+    },
+    "top": {
+      "id": "top",
+      "file": "images/top.jpg",
+      "sha256": "157f1a2db60742aac54bd653a300367031e58c8e0e5876bf3b65c78f3c422bb9",
+      "origin": "provided",
+      "outline": [
+        "M16 21 C32 21 34 27 44 25 C57 24 65 5 86 5 C107 5 121 20 121 39 C121 58 107 73 86 73 C65 73 57 54 44 53 C34 51 32 57 16 57 C-5 57 -5 21 16 21 Z",
+        "M16 21 C-5 21 -5 57 16 57 C39 57 39 21 16 21 Z M16 31 A8 8 0 1 0 16 47 A8 8 0 1 0 16 31 Z",
+        "M70 39 A16 16 0 1 0 102 39 A16 16 0 1 0 70 39 Z",
+        "M99 32 H116 V46 H99 Z M104 36 H113 V42 H104 Z",
+        "M113 35 C108 28 111 0 121 0 C132 0 140 19 158 32 L162 35 V43 L158 46 C140 59 132 78 121 78 C111 78 108 50 113 43 Z M117 31 C114 20 117 4 123 8 L132 18 Q132 21 125 20 L127 32 Z M117 47 C114 58 117 74 123 70 L132 60 Q132 57 125 58 L127 46 Z M132 23 L141 29 L132 34 Z M132 55 L141 49 L132 44 Z M146 33 L156 39 L146 45 Q143 39 146 33 Z",
+        "M156 33 Q159 28 163 34 Q170 31 173 36 Q178 35 178 39 Q178 43 173 42 Q170 47 163 44 Q159 50 156 45 Z"
+      ],
+      "details": [
+        "M7 26 Q18 19 28 29 M7 52 Q18 59 28 49 M35 29 Q48 31 61 21 M35 49 Q48 47 61 57",
+        "M117 36 L137 36 M117 42 L137 42 M153 35 Q157 39 153 43 M162 34 L162 44 M173 36 L173 42",
+        "M96 39 L100.33 43.42",
+        "M96 39 L98.39 47.45",
+        "M96 39 L95.35 50.73",
+        "M96 39 L91.48 52.96",
+        "M96 39 L87.12 53.96",
+        "M96 39 L82.66 53.62",
+        "M96 39 L78.50 51.99",
+        "M96 39 L75.00 49.20",
+        "M96 39 L72.49 45.51",
+        "M96 39 L71.17 41.24",
+        "M96 39 L71.17 36.76",
+        "M96 39 L72.49 32.49",
+        "M96 39 L75.00 28.80",
+        "M96 39 L78.50 26.01",
+        "M96 39 L82.66 24.38",
+        "M96 39 L87.12 24.04",
+        "M96 39 L91.48 25.04",
+        "M96 39 L95.35 27.27",
+        "M96 39 L98.39 30.55",
+        "M96 39 L100.33 34.58"
+      ],
+      "basis": "The Met’s closed-lid photograph and its open counterpart locate the lid and pivot. The finial marks the rear extent."
+    }
+  },
+  "features": [
+    {
+      "label": "Shell hinge",
+      "status": "estimated",
+      "point_mm": [
+        15,
+        0,
+        77
+      ],
+      "basis": "Inferred from the two overhead views. Axis runs across the lamp, parallel to Y."
+    },
+    {
+      "label": "Wick opening",
+      "status": "estimated",
+      "value_mm": 16,
+      "basis": "A starting diameter for the blockout. Compare the overhead photograph."
+    },
+    {
+      "label": "Socket depth",
+      "status": "unknown",
+      "basis": "The underside shows the rim. The depth and the fit of the stand need checking."
+    }
+  ],
+  "caution": "Outlines are interpretations. Check joints, clearances and hidden surfaces before fabrication."
+}

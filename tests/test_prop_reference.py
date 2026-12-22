@@ -9,6 +9,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 import zlib
 
 
@@ -207,6 +208,54 @@ class PropTests(unittest.TestCase):
         (self.pack / "HANDOFF.md").write_text("stale", encoding="utf-8")
         self.cli("verify", self.pack, ok=False)
 
+    def test_blueprint_distinguishes_reference_layout_from_drawing(self):
+        self.brief.update(dimensions_cm={"width": 20, "height": 10, "depth": 12},
+                          dimension_basis="Design at rest.")
+        self.init("concept")
+        self.record("hero", 1)
+        draft = self.pack / "drawing.json"
+        write(draft, {})
+        self.cli("build", self.pack)
+        self.assertEqual(read(self.pack / "blueprint.json")["status"], "reference layout")
+        self.cli("verify", self.pack, "--require-blueprint", ok=False)
+        drawing = dict(bounds_mm=dict(width=200, height=100, depth=120),
+                       evidence=dict(width="documented", depth="estimated"),
+                       views={k: dict(outline=[f"M0 0 H{w} V{h} H0 Z"], basis="Design")
+                              for k, w, h in (("front", 200, 100), ("right", 120, 100), ("top", 200, 120))},
+                       features=[dict(label="Hinge", status="estimated", basis="Sketch", point_mm=[0, 60, 90]),
+                                 dict(label="Pin", status="unknown", basis="Hidden")])
+        write(draft, drawing)
+        self.cli("build", self.pack)
+        self.cli("verify", self.pack, "--require-blueprint")
+        page = self.pack / "blueprint.svg"
+        data = read(self.pack / "blueprint.json")
+        self.assertEqual(data["dimensions_mm"], drawing["bounds_mm"])
+        self.assertEqual(data["evidence"], dict(width="documented", height="specified", depth="estimated"))
+        shapes = ET.parse(page).getroot()
+        self.assertIn("200 mm", list(shapes.itertext()))
+        self.assertIn("~120 mm", list(shapes.itertext()))
+        self.assertEqual(sum(t.tag.endswith("circle") for t in shapes.iter()), 6)
+        for filename, digest in read(self.pack / "manifest.json")["blueprint"]["sha256"].items():
+            self.assertEqual(hashlib.sha256((self.pack / filename).read_bytes()).hexdigest(), digest)
+        page.write_text("changed")
+        self.cli("verify", self.pack, ok=False)
+        for invalid in (dict(bounds_mm=dict(width=201, depth=120, height=100)),
+                        dict(features=[dict(drawing["features"][0], point_mm=[112, 0, 0])]),
+                        dict(features=[dict(drawing["features"][1], value_mm=3)]),
+                        dict(views=dict(front=dict(basis="Test", outline=['M0 0 H2 V3 Z" onload="x'])))):
+            write(draft, dict(drawing, **invalid))
+            self.cli("build", self.pack, ok=False)
+
+    def test_drawing_without_measurements_keeps_unknowns(self):
+        self.init("concept")
+        self.record("hero", 1)
+        write(self.pack / "drawing.json", {})
+        self.cli("build", self.pack)
+        data = read(self.pack / "blueprint.json")
+        self.assertEqual(data["dimensions_mm"], {})
+        self.assertEqual(set(data["evidence"].values()), {"unknown"})
+        self.cli("verify", self.pack, "--require-blueprint", ok=False)
+
     def test_review_integrity_and_exact_prompt(self):
         self.brief["references"] = [dict(self.source, note="A <script> mark.")]
         self.init("concept")
@@ -253,7 +302,7 @@ class PropTests(unittest.TestCase):
     @unittest.skipUnless(importlib.util.find_spec("PIL"), "The museum JPEGs require Pillow")
     def test_mixed_photographic_example(self):
         lamp = ROOT / "examples/bronze-lamp"
-        self.cli("verify", lamp, "--require-modeling", clean=False)
+        self.cli("verify", lamp, "--require-modeling", "--require-blueprint", clean=False)
         manifest = read(lamp / "manifest.json")
         self.assertEqual(len(manifest["views"]), 18)
         photos = {r["view"] for r in manifest["brief"]["references"] if r["kind"] == "photo"}

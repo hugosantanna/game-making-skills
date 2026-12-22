@@ -78,14 +78,17 @@ Use `--suggested` only when the printed prompt was sent verbatim. For a later su
 
 ## Build and verify
 
+For a full or modeling set with settled dimensions, [draft the three projections](blueprint.md) in `PACK/drawing.json` before building. Use the same process for an explicit blueprint request.
+
 ```sh
 python TOOL build PACK
-python TOOL verify PACK --require-modeling
+python TOOL verify PACK --require-modeling --require-blueprint
 ```
 
-Use plain `verify` for a smaller or custom scope. `--require-modeling` checks all twelve nominal Form targets independently of count or name. It cannot see whether the camera really matches. Use `--partial` on both commands for unfinished work. Without recorded images return a plan.
+Use plain `verify` for a smaller or custom scope. `--require-modeling` checks all twelve nominal Form targets independently of count or name. `--require-blueprint` checks that all three drawn projections and resting dimensions are present. Use each flag independently. If scale is missing, verify the reference layout without the blueprint flag and name the open decisions. The checks cannot judge the artwork. Use `--partial` on both commands for unfinished work. Without recorded images return a plan.
 
 - Open `index.html` locally. Filter by group and origin. **Compare inputs** keeps one generated view visible while the arrows step through its ordered reference images. **Turntable** steps through the available level angles. **Opposite view** pairs an angle with its reverse when present. Pin any view, open another and drag at shared zoom. Caption links open the originals.
+- Open **Blueprint** to check the resting dimensions, landmarks and registered outlines. Keep `blueprint.svg`, `blueprint.json` and the editable `drawing.json` with the pack. The manifest binds both blueprint outputs to this revision.
 - Deliver the whole pack. `HANDOFF.md` records the evidence, design choices and limitations. Read `manifest.json` for `status`, `missing`, `brief.references`, `camera_convention`, `coverage.Form` and `views`. Each record carries the shot, file, true size, SHA-256, input hashes, prompt or source, and review note. Follow `shot.references` for input order. Keep `brief.json`, `shots.json`, `images/` and `records/` for reverification.
 
 ## Optional Blender board

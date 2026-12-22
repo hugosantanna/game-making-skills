@@ -1,6 +1,6 @@
 ---
 name: create-prop-reference
-description: Create consistent multi-angle game prop references for artists and 3D modeling. Start by offering to use or find a real object, or work from the description alone. Use for object turnarounds, construction and material close-ups, working states and Blender reference boards. For an actual mesh or engine import use a modeling workflow.
+description: Create consistent multi-angle game prop art and dimensioned blueprints for artists and 3D modeling. Start by offering to use or find a real object, or work from the description alone. Use for object turnarounds, measured projections, material and construction details, working states and Blender reference boards. Use a modeling skill for actual geometry.
 ---
 
 # Create Prop Reference
@@ -36,6 +36,12 @@ Use an explicit medium or designated style image. A real object can guide form e
 - Compare changed states against the resting view at the same angle. Check the hinge, threads, grip or support and identify any imagined interior. On drift, return to the strongest originals and retry that defect. Keep rejected attempts out of the pack. Record the exact prompt, references, visible result and limitations.
 - If image generation or reference input is unavailable, give a clearly labeled plan with usable prompts and remaining work. Keep any supplied images separate from proposed views. Do not silently switch to a paid service.
 
+## Draw the blueprint
+
+For a full or modeling pack, or when a blueprint is requested, follow [Drafting the blueprint](references/blueprint.md). Draw aligned front, right and top outlines from the accepted art. Use one scale, the same resting state and a shared datum. Mark important pivots, mating faces and supports. Distinguish documented sizes, user or design specifications, estimates and unknowns. Keep the machine-readable dimensions and drawing in sync. Do the drafting yourself.
+
+Open the actual drawing. Compare all three projections to the originals. Fix inconsistent positions and inspect the dimension labels. When scale is unsettled, provide the reference layout and identify the missing measurements. Never invent precision to pass a check.
+
 ## Hand off
 
-Deliver the originals, offline comparison gallery, machine-readable manifest and artist notes. Verify the pack and inspect the actual images. Use `--require-modeling` for the standard twelve-view turn. When a Blender handoff is requested and available, build and reopen the optional board. Explain which images are evidence, which are interpretations, what dimensions remain unknown and where a modeler must check fit or movement. A complete plan of recorded views establishes neither calibrated geometry nor a working mechanism. Stop at references unless the user asks for more.
+Deliver the originals, offline comparison gallery, blueprint, manifest and artist notes for the requested scope. Use `--require-modeling` for the twelve-view turn and `--require-blueprint` for a dimensioned sheet. When a Blender handoff is requested and available, build and reopen the optional board. Explain which images are evidence, which are interpretations, what dimensions remain unknown and where a modeler must check fit or movement. For a Claude modeling handoff, give the path to the verified pack with its drawing and original views. Stop at references unless the user asks for more.

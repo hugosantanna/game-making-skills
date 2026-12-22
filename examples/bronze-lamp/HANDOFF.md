@@ -6,6 +6,15 @@ Museum photography with soft, even light. Preserve the worn bronze and small dep
 
 At rest — width 17.8 cm · depth 7.8 cm · height 18.4 cm — The Metropolitan Museum of Art, Fletcher Fund, 1947, accession 47.100.43. Lamp only.
 
+## Blueprint
+
+[Open the drawing](blueprint.svg) · [Dimensions and landmarks](blueprint.json)
+
+Drawing status — dimensioned. Values use millimeters. The brief uses centimeters.
+Use only documented or specified sizes as firm constraints. Check estimated features separately.
+
+For Claude Code run `/create-3d-prop` with the path to this pack. Keep the original photos, art direction and resting dimensions together through the Blender CLI build.
+
 ## Sources
 
 - [hero](images/hero.jpg) · Photo · form · CC0 · [The Met · sf47-100-43s1](<https://www.metmuseum.org/art/collection/search/468205>)

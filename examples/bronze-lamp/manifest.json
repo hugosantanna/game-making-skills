@@ -671,5 +671,15 @@
       "missing_45deg": [],
       "missing_modeling": []
     }
+  },
+  "blueprint": {
+    "status": "dimensioned",
+    "unit": "mm",
+    "drawing": "blueprint.svg",
+    "data": "blueprint.json",
+    "sha256": {
+      "blueprint.json": "1a92f41aa9b8552efdb0a3533044d074b0602011979c9fa5aa27393aae968cb4",
+      "blueprint.svg": "7d2d9e14d92bfb126168a06ccae49b95d57e8d8fefe4472ab813ad2b0f2a9844"
+    }
   }
 }

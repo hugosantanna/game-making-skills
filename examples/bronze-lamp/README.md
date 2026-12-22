@@ -12,6 +12,12 @@ Twelve [Open Access photographs](https://www.metmuseum.org/hubs/open-access) fro
 
 Six generated views fill gaps between the photographs. Select any image to open the original file. The [artist notes](HANDOFF.md) identify the source for each feature. The [manifest](manifest.json) records which photographs went into each generated image, in order, with the prompt and review.
 
+## Modeling blueprint
+
+[![Front, right and top views of the lamp with documented dimensions and a proposed hinge location](blueprint.svg)](blueprint.svg)
+
+All three projections share a scale. The overall dimensions come from the collection record. The outlines, hinge location and wick diameter are interpretations. Socket depth remains unknown. The [drawing source](drawing.json) contains editable vector paths. [Blueprint data](blueprint.json) carries the dimensions and landmarks into Blender.
+
 ## Around the lamp
 
 Front means the broadside with the nozzle on the left. Read each row from left to right to turn around the lamp. Watch how the slender brace hides part of the openwork when the ring comes toward you.
@@ -45,7 +51,7 @@ Compare the two overhead photographs to locate the pivot. For the foot, use the 
 From the repository root, use Python 3.10 or later with Pillow for the museum JPEGs. For the optional board, put Blender on your path and choose a new output file.
 
 ```sh
-python skills/create-prop-reference/scripts/reference_pack.py verify examples/bronze-lamp --require-modeling
+python skills/create-prop-reference/scripts/reference_pack.py verify examples/bronze-lamp --require-modeling --require-blueprint
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P skills/create-prop-reference/scripts/blender_board.py -- examples/bronze-lamp/manifest.json BronzeLamp.blend
 ```
 
