@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "body-profile-right",
+    "group": "Body",
+    "guide": "Strict right-side profile. Nose and toes point screen right. Match neutral stance and head level.",
+    "references": [
+      "head-front",
+      "body-front",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 90,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/body-profile-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33",
+  "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: head profile right. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nStrict 90 degree RIGHT-side profile of the whole man. Nose, chest and toes all facing screen RIGHT. Camera level at belt height. Shoulder and hip points aligned in projection. The near forearm hangs naturally alongside his tunic and the legs and feet overlap in projection. Maintain the weight, depth of chest, solid waist, and the same hem height at his knees with a continuous tunic skirt. Use the third picture for exact face and full head profile. We see his right cheek scar in profile and his RIGHT ear. His belt pouch is on the opposite, far side, hidden behind his body. No visible pouch on this side.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+    "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+  },
+  "note": "The bag is on the far side. The near shoulder, belly, belt and hem show the side outline. Use the close profile for the exact head shape."
+}

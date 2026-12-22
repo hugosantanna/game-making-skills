@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "foot-side",
+    "group": "Detail",
+    "guide": "Right foot in true side view, planted. Include ankle, toe, heel, ground and fastening.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  "file": "images/foot-side.png",
+  "format": "png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "b83ce6f6de051ddef322505b095c87f3567a4f80fcb44a1b5d0b4ab602ebcdf2",
+  "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nTight horizontal 3:2 detail study of a SINGLE planted foot. Camera level just above the floor, perfectly side-on toward the OUTSIDE of his right shoe. Heel on the LEFT, toe pointing to the RIGHT. Entire shoe in the frame, comfortable margin around toe and heel and below the sole. Include the lower part of his right shin wearing charcoal grey wool hose, naturally bunching where they meet his ankle. His medieval brown leather turnshoe has a flexible, thin and flat leather sole with a smooth edge, a soft scuffed chestnut brown leather upper folding over the instep and around the ankle. Toe low rounded, slight flex creases. Same simple narrow leather thong encircles the upper at the ankle and ties with small loops at the front as in image 2. Worn by many miles on foot, tiny flecks of dried earth at sole, no metal eyelets, no nails, no rubber, absolutely no separate heel or welt or raised outsole. Show narrow grounded contact shadow underneath the foot. Other leg fully out of view.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+  },
+  "note": "Outside of the planted right shoe. The toe, heel, thin flexible sole, thong loops and bunching at the ankle are all readable. Match the knot to this view when other angles differ."
+}

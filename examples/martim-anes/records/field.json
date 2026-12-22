@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "field",
+    "group": "Motion",
+    "guide": "Occupation study. Outside on the farm, holding a long wooden-handled hoe. Follow the neutral views for dimensions.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  "file": "images/field.png",
+  "format": "png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "769dd5c2e03ef061a7208a3c0be265969df4d8c61b2f10bb7aa16d67963672bb",
+  "prompt": "Use case: identity-preserve\nOne extraordinary ultra-realistic color photograph. A candid moment on a small hillside farm near Lamego, in what is now northern Portugal, around 1150. The protagonist is Martim Anes, the EXACT SAME original 52 year old man. Image 1 is the identity photo. Image 2 specifies his sturdy proportions and exact clothes. Keep his heavy dark brows and brown eyes, broad nose, bald freckled scalp, dark beard shot through with silver at the chin, and the very characteristic narrow pale old curved scar from his RIGHT temple past the outer eye onto his right cheek. His life has two halves. Today he is a farmer. Let the way his hands carry the work tell the story.\nAn intimate environmental portrait in a gently horizontal 3:2 frame, shot at his shoulder height from just in front of his right side, natural 50mm photography. His head and torso fill much of frame, complete scalp to below the belt, both thick forearms and heavy hands very clear. He is taking one breath between pulls of a hoe, shoulders bent a little forward, right hand farther up the sturdy pale wooden shaft, left lower, holding the same long diagonal handle at distinct points, the iron blade at the ground may be below frame. His head lifted, looking thoughtfully off a little to camera right across his land, the old scar sharply visible on the near cheek at screen left. Quiet, unperformed fatigue. A slight brow furrow from sun, sweat sheen on top of his head and dust caught in the fine hair of his forearms, soil on the calluses. He wears the very same mended dull brick-russet wool tunic, rolled cream linen sleeves, narrow leather belt and little purse on his left hip. No headwear or weapons. His strong back and working hands look real, not posed.\nCool morning shadow lies across the furrows of dark soil, a low hand-built grey fieldstone wall and a few crooked chestnut trees. Soft distant green and ochre hills recede into river mist behind him. Warm early light grazes his temple, the fibers of the rough sleeve and knuckles. Convincing weight, gravity and tiny flaws. Distinct focus on his face and hands against the more distant softened landscape, restrained color, authentic skin. Beautifully observed photojournalism. No modern equipment, no modern buildings, no maize, no fantasy, no theatrical lighting, no fake film border, text or watermark, no other people.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+  },
+  "note": "A pause over the hoe. Use the shoulder load, two-handed grip and squint as acting cues. The blade is out of frame, and minor repairs differ from the studio tunic."
+}

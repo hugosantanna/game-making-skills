@@ -1,0 +1,21 @@
+{
+  "shot": {
+    "id": "smile",
+    "group": "Expression",
+    "guide": "Same front portrait, natural smile. Show cheek rise, eyelid compression and lip corners.",
+    "references": [
+      "head-front"
+    ]
+  },
+  "file": "images/smile.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "a7b1988e273eb28b106604451326fa0ff11ffed360e063e8ddd80c0f59b598c1",
+  "prompt": "Use case: identity-preserve\nProduce a single new ultra-realistic high-resolution frontal studio portrait of the very same fictional man in the supplied photo, as another frame from that session. Keep image 1 exactly as it is except for one new facial movement. Head is upright, straight forward, both ears visible, entire scalp with the same space above, beard, thick neck and same glimpse of the red-brown wool neckline, identical position and scale, 3:4 vertical frame. Match the lighting, grey background, long lens and crisp but natural level of detail.\nHe recognizes someone he loves coming across the field. A small genuine, slightly crooked, closed-mouth smile reaches his eyes. Lip corners clearly curl up through the moustache. Cheeks lift into the lower eyelids, eyes softly narrow, crow's feet deepen and the old cheek scar bends a little with the surface. Eyes still open and looking straight ahead at camera. Capture the warm, unguarded moment his serious face softens. No grin, no exposed teeth, do not turn his head.\nPreserve all individual features. He is 52, a sun-weathered, powerful northern Portuguese farmer and soldier of the twelfth century, bald and freckled, dark eyebrows and irregular broad nose. His old pale curved scar on his anatomical RIGHT temple and cheek, at viewer LEFT, and separate notch in his LEFT eyebrow, at viewer RIGHT, must stay on the correct sides. His short full dark beard is streaked with silver at chin. Natural lines, facial hair and individual pores. Avoid glamor retouching, age changes, waxy skin, added accessories or different lighting. One photograph, no layout, text, watermark or inset.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017"
+  },
+  "note": "The cheeks rise into the lower lids. The pale scar bends and creases with the right cheek while the lip corners lift beneath the moustache."
+}

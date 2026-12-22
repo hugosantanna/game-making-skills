@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "head-three-quarter-right",
+    "group": "Head",
+    "guide": "Camera on the character's right. Nose points toward screen right. Halfway between front and profile. Keep both eyes visible. Show cheek projection.",
+    "references": [
+      "head-front",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 45,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-three-quarter-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "2a581ebfcf0d65585cacde968c48ec523e7bbab501dba3f7d39a1dba880f3b6e",
+  "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nNeutral front three-quarter portrait. Take the camera precisely halfway between the two references, 45 degrees from frontal toward his anatomical RIGHT, level with the eyes. Both eyes visible, the far cheek flattened in projection, near right ear clear. Nose points toward the RIGHT edge, with gaze straight ahead in the SAME direction as the nose, not toward the photographer. Move camera only. Do not twist neck against shoulders. The big pale scar is clearly visible on the near side. Copy its exact path from his right profile, from the temple curving just outside the eye onto the right cheek.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+  },
+  "note": "Cross-check the scar against both the straight portrait and right profile. Its width varies. This view shows the curved path over the cheek and the actual brow projection."
+}

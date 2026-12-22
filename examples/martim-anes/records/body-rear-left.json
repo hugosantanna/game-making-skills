@@ -1,0 +1,33 @@
+{
+  "shot": {
+    "id": "body-rear-left",
+    "group": "Body",
+    "guide": "Rear three-quarter from the left. Show back construction, near shoulder, side seam and heel.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-back",
+      "body-profile-left",
+      "head-rear-left"
+    ],
+    "target": {
+      "azimuth_deg": -135,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/body-rear-left.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "b166f00110c8cbe67c94c7dab3596b5d6df401abdc307015003ab05a69e64918",
+  "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body back. Image 4: body profile left. Image 5: head rear left. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nA REAR three-quarter full length portrait from BEHIND his left shoulder. Camera is halfway between rear image 3 and the left side profile of image 4, exactly 135 degrees from front around his left side at belt height. We see the back of the skull, near ear and angle of the jaw as in image 5, mostly the broad back of the plain tunic like image 3 with continuous belt stretching across his back, backs of both legs and backs and left sides of the shoes. Feet, head and chest pointed AWAY toward the LEFT of frame together. Do not look back. Both feet flat, no stride, no weapons or extra pouches. The near cheek is his unscarred anatomical LEFT, the near arm is left. The purse sits in FRONT of the left arm at the left front hip, so is almost or entirely HIDDEN by the arm. No facial scar near the left ear.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+    "body-back": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+    "body-profile-left": "9884650de0dc98ba60205eee44bdf8c33ef3a0f50f80a757e2f97119ab5ac9c4",
+    "head-rear-left": "c881d9d4f33d284c476540668a670ebc2775eecf8e27f2902be2e51d2d3acc8d"
+  },
+  "note": "Left shoulder and the left side of the skull are clear. Only a little of the purse shows behind the arm. The shoe tie and cloth gathering vary slightly with the view."
+}

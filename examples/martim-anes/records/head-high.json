@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-high",
+    "group": "Head",
+    "guide": "Downward front view. Read the bald dome, brow depth, eyelids and nose bridge.",
+    "references": [
+      "head-front",
+      "head-profile-right",
+      "head-profile-left"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 35
+    }
+  },
+  "file": "images/head-high.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "411090e550f2554d9cce343b283fe223dc49ef0293fb6c858e029d5d5fbf13c3",
+  "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 3: head profile left. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nThe new photograph is taken from HIGH ABOVE him, centered on his midline 35 degrees above the horizontal in FRONT of him, aiming DOWN towards the bridge of his nose. He stands upright with his face level, gaze fixed on the far horizon well below the camera, never looking up. See a generous area of the freckled dome, the upper surfaces of the brows and nose, mostly eyelids beneath the brow, high-set ears in projection and very little under the chin. No visible nostrils. Do not tip head sideways.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b",
+    "head-profile-left": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b"
+  },
+  "note": "Scalp curvature, brow projection and top of the nose are clear. His gaze drops and his chin is tucked a little. Use the level portrait for eye-line and the profiles for neck pitch."
+}

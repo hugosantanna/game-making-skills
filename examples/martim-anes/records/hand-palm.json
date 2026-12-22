@@ -1,0 +1,25 @@
+{
+  "shot": {
+    "id": "hand-palm",
+    "group": "Detail",
+    "guide": "Palm of the same right hand open. Show thumb base, finger pads, joints and cuff.",
+    "references": [
+      "head-front",
+      "body-front",
+      "hand-back"
+    ]
+  },
+  "file": "images/hand-palm.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "a3c1569432c0f5f00769d183dee2c3b5c64ff452e13eb3da960e5153407bcce2",
+  "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nUse image 3 to match the exact proportions and width of his broad workman's RIGHT hand. Now rotate that single hand around to show THE PALM to the camera, fully open and relaxed, straight on. Vertical 3:4 view. Preserve the wrist entering at the TOP and fingers pointing DOWN. Thumb on the viewer's LEFT, then index, longest middle, ring, little finger on viewer's RIGHT. All 5 digits clearly separated, all fingertips fully inside frame with margin underneath. Show skin slightly paler on the palm than back, thick calluses over the pads under his fingers and thumb from long use of a wooden hoe, real, irregular deep crease lines and a little field soil ground into a few of them. Emphasize the strong ball of his thumb. Upper edge shows hairy forearm, no glove, ring or wrap. Pale grey backdrop between fingers, no object or other hand in view. No exposed nails, no injuries.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+    "hand-back": "b677ebae8467e26303b23bf7585bd51f65e481b560cb5b69bc15e29d7d56d01d"
+  },
+  "note": "Corresponding right palm with thumb at image left and all four fingertips distinct. Look for the pads at the base of the fingers and the high mound of the thumb. Wrist is visible, cuff out of view."
+}

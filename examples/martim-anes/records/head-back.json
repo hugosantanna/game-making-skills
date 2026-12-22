@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-back",
+    "group": "Head",
+    "guide": "Rear. Show ears, contour of bald skull, nape folds and collar. Keep the face hidden.",
+    "references": [
+      "head-front",
+      "body-back",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-back.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b",
+  "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: body back. Image 3: head profile right. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nDirectly BEHIND his head, eye-level camera exactly 180 degrees from the portrait, as in image 2. It is the back of the skull only. The face is completely invisible, both ears show from behind, near symmetrical ear heights. Match the silhouette and neck of image 2 and arc of image 3. Bald head with just a faint stubble shadow in the occipital region, uneven tan, a few sunspots and two shallow horizontal folds on a thick muscled nape. No line of full hair and no scars on the back. See only the back of the simple rounded neckline, no slit, and a sliver of cream linen under the red-brown wool. Entire back of head, neck and a little shoulder. Avoid posing or bending him.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-back": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+    "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+  },
+  "note": "Set the ear spacing and the nape from this view. Preserve the bald shape and subtle stubble shading. Small sunspots are not stable landmarks."
+}

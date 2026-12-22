@@ -1,0 +1,25 @@
+{
+  "shot": {
+    "id": "watch",
+    "group": "Motion",
+    "guide": "Occupation study. On foot keeping watch with a plain spear, bare head. Use for grip and posture only.",
+    "references": [
+      "head-front",
+      "body-front",
+      "head-three-quarter-right"
+    ]
+  },
+  "file": "images/watch.png",
+  "format": "png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "6f2a582949c7ea716047dbcdb063335de62a4812c6c2457c1e4416212dc477fd",
+  "prompt": "Use case: identity-preserve\nOne original ultra-realistic horizontal 3:2 environmental photograph of Martim Anes, a middle-aged farmer called up as a foot soldier on a watch outside Lamego in northern Portugal around 1150. Image 1 is the authority for his identity, image 2 for clothes and heavy strong build, image 3 for his right cheek and precise scar path. This is exactly this man at 52, on a cold afternoon on duty at the edge of a medieval hill town. Bald, thick neck, dark beard going silver on his chin, weathered sun-browned skin, expressive lined face. His long pale old scar curves on his right temple around the outside of the eye down onto the cheek, on the near side. He is standing watch, not fighting. An authentic unguarded human moment.\nMedium portrait composition, framed from a little below the belt to ABOVE the gleaming iron point of one plain spear. Place the man just right of center in the frame, show him from his front-right so his scarred cheek is in three-quarter view. He stands firmly, shoulders set, alert, eyes tightened, watching something outside of the frame to screen RIGHT. His own right fist at the LEFT of frame grips a simple upright wooden spear at upper chest height. The shaft runs down out of frame and up to a modest narrow leaf-shaped iron head rising just above the level of his scalp. Leave room above both. On his left forearm at screen right the worn upper edge and plain dark earth-colored hide surface of a modest wooden shield enter the bottom of frame. No heraldry, ornament or lettering. The same faded iron-russet tunic and rolled raw linen sleeves as image 2, with a rough dark brown wool cloak thrown over one shoulder and pulled away from his working arm. No helmet, no head covering, no crown, no fantasy armor, no sword. A hint of damp wool and beads of mist on his bald head.\nBehind him softly out of focus is a low rain-darkened rough granite defensive wall receding toward a simple timber gate, a sliver of misty green ridges in north Portugal and a storm-bright sky. No battlements from a later era, no other people, no modern objects. Cool silvery indirect daylight reflected on the eyes, subtle light on the weathered skin, iron and woven cloth. 60mm natural perspective at eye level. Tack-sharp on his eyes. Color and grain of restrained documentary photography, utterly credible as a photograph. No beauty filter, poster lighting, cast of blue tint, lettering, borders, wounds or blood.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+    "head-three-quarter-right": "2a581ebfcf0d65585cacde968c48ec523e7bbab501dba3f7d39a1dba880f3b6e"
+  },
+  "note": "An alert stance with the spear in his right hand and a shield and cloak on the left. The equipment and weather are interpretations. Keep the uncovered reference shoulders for the base mesh."
+}

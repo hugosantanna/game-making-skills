@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-low",
+    "group": "Head",
+    "guide": "Look up from the front. Read nostrils, lower lip, underside of jaw and chin-to-neck transition.",
+    "references": [
+      "head-front",
+      "head-profile-right",
+      "head-profile-left"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": -25
+    }
+  },
+  "file": "images/head-low.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "ad069444a0cb127826c9fc5a968cdc9ca49e51927ed6498318405ec0ca1bf476",
+  "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 3: head profile left. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nThe camera is WELL BELOW the man, looking UP at the bottom of his chin from directly in FRONT, on midline at an elevation of MINUS 25 degrees. The man stays perfectly upright, eyes focused straight forward into the distance well ABOVE camera. The photographic perspective shows the underside of both nostrils and tip of nose, the lower lip, the underside of his beard, the sheltered junction of his jaw with his neck. Ears project low in the frame, very little of the bald dome is visible above the forehead. No head tilt, no grimace.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b",
+    "head-profile-left": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b"
+  },
+  "note": "The underside of the nose, lower lip and beard are visible. The lifted gaze is specific to this view. The beard still obscures his jawbone."
+}

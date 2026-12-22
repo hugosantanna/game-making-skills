@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "head-profile-left",
+    "group": "Head",
+    "guide": "Camera on the character's left. Nose points toward screen left. Strict profile. One eye visible. Read brow, lips, jaw and back of skull. Do not mirror markings.",
+    "references": [
+      "head-front",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": -90,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-profile-left.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b",
+  "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nA NEW view of his opposite, unscarred cheek. Camera is on his anatomical LEFT for a strict, 90-degree profile. Nose and gaze point horizontally to screen LEFT. One eye visible. We see ONLY the man's anatomical LEFT eyebrow with its small nick, LEFT ear and LEFT cheek. That face of his has NO long scar anywhere, the long scar from the second image is entirely hidden on the far side of his skull. Do not mirror scars. Preserve the left temple as uninterrupted weathered skin. Use image 2 for the exact nose depth, dome, ear height, nape curve and silhouette of his beard. Level eyes and camera, no head cant. Keep all of nose, crown and the entire back of head in shot.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+  },
+  "note": "The left cheek is unscarred. The brow notch is visible above the near eye. Check the bridge, chin and back of skull against the right profile."
+}

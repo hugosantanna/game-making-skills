@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-rear-left",
+    "group": "Head",
+    "guide": "Rear three-quarter from the left. Halfway from profile to back. Show near ear, back of jaw and nape.",
+    "references": [
+      "head-front",
+      "head-profile-left",
+      "head-back"
+    ],
+    "target": {
+      "azimuth_deg": -135,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-rear-left.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "c881d9d4f33d284c476540668a670ebc2775eecf8e27f2902be2e51d2d3acc8d",
+  "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile left. Image 3: head back. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nA true REAR three-quarter image from BEHIND his left shoulder, halfway between the same-side profile and back views. Camera is on his left at eye level, exactly 135 degrees around from his front. Mostly the back of the bald scalp, thick nape and the near left ear on the left side of the frame. The face points AWAY to screen left, appearing only as a sliver of the near cheek with the outer edge of the jaw and beard. No eye contact, far side of face completely hidden. The chin stays level, torso points in the same direction as the head. No visible cheek or temple scar from this side, as in his unmarked left profile. His long scar is on the hidden side.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "head-profile-left": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b",
+    "head-back": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b"
+  },
+  "note": "Shows slightly more of the nose than its counterpart. Use this as an oblique view of the ear and neck. The two rear angles are approximate."
+}

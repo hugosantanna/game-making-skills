@@ -1,0 +1,31 @@
+{
+  "shot": {
+    "id": "body-three-quarter-right",
+    "group": "Body",
+    "guide": "Front three-quarter from the right. Nose and toes point screen right. Show depth and layer overlap.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-profile-right",
+      "head-three-quarter-right"
+    ],
+    "target": {
+      "azimuth_deg": 45,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/body-three-quarter-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "7c61bea2962accd12c076634d747d9dc66160fe34c813b24a8904b813f823034",
+  "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body profile right. Image 4: head three quarter right. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nA front three-quarter view. The camera is halfway between images 2 and 3, 45 degrees toward his anatomical right, camera level at belt height. Nose, chest, knees and parallel feet all pointing diagonally toward screen right, without moving or twisting the neck. We see the front AND right side of the same man in full from entire crown to shoes and contact shadow. Match the face and gaze of image 4. The long curved pale scar around the near right eye is clear on the right cheek, as in image 4. The two small darns on the right of his tunic are on the near side (screen left). The leather purse, seen foreshortened on the far edge of his waist toward screen right, is attached ONLY to his anatomical LEFT front hip.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+    "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33",
+    "head-three-quarter-right": "2a581ebfcf0d65585cacde968c48ec523e7bbab501dba3f7d39a1dba880f3b6e"
+  },
+  "note": "Use for depth of the upper arm, plane of the chest and how the skirt hangs from the belt. The two repairs are on his right, opposite the purse."
+}

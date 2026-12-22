@@ -1,0 +1,25 @@
+{
+  "shot": {
+    "id": "grip",
+    "group": "Detail",
+    "guide": "Right hand grasping a simple handle appropriate to the role. Show thumb opposition, pressure and wrist angle.",
+    "references": [
+      "head-front",
+      "body-front",
+      "hand-back"
+    ]
+  },
+  "file": "images/grip.png",
+  "format": "png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "9595c7fcd845bc82833fdc22ea18d7dd52f4622ab0c535e1e755f68ec399a3e8",
+  "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nTight horizontal photograph, 3:2 ratio, of a single RIGHT hand curled around an upright cylindrical wooden hoe handle. View from the farmer's own eyes looking into his own right palm. The muscular, hairy forearm enters from the RIGHT edge and runs to the LEFT across the picture, the wrist in the RIGHT half of the photograph. Image 3 defines this individual farmer's bare right hand. The unpainted straight grain ash handle comes up at left of center and extends out both the top and bottom edges of the picture. Curl the fingers around the handle in a natural and convincing power grip. Thick index finger uppermost on the curl. The short thumb comes from the RIGHT and crosses across the top to the LEFT over the index finger. On the LEFT side of the handle are the four folded fingers with their short rough nails pointing back toward the RIGHT. Pinkie lowest. The tired callused skin compresses against the wood, firm thumb opposition. Strong thick fingers, small amount of field dirt in the cuticles. Visible irregularities on the handle polished by habitual use. Empty grey background. One hand, one uninterrupted solid wood handle, no other object or limbs.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+    "hand-back": "b677ebae8467e26303b23bf7585bd51f65e481b560cb5b69bc15e29d7d56d01d"
+  },
+  "note": "Right forearm enters from the right, with the thumb closing over the top of the grip. All four bent fingers and the wooden shaft are legible. Check finger clearance against the actual prop diameter."
+}

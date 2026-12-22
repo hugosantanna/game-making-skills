@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "body-back",
+    "group": "Body",
+    "guide": "Straight rear, same low A, same heel spacing. Show seams, fasteners and heel shapes.",
+    "references": [
+      "head-front",
+      "body-front"
+    ],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/body-back.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+  "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nDirect BACK view, camera exactly 180 degrees behind him, level at the belt. He is facing straight away. No face visible at all. Both ears equally visible. Show the sturdy back of skull with almost imperceptible stubble, thick neck, slightly sloping broad shoulders, dropped upper sleeve seams, the unadorned BACK of the same faded russet tunic to the knees and the backs of the two calves and heels. No rear neck slit, no belt buckle at back, no rear bag or extra design. The leather belt runs across the back without ornament and the tiny bag from the front is out of sight in front at his left hip. The bottom edge is rubbed and has dried soil marks. The fabric falls in vertical folds from the belt. Retain his thick forearms and empty hands just outside the silhouette as in the front photo.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+  },
+  "note": "Use this for shoulder slope, unbroken back of the belt, sleeve seams and the gathered fabric at the waist. Both heels are planted. The purse sits out of view toward the front."
+}

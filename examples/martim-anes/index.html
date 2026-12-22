@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Martim Anes · Character reference</title>
+<style>
+:root{--ink:#172d2a;--teal:#194d46;--muted:#51635f;--paper:#f7f6f1;--line:#cdd3c9;--gold:#a1531d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+button,a{color:inherit}button{font:inherit;cursor:pointer}button:disabled{opacity:.45;cursor:auto}
+a{text-underline-offset:4px}
+button:focus-visible,a:focus-visible{outline:3px solid #cf7625;outline-offset:3px}
+main{max-width:1680px;margin:auto;padding:0 clamp(16px,4vw,62px) 42px}
+header,footer,.bar,.toolbar,.links,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,footer,.bar,.toolbar{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding:22px 0 18px}
+.eyebrow,.caption span,header strong{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}
+header strong{display:flex;align-items:center;gap:11px}
+svg{width:26px;height:26px}
+.links{font-size:14px;gap:22px}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;align-items:end;gap:24px;padding:36px 0 28px}
+.eyebrow{color:var(--gold)}
+h1,h2,p{margin:0;overflow-wrap:anywhere}
+h1{font:normal clamp(48px,6vw,96px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:7px 0 0}
+.intro p{max-width:54ch;font-size:clamp(16px,1.35vw,20px);line-height:1.4}
+.intro small{display:block;color:var(--muted);margin-top:9px}
+.bar{margin:0 0 22px;border-top:1px solid var(--line);padding-top:20px}
+nav{gap:6px}
+nav button,dialog button,#orbit{font-size:14px;border:1px solid var(--line);background:none;border-radius:24px;padding:7px 16px}
+nav button[aria-pressed=true],nav button:hover{color:white;background:var(--teal);border-color:var(--teal)}
+#orbit{background:var(--teal);border-color:var(--teal);color:white;white-space:nowrap}
+#orbit:hover{background:var(--ink)}
+#hint{font-size:14px;color:var(--muted)}
+#board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(12px,1.5vw,28px)}
+article:not([hidden]){display:flex;flex-direction:column}
+article.selected .photo{box-shadow:0 0 0 3px var(--gold)}
+.photo{display:block;background:#e6e6e2;cursor:zoom-in;border-radius:5px;overflow:hidden}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
+.caption{flex:1;display:flex;flex-direction:column;padding:16px 0 0}
+.caption span{color:var(--gold);font-size:11px}
+h2{font:normal clamp(22px,2vw,32px)/1.2 Georgia,serif;margin:5px 0 8px;letter-spacing:-.02em}
+.caption small{display:block;color:var(--teal);font:13px ui-monospace,monospace;margin-bottom:9px}
+.caption p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.pin{padding:10px 0 0;background:none;border:0;border-top:1px solid var(--line);text-align:left;color:var(--teal);font-size:14px;font-weight:600;margin-top:auto}
+.pin:before{content:"+ ";font:18px monospace}
+.pin:hover,.pin[aria-pressed=true]{color:var(--gold)}
+.pin[aria-pressed=true]:before{content:"✓ "}
+aside{padding:22px 0;margin-top:40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+aside h2{color:var(--ink)}
+aside ul{margin:6px 0;padding-left:1.3em}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding:16px 0}
+dialog{border:0;background:#102422;color:#f5f4ee;width:100%;max-width:none;height:100%;max-height:none;padding:16px;margin:0}
+dialog[open]{display:flex;flex-direction:column;gap:14px}
+body:has(dialog[open]){overflow:hidden}
+.toolbar{flex:none;gap:9px}
+.toolbar button{padding:6px 13px;border-color:#718482}
+.toolbar button:not(:disabled):hover{background:#365551}
+#close{background:#f5f4ee;color:var(--ink)}
+#close:hover{color:white}
+#pair{display:flex;gap:14px;flex:1;min-height:0}
+figure{margin:0;flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+.window{overflow:hidden;min-height:0;flex:1;display:grid;place-items:center;background:#0d1b1a;border-radius:4px;touch-action:none}
+.window img{width:100%;height:100%;max-height:100%;object-fit:contain;min-height:0;user-select:none;cursor:zoom-in}
+.window{grid-template: minmax(0,1fr) / minmax(0,1fr)}
+figcaption{font-size:14px;color:#d4dedb}
+figcaption a{display:inline-block;color:white;margin-right:10px;font-weight:600}
+@media(max-width:1050px){#board{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){#board{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr;gap:16px;padding:22px 0}nav button{padding:6px 11px}#pair{gap:6px}dialog{padding:10px}.toolbar{gap:6px}figcaption{font-size:12px}}
+@media(max-width:480px){#board{grid-template-columns:minmax(0,1fr)}.toolbar .links{gap:5px}#pair:has(figure+figure){flex-direction:column}figure{min-height:0}figcaption{max-height:70px;overflow:auto}}
+@media print{nav,.bar,button,dialog{display:none !important}#board{grid-template-columns:repeat(3,1fr)}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<strong><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2H2v8M18 2h8v8M10 26H2v-8M18 26h8v-8"/><circle cx="14" cy="14" r="7"/><path d="M7 14h14M14 7v14"/></svg>Character reference</strong>
+<div class="links"><button id="orbit" hidden>Compare angles</button><a href="HANDOFF.md">Artist notes</a><a href="manifest.json">Manifest</a></div>
+</header>
+<div class="intro">
+<div><div class="eyebrow">40 views &nbsp;·&nbsp; Complete</div><h1>Martim Anes</h1></div>
+<div><p>A 52-year-old farmer and veteran foot soldier from the hills outside Lamego in northern Portugal, imagined around 1150. A lifetime outdoors shows in his face, shoulders and hands.</p><small>Natural photographic realism. Diffuse daylight, a plain cool grey background and fine, unretouched detail.</small></div>
+</div>
+<div class="bar"><nav aria-label="View group"></nav><span id="hint" role="status">Open an image at full resolution.</span></div>
+<section id="board" aria-label="Reference images"><article data-group="Head" id="head-front" data-azimuth="0">
+<a class="photo" href="images/head-front.png" aria-label="Inspect Head front">
+<img src="images/head-front.png" alt="Head front" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head front</h2><small title="Target direction, not a measured camera">Az +0° · El +0°</small><p>Primary likeness. His right temple scar curves past the outside of his right eye onto the cheek, on the left of this image. A separate narrow gap cuts his left brow. Keep both eyes intact.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-three-quarter-right" data-azimuth="45">
+<a class="photo" href="images/head-three-quarter-right.png" aria-label="Inspect Head three quarter right">
+<img src="images/head-three-quarter-right.png" alt="Head three quarter right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head three quarter right</h2><small title="Target direction, not a measured camera">Az +45° · El +0°</small><p>Cross-check the scar against both the straight portrait and right profile. Its width varies. This view shows the curved path over the cheek and the actual brow projection.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-profile-right" data-azimuth="90">
+<a class="photo" href="images/head-profile-right.png" aria-label="Inspect Head profile right">
+<img src="images/head-profile-right.png" alt="Head profile right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head profile right</h2><small title="Target direction, not a measured camera">Az +90° · El +0°</small><p>Right-side depth reference. The scar runs forward from the temple over the cheek. Use the projection of nose and beard, and the outer ear and nape curve.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-rear-right" data-azimuth="135">
+<a class="photo" href="images/head-rear-right.png" aria-label="Inspect Head rear right">
+<img src="images/head-rear-right.png" alt="Head rear right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head rear right</h2><small title="Target direction, not a measured camera">Az +135° · El +0°</small><p>Shows how the right ear projects from the skull and where the sideburn reaches it. The scar is a foreshortened sliver in front of that ear.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-back" data-azimuth="180">
+<a class="photo" href="images/head-back.png" aria-label="Inspect Head back">
+<img src="images/head-back.png" alt="Head back" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head back</h2><small title="Target direction, not a measured camera">Az +180° · El +0°</small><p>Set the ear spacing and the nape from this view. Preserve the bald shape and subtle stubble shading. Small sunspots are not stable landmarks.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-rear-left" data-azimuth="225">
+<a class="photo" href="images/head-rear-left.png" aria-label="Inspect Head rear left">
+<img src="images/head-rear-left.png" alt="Head rear left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head rear left</h2><small title="Target direction, not a measured camera">Az -135° · El +0°</small><p>Shows slightly more of the nose than its counterpart. Use this as an oblique view of the ear and neck. The two rear angles are approximate.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-profile-left" data-azimuth="270">
+<a class="photo" href="images/head-profile-left.png" aria-label="Inspect Head profile left">
+<img src="images/head-profile-left.png" alt="Head profile left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head profile left</h2><small title="Target direction, not a measured camera">Az -90° · El +0°</small><p>The left cheek is unscarred. The brow notch is visible above the near eye. Check the bridge, chin and back of skull against the right profile.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-three-quarter-left" data-azimuth="315">
+<a class="photo" href="images/head-three-quarter-left.png" aria-label="Inspect Head three quarter left">
+<img src="images/head-three-quarter-left.png" alt="Head three quarter left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head three quarter left</h2><small title="Target direction, not a measured camera">Az -45° · El +0°</small><p>The short gap in the near eyebrow belongs to his anatomical left. Use the plane between temple and ear and the shape of the cheek beside the nose.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-high">
+<a class="photo" href="images/head-high.png" aria-label="Inspect Head high">
+<img src="images/head-high.png" alt="Head high" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head high</h2><small title="Target direction, not a measured camera">Az +0° · El +35°</small><p>Scalp curvature, brow projection and top of the nose are clear. His gaze drops and his chin is tucked a little. Use the level portrait for eye-line and the profiles for neck pitch.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-low">
+<a class="photo" href="images/head-low.png" aria-label="Inspect Head low">
+<img src="images/head-low.png" alt="Head low" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head low</h2><small title="Target direction, not a measured camera">Az +0° · El -25°</small><p>The underside of the nose, lower lip and beard are visible. The lifted gaze is specific to this view. The beard still obscures his jawbone.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Head" id="head-crown">
+<a class="photo" href="images/head-crown.png" aria-label="Inspect Head crown">
+<img src="images/head-crown.png" alt="Head crown" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Head &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Head crown</h2><small title="Target direction, not a measured camera">Az +0° · El +90°</small><p>The nose points down the image, ears are separated, nape above, right temple scar at lower left. Use this to check the skull outline. Individual freckles are illustrative.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-front" data-azimuth="0">
+<a class="photo" href="images/body-front.png" aria-label="Inspect Body front">
+<img src="images/body-front.png" alt="Body front" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body front</h2><small title="Target direction, not a measured camera">Az +0° · El +0°</small><p>Use the silhouette and the eye, belt, hem and sole levels here for body proportions. The pouch hangs just in front of the left hip. Two small darns sit on the right front of the wool.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-three-quarter-right" data-azimuth="45">
+<a class="photo" href="images/body-three-quarter-right.png" aria-label="Inspect Body three quarter right">
+<img src="images/body-three-quarter-right.png" alt="Body three quarter right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body three quarter right</h2><small title="Target direction, not a measured camera">Az +45° · El +0°</small><p>Use for depth of the upper arm, plane of the chest and how the skirt hangs from the belt. The two repairs are on his right, opposite the purse.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-profile-right" data-azimuth="90">
+<a class="photo" href="images/body-profile-right.png" aria-label="Inspect Body profile right">
+<img src="images/body-profile-right.png" alt="Body profile right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body profile right</h2><small title="Target direction, not a measured camera">Az +90° · El +0°</small><p>The bag is on the far side. The near shoulder, belly, belt and hem show the side outline. Use the close profile for the exact head shape.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-rear-right" data-azimuth="135">
+<a class="photo" href="images/body-rear-right.png" aria-label="Inspect Body rear right">
+<img src="images/body-rear-right.png" alt="Body rear right" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body rear right</h2><small title="Target direction, not a measured camera">Az +135° · El +0°</small><p>Right ear, right forearm, back neckline, shoulder seam and uninterrupted rear belt read clearly. The pouch is correctly hidden. Use the back view to set the hem height.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-back" data-azimuth="180">
+<a class="photo" href="images/body-back.png" aria-label="Inspect Body back">
+<img src="images/body-back.png" alt="Body back" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body back</h2><small title="Target direction, not a measured camera">Az +180° · El +0°</small><p>Use this for shoulder slope, unbroken back of the belt, sleeve seams and the gathered fabric at the waist. Both heels are planted. The purse sits out of view toward the front.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-rear-left" data-azimuth="225">
+<a class="photo" href="images/body-rear-left.png" aria-label="Inspect Body rear left">
+<img src="images/body-rear-left.png" alt="Body rear left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body rear left</h2><small title="Target direction, not a measured camera">Az -135° · El +0°</small><p>Left shoulder and the left side of the skull are clear. Only a little of the purse shows behind the arm. The shoe tie and cloth gathering vary slightly with the view.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-profile-left" data-azimuth="270">
+<a class="photo" href="images/body-profile-left.png" aria-label="Inspect Body profile left">
+<img src="images/body-profile-left.png" alt="Body profile left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body profile left</h2><small title="Target direction, not a measured camera">Az -90° · El +0°</small><p>The left hand passes close to the purse and partly covers its lower edge. Allow clearance in the arm swing. Use the front for buckle position.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-three-quarter-left" data-azimuth="315">
+<a class="photo" href="images/body-three-quarter-left.png" aria-label="Inspect Body three quarter left">
+<img src="images/body-three-quarter-left.png" alt="Body three quarter left" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body three quarter left</h2><small title="Target direction, not a measured camera">Az -45° · El +0°</small><p>Shows the left belt loop and width of the pouch against the gathered wool. Use the frontal stance to set the foot spread.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-high">
+<a class="photo" href="images/body-high.png" aria-label="Inspect Body high">
+<img src="images/body-high.png" alt="Body high" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body high</h2><small title="Target direction, not a measured camera">Az +0° · El +25°</small><p>The tops of his shoes, shoulders and neckline are visible. He looks up slightly toward the lens. The lower legs are foreshortened, so use the level front for length.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-low">
+<a class="photo" href="images/body-low.png" aria-label="Inspect Body low">
+<img src="images/body-low.png" alt="Body low" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body low</h2><small title="Target direction, not a measured camera">Az +0° · El -10°</small><p>Shallow low view exposes the back lip of the hem and hollow of the sleeves. The chin is raised a little and the tunic flares slightly farther outward.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Body" id="body-back-high">
+<a class="photo" href="images/body-back-high.png" aria-label="Inspect Body back high">
+<img src="images/body-back-high.png" alt="Body back high" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Body &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Body back high</h2><small title="Target direction, not a measured camera">Az +180° · El +25°</small><p>Clear shoulder slopes, rear collar, narrow belt and grouped folds down the back. The two heels are distinct. The apparent sole lengths depend on camera height.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Detail" id="collar">
+<a class="photo" href="images/collar.png" aria-label="Inspect Collar">
+<img src="images/collar.png" alt="Collar" loading="lazy" width="1536" height="1024"></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1536 × 1024</span>
+<h2>Collar</h2><p>The folded wool edging meets at the bottom of the short slit. Linen peeks through behind the edge. The right shoulder seam is visible but the ear is outside the frame.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Detail" id="waist">
+<a class="photo" href="images/waist.png" aria-label="Inspect Waist">
+<img src="images/waist.png" alt="Waist" loading="lazy" width="1536" height="1024"></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1536 × 1024</span>
+<h2>Waist</h2><p>Buckle, folded end and the pouch attachment on his left front are visible. Use the front body for overall size. Check how the belt pin engages before making moving hardware.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Detail" id="foot-side">
+<a class="photo" href="images/foot-side.png" aria-label="Inspect Foot side">
+<img src="images/foot-side.png" alt="Foot side" loading="lazy" width="1536" height="1024"></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1536 × 1024</span>
+<h2>Foot side</h2><p>Outside of the planted right shoe. The toe, heel, thin flexible sole, thong loops and bunching at the ankle are all readable. Match the knot to this view when other angles differ.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Detail" id="foot-sole">
+<a class="photo" href="images/foot-sole.png" aria-label="Inspect Foot sole">
+<img src="images/foot-sole.png" alt="Foot sole" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Foot sole</h2><p>Full perimeter of the sole is readable, with rounded toe above, heel below and rubbed areas across the ball and outer heel. The seam is a design assumption.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Detail" id="hand-back">
+<a class="photo" href="images/hand-back.png" aria-label="Inspect Hand back">
+<img src="images/hand-back.png" alt="Hand back" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Hand back</h2><p>Right hand with all five digits visible, thumb on the right of the image. Nails and small nicks show the work he does. This crop brings the cuff close to the wrist. Use the full body for sleeve length.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Detail" id="hand-palm">
+<a class="photo" href="images/hand-palm.png" aria-label="Inspect Hand palm">
+<img src="images/hand-palm.png" alt="Hand palm" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Hand palm</h2><p>Corresponding right palm with thumb at image left and all four fingertips distinct. Look for the pads at the base of the fingers and the high mound of the thumb. Wrist is visible, cuff out of view.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Detail" id="grip">
+<a class="photo" href="images/grip.png" aria-label="Inspect Grip">
+<img src="images/grip.png" alt="Grip" loading="lazy" width="1536" height="1024"></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1536 × 1024</span>
+<h2>Grip</h2><p>Right forearm enters from the right, with the thumb closing over the top of the grip. All four bent fingers and the wooden shaft are legible. Check finger clearance against the actual prop diameter.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Expression" id="blink">
+<a class="photo" href="images/blink.png" aria-label="Inspect Blink">
+<img src="images/blink.png" alt="Blink" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Expression &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Blink</h2><p>Both lash lines meet while the lips and lower face stay at rest. Retain the brow notch and the scar as the skin of the eyelid moves.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Expression" id="jaw-open">
+<a class="photo" href="images/jaw-open.png" aria-label="Inspect Jaw open">
+<img src="images/jaw-open.png" alt="Jaw open" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Expression &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Jaw open</h2><p>A quiet vowel opens the lips and lowers the beard with the chin. The lips, tongue and teeth provide a front view only. Jaw hinge and individual teeth need their own modeling decisions.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Expression" id="smile">
+<a class="photo" href="images/smile.png" aria-label="Inspect Smile">
+<img src="images/smile.png" alt="Smile" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Expression &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Smile</h2><p>The cheeks rise into the lower lids. The pale scar bends and creases with the right cheek while the lip corners lift beneath the moustache.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Motion" id="idle">
+<a class="photo" href="images/idle.png" aria-label="Inspect Idle">
+<img src="images/idle.png" alt="Idle" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Motion &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Idle</h2><p>Quarter turn with his right foot nearer the lens and the left turned outward. Shoulders have settled, weight shift is subtle. He looks into the distance with relaxed hands.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Motion" id="walk-contact">
+<a class="photo" href="images/walk-contact.png" aria-label="Inspect Walk contact">
+<img src="images/walk-contact.png" alt="Walk contact" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Motion &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Walk contact</h2><p>With the near arm back, the front heel and rear toe make separate contacts. The stride is long and the arm swing broad. Use this to stage the pose and adjust step length on the rig.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Motion" id="walk-passing">
+<a class="photo" href="images/walk-passing.png" aria-label="Inspect Walk passing">
+<img src="images/walk-passing.png" alt="Walk passing" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Motion &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Walk passing</h2><p>Near right foot flat beneath the body and far foot clear of the floor. The far knee is partly hidden by the tunic. Read the ankle clearance and weight shift from this view.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Motion" id="walk-opposite">
+<a class="photo" href="images/walk-opposite.png" aria-label="Inspect Walk opposite">
+<img src="images/walk-opposite.png" alt="Walk opposite" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Motion &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Walk opposite</h2><p>The right arm now swings forward as the nearer toe pushes off. The front heel is planted. The wool hem and apparent buckle position shift relative to the other contact.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Motion" id="reach">
+<a class="photo" href="images/reach.png" aria-label="Inspect Reach">
+<img src="images/reach.png" alt="Reach" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Motion &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Reach</h2><p>Raised right arm, open fingers, planted feet and diagonal tension across the tunic. The hand is foreshortened and the side of his face with the scar turns away.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Motion" id="crouch">
+<a class="photo" href="images/crouch.png" aria-label="Inspect Crouch">
+<img src="images/crouch.png" alt="Crouch" loading="lazy" width="1086" height="1448"></a>
+<div class="caption"><span>Motion &nbsp; / &nbsp; 1086 × 1448</span>
+<h2>Crouch</h2><p>Both soles are planted. The hem hangs between the knees and the pouch rests against the raised left thigh. Check cloth against knees and the purse against the belt in a rigged squat.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Motion" id="field">
+<a class="photo" href="images/field.png" aria-label="Inspect Field">
+<img src="images/field.png" alt="Field" loading="lazy" width="1536" height="1024"></a>
+<div class="caption"><span>Motion &nbsp; / &nbsp; 1536 × 1024</span>
+<h2>Field</h2><p>A pause over the hoe. Use the shoulder load, two-handed grip and squint as acting cues. The blade is out of frame, and minor repairs differ from the studio tunic.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article>
+<article data-group="Motion" id="watch">
+<a class="photo" href="images/watch.png" aria-label="Inspect Watch">
+<img src="images/watch.png" alt="Watch" loading="lazy" width="1536" height="1024"></a>
+<div class="caption"><span>Motion &nbsp; / &nbsp; 1536 × 1024</span>
+<h2>Watch</h2><p>An alert stance with the spear in his right hand and a shield and cloak on the left. The equipment and weather are interpretations. Keep the uncovered reference shoulders for the base mesh.</p>
+<button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></article></section>
+<aside><h2>Before modeling</h2><p>Height is unknown. Work in relative proportions until a scale is chosen.</p><ul><li>Use the neutral front and true profiles for proportions. Requested camera directions are approximate.</li><li>The beard obscures the jawline. Cloth folds, repairs, small skin marks and belt fittings vary across the set. Keep the main scar on his right and the purse on his left.</li><li>The walking poses are separate studies. Test stride length, foot contact and timing on a rig. Props and off-camera surfaces have no measured dimensions.</li></ul></aside>
+<footer><span>Character reference &nbsp; / &nbsp; Martim Anes</span><a href="#board">Back to views ↑</a></footer>
+</main>
+<dialog aria-label="Image comparison">
+<div class="toolbar">
+<div class="links"><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button><span id="position" aria-live="polite"></span></div>
+<div class="links"><button id="out" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="in" aria-label="Zoom in">+</button><button id="close">Close</button></div>
+</div>
+<div id="pair"></div>
+</dialog>
+<script>
+"use strict";
+const $ = selector => document.querySelector(selector);
+const tiles = [...document.querySelectorAll("article")];
+const dialog = $("dialog"), pair = $("#pair");
+let pinned = null, current, zoom = 1, offsetX = 0, offsetY = 0;
+const title = t => t.querySelector("h2").textContent;
+const visible = () => tiles.filter(t => !t.hidden && t !== pinned);
+const controls = [...new Set(["All", ...tiles.map(t => t.dataset.group)])];
+for (const group of controls) {
+  const b = document.createElement("button");
+  b.textContent = group;
+  b.setAttribute("aria-pressed", group === "All");
+  b.onclick = () => {
+    for (const item of $("nav").children) item.setAttribute("aria-pressed", item === b);
+    for (const t of tiles) t.hidden = group !== "All" && group !== t.dataset.group;
+  };
+  $("nav").append(b);
+}
+function refresh() {
+  $("#hint").textContent = pinned ? title(pinned) + " pinned. Open another view to compare." :
+    "Select an image to inspect it, or pin two views to compare.";
+  for (const t of tiles) {
+    const b = t.querySelector(".pin");
+    b.hidden = false;
+    b.setAttribute("aria-pressed", pinned === t);
+    b.textContent = t === pinned ? "Unpin" : pinned ? "Compare with pinned view" : "Pin for comparison";
+    t.classList.toggle("selected", pinned === t);
+  }
+}
+function transform() {
+  const limit = (zoom - 1) / 2;
+  const clamp = n => Math.max(-limit, Math.min(limit, n));
+  offsetX = clamp(offsetX);
+  offsetY = clamp(offsetY);
+  for (const img of pair.querySelectorAll("img")) {
+    img.style.transform = "translate(" + offsetX*100 + "%," + offsetY*100 + "%) scale(" + zoom + ")";
+    img.style.cursor = zoom > 1 ? "grab" : "zoom-in";
+  }
+  $("#fit").textContent = zoom === 1 ? "Fit" : Math.round(zoom * 100) + "% · Fit";
+  $("#out").disabled = zoom <= 1;
+  $("#in").disabled = zoom >= 8;
+}
+function setZoom(scale) {
+  const before = zoom;
+  zoom = Math.min(8, Math.max(1, scale));
+  offsetX *= zoom / before;
+  offsetY *= zoom / before;
+  transform();
+}
+function pane(t) {
+  const figure = document.createElement("figure"), frame = document.createElement("div");
+  frame.className = "window";
+  const img = t.querySelector("img").cloneNode();
+  img.loading = "eager";
+  img.draggable = false;
+  frame.append(img);
+  let drag;
+  frame.onpointerdown = e => {
+    frame.setPointerCapture(e.pointerId);
+    drag = { x: e.clientX, y: e.clientY, ox: offsetX, oy: offsetY };
+  };
+  frame.onpointermove = e => {
+    if (!drag) return;
+    offsetX = drag.ox + (e.clientX - drag.x) / frame.clientWidth;
+    offsetY = drag.oy + (e.clientY - drag.y) / frame.clientHeight;
+    transform();
+  };
+  frame.onpointerup = e => {
+    if (drag && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 5) setZoom(zoom === 1 ? 2 : 1);
+    drag = null;
+  };
+  frame.onpointercancel = () => { drag = null; };
+  const caption = document.createElement("figcaption"), a = document.createElement("a");
+  a.href = img.src; a.textContent = title(t) + " ↗"; a.target = "_blank"; a.rel = "noopener";
+  const angles = t.querySelector("small");
+  caption.append(a, angles ? angles.textContent + " · " : "", t.querySelector("p").textContent);
+  figure.append(frame, caption);
+  return figure;
+}
+function show(t) {
+  turn = null;
+  current = t;
+  if (t === pinned) {
+    pinned = null;
+    refresh();
+  }
+  const set = visible();
+  pair.replaceChildren(...(pinned ? [pane(pinned), pane(t)] : [pane(t)]));
+  $("#prev").disabled = $("#next").disabled = set.length <= 1;
+  $("#position").textContent = (set.indexOf(t) + 1) + " / " + set.length;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
+const pairs = [];
+const seen = new Set();
+for (const head of tiles.filter(t => t.dataset.group === "Head" && t.hasAttribute("data-azimuth"))) {
+  const az = head.dataset.azimuth;
+  const body = tiles.find(t => t.dataset.group === "Body" && t.dataset.azimuth === az);
+  if (body && !seen.has(az)) {
+    pairs.push({head, body, az: Number(az)});
+    seen.add(az);
+  }
+}
+let turn = null;
+function showAngle(index) {
+  turn = (index + pairs.length) % pairs.length;
+  const {head, body, az} = pairs[turn];
+  pair.replaceChildren(pane(head), pane(body));
+  $("#position").textContent = (az > 180 ? az - 360 : az) + "°  ·  " + (turn + 1) + " / " + pairs.length;
+  $("#prev").disabled = $("#next").disabled = false;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
+function move(step) {
+  if (turn !== null) { showAngle(turn + step); return; }
+  const set = visible();
+  if (set.length) show(set[(set.indexOf(current) + step + set.length) % set.length]);
+}
+if (typeof dialog.showModal === "function") {
+  if (pairs.length > 1) {
+    $("#orbit").hidden = false;
+    $("#orbit").onclick = () => showAngle(0);
+    dialog.onclose = () => { turn = null; };
+  }
+  for (const t of tiles) {
+    t.querySelector(".photo").onclick = e => {
+      if (!e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); show(t); }
+    };
+    t.querySelector(".pin").onclick = () => {
+      if (pinned && pinned !== t) show(t);
+      else { pinned = t === pinned ? null : t; refresh(); }
+    };
+  }
+  refresh();
+  $("#next").onclick = () => move(1);
+  $("#prev").onclick = () => move(-1);
+  $("#fit").onclick = () => setZoom(1);
+  $("#out").onclick = () => setZoom(zoom / 1.5);
+  $("#in").onclick = () => setZoom(zoom * 1.5);
+  $("#close").onclick = () => dialog.close();
+  dialog.onkeydown = e => {
+    if (e.key === "ArrowRight") move(1);
+    if (e.key === "ArrowLeft") move(-1);
+  };
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "shot": {
+    "id": "body-front",
+    "group": "Body",
+    "guide": "Front, balanced low A stance, relaxed separate fingers, level hips and both soles flat.",
+    "references": [
+      "head-front"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/body-front.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+  "prompt": "Use case: identity-preserve\nUse image 1 as the exact likeness and neckline of this original character, Martim Anes, a 52-year-old farmer and veteran on foot, northern Portugal, around the year 1150. Create one ultra-realistic native high-resolution vertical 3:4 full-length reference photograph of him. The same face and skin, bald scalp, dark brows, long pale old scar around his own RIGHT eye on screen LEFT, small notch in the other brow, solid black-brown and silver beard with white in the chin. Strong mature build earned by field work. Medium height, about seven and a half heads tall, thick neck, very broad slightly sloping shoulders, deep rib cage, powerful thick forearms, heavy knuckled hands, compact strong thighs and calves, solid waist with a little softness. Natural resting stance. Look of a real living person of that age, utterly grounded.\nPractical clothing of modest means. At neck copy exactly the round bound neckline with small plain vertical slit in the russet outer tunic and unbleached flax shirt underneath in image 1. Faded earthy brick-red russet wool tunic to just ABOVE the knees, elbow-length outer sleeves. The cream linen undershirt sleeves are rolled up into a narrow cuff just BELOW each elbow, leaving his sun-browned forearms exposed. Natural hand-sewn seams, small areas of discreet mending, rubbed fiber and ground-in earth near the hem. A single narrow worn dark brown leather belt with plain little dull iron D buckle, short hanging belt end. One small simple brown drawstring leather purse attached on HIS LEFT hip (screen RIGHT) only. Dark charcoal natural wool hose close over each leg, feet in simple worn dark chestnut medieval soft leather round-toed turnshoes, ankle height with small leather thong ties, thin flat stitched leather soles. No rubber, modern eyelets, heel blocks, modern stitching, trousers, luxury, armor, cloak, jewelry, hat, helmet, weapons or tools. No costume theatrics.\nTrue frontal full figure. Facing lens directly, level chin, expression at rest. Neutral low A pose with both arms angled OUT from his torso, about 20 degrees. Both empty hands visibly clear of his pouch and tunic. Fingers relaxed, individually readable, palms facing inward, both soles planted flat, feet parallel hip width apart. Head to toe, high image occupancy with full outline in view including the whole dome and both shoes with 3 percent margin above and below. Long lens at navel height, level verticals, very little perspective. Match soft natural diffuse daylight and pale cool grey seamless studio backdrop in the first photo. Cool grey floor with very subtle contact shadow. Crisp, honest photographic texture. One person in one image, no inset portrait, text, labels, diagram, border or watermark.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017"
+  },
+  "note": "Use the silhouette and the eye, belt, hem and sole levels here for body proportions. The pouch hangs just in front of the left hip. Two small darns sit on the right front of the wool."
+}

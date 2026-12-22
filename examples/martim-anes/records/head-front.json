@@ -1,0 +1,21 @@
+{
+  "shot": {
+    "id": "head-front",
+    "group": "Head",
+    "guide": "Front, neutral jaw, level eyes, straight gaze. Read both ears, hairline and chin.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-front.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+  "prompt": "Use case: photorealistic-natural\nMake one exceptional, native high-resolution vertical 3:4 documentary studio photograph of a living man. An original fictional person, Martim Anes, 52 years old, a small farmer and veteran of many campaigns on foot in the northern Portuguese hill country outside Lamego around 1150. An intimate neutral face reference for a sculptor. He must look like someone you could meet, with a very individual, subtle expression. Deeply tired but alert, steady, quietly kind brown eyes under heavy dark brows. Head completely BALD from forehead to nape, no fringe. Sun-browned olive skin, a slight warm flush and uneven freckling on exposed scalp, cheeks and nose. Deep horizontal forehead furrows, creases from squinting in the fields and living outdoors, strong high cheekbones, a once-broken broad prominent nose with an irregular bridge, a solid square jaw and thick neck. A short, dense, slightly unruly dark beard with coarse individual silver threads concentrated on his chin, a dark grey-streaked moustache over closed lips. He has a memorable HEALED old blade scar on his own RIGHT side, viewer LEFT in this frontal view. A narrow pale slightly depressed diagonal line, beginning near his right temple beside the outer brow and crossing his right cheekbone down and inward toward the middle of that cheek. Leave the eye intact. A small old notch in one brow. Mature scars, no fresh cuts, no blood. Skin has pores, tiny sun spots, creases and fine hairs, no stylized scratches or excessive dirt. At base of thick neck show just the top of an undyed flax linen shirt inside a plain faded russet wool tunic with a small unfastened center neck slit. No armor, jewelry, head covering or modern elements.\nA single close portrait with the complete dome of his skull, both ears, entire beard and top of shoulders in shot. Leave 5 percent clear space above scalp. Level camera directly in front at eye height. Center nose on the vertical axis, gaze straight toward the lens, jaw resting. True skin and hair color. Soft diffuse daylight wrapping from high camera left with generous fill on opposite side. Smooth pale cool grey seamless background. 100mm portrait lens at f/11, crisp details from lashes to ears, natural tonal range, look of a real untreated camera exposure. No retouching, artificial sharpening, stylized color grade, vignette, rim light, theatrical grimace, fantasy warrior tropes, illustration, title, borders, collage or watermark.",
+  "source": null,
+  "inputs": {},
+  "note": "Primary likeness. His right temple scar curves past the outside of his right eye onto the cheek, on the left of this image. A separate narrow gap cuts his left brow. Keep both eyes intact."
+}

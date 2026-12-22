@@ -6,6 +6,19 @@ Reusable skills for taking a game character from an idea to production. Each ski
 
 Give [the first skill](skills/create-character-reference/SKILL.md) a description. It designs one original character, generates separate high-resolution views and collects the accepted images in an offline gallery for artists and models. Use it before building a mesh or rig.
 
+### Martim Anes · Farmer and foot soldier
+
+<p>
+  <a href="examples/martim-anes/README.md"><img src="examples/martim-anes/images/field.png" width="49%" alt="Martim working a hillside field near Lamego in the morning"></a>
+  <a href="examples/martim-anes/README.md"><img src="examples/martim-anes/images/watch.png" width="49%" alt="The same man on watch at a gate, holding a spear in the rain"></a>
+</p>
+
+**[Browse Martim’s 40-image gallery](examples/martim-anes/README.md)** · [Modeling notes](examples/martim-anes/HANDOFF.md) · [Prompts and image references](examples/martim-anes/manifest.json)
+
+A farmer’s callused hands grip a hoe in one scene and a spear in the other. The full set includes 22 neutral head and body views, seven close-ups, three expressions, six movement studies and these two scenes.
+
+### Edda Vale · Lighthouse keeper
+
 <p>
   <img src="examples/edda-vale/images/head-front.png" width="24%" alt="Edda Vale, neutral portrait">
   <img src="examples/edda-vale/images/head-profile-right.png" width="24%" alt="Edda's right profile with a silver streak at her temple">
@@ -13,7 +26,7 @@ Give [the first skill](skills/create-character-reference/SKILL.md) a description
   <img src="examples/edda-vale/images/walk-contact.png" width="24%" alt="Side view of a heel strike">
 </p>
 
-[Explore the 24-view study](examples/edda-vale/HANDOFF.md) · [Read the exact prompts](examples/edda-vale/manifest.json) · [Try a stylized creature plan](examples/rill/README.md)
+[Explore Edda’s 24-view study](examples/edda-vale/HANDOFF.md) · [Read the exact prompts](examples/edda-vale/manifest.json) · [Try a stylized creature plan](examples/rill/README.md)
 
 ## Get started
 
@@ -43,6 +56,10 @@ The installer copies just this skill and the MIT license to `$CODEX_HOME/skills`
 Start a fresh Codex session. Select Astra if available and use the skill name followed by your brief.
 
 ```text
+$create-character-reference A strong, bald farmer and veteran foot soldier from medieval northern Portugal. Show years in the fields and old battle scars in his face. Ultra-realistic photography. Add two scenes to the full set, working the soil and standing watch.
+```
+
+```text
 $create-character-reference Edda Vale, a 49-year-old lighthouse keeper with a silver streak at her right temple. Ochre work jacket, teal kerchief. Ultra-realistic photography. Prepare a modeling set for Blender CLI.
 ```
 
@@ -67,7 +84,7 @@ The last example prompts you to choose ultra-realistic photography or a specific
 
 Ask for a different selection when you need one. The skill adapts these human starting points to the actual character. Each image uses the approved references for the details it needs. Close-ups are generated separately so a hand or eyelid gets its own image.
 
-Open [the example gallery](examples/edda-vale/index.html) **locally after downloading**. Choose **Compare angles** and use the arrow keys to turn the face and body together. To compare any two views, pin one, open another and drag at a shared zoom. The example includes 24 native 1086 × 1448 PNGs. Edda has all 22 neutral views plus a hand study and a walking pose. GitHub shows HTML source in the file viewer.
+After downloading, open `examples/martim-anes/index.html` or `examples/edda-vale/index.html` in a browser. Choose **Compare angles** and use the arrow keys to turn the face and body together. To compare any two views, pin one, open another and drag at a shared zoom. On GitHub, use [Martim’s illustrated gallery](examples/martim-anes/README.md) to view the originals directly.
 
 - `HANDOFF.md` identifies the design choices and visible discrepancies.
 - `manifest.json` carries ordered image references, file hashes, actual dimensions and prompts for the next tool or model.
@@ -86,7 +103,9 @@ python skills/create-character-reference/scripts/reference_pack.py verify exampl
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P skills/create-character-reference/scripts/blender_board.py -- examples/edda-vale/manifest.json Edda.blend
 ```
 
-In `Edda.blend`, choose **Head angles** or **Body angles** and enter Camera View with Numpad 0. Step through frames 1–8 to turn through 360° in 45° increments. Frames 9–11 check the forms from above and below. Each camera has its original image packed as a viewport background. Return to **Character references** for the full board.
+For Martim’s full set, replace `examples/edda-vale` with `examples/martim-anes` in both commands and save as `Martim.blend`.
+
+In either Blender file, choose **Head angles** or **Body angles** and enter Camera View with Numpad 0. Step through frames 1–8 to turn through 360° in 45° increments. Frames 9–11 check the forms from above and below. Each camera has its original image packed as a viewport background. Return to **Character references** for the full board.
 
 For Blender CLI, use the [frame selection example](skills/create-character-reference/references/pack-workflow.md#optional-blender-board). The manifest records signed camera targets and the exact frame order. The camera transforms are starting estimates. Fit landmarks and scale before modeling.
 
@@ -100,7 +119,12 @@ Add each new skill under `skills/<skill-name>/` with its own `SKILL.md`. Include
 python -m unittest discover -s tests -v
 ```
 
-To exercise gallery controls, run `python tests/check_gallery.py examples/edda-vale/index.html` in an environment with Playwright and Chromium. Set `CHROMIUM_BIN` if needed.
+To exercise gallery controls, run the following with Playwright and Chromium. Set `CHROMIUM_BIN` if needed.
+
+```sh
+python tests/check_gallery.py examples/martim-anes/index.html
+python tests/check_gallery.py examples/edda-vale/index.html
+```
 
 ## License
 

@@ -1,0 +1,1156 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "brief": {
+    "name": "Martim Anes",
+    "description": "A 52-year-old farmer and veteran foot soldier from the hills outside Lamego in northern Portugal, imagined around 1150. A lifetime outdoors shows in his face, shoulders and hands.",
+    "style": {
+      "kind": "ultra-realistic",
+      "direction": "Natural photographic realism. Diffuse daylight, a plain cool grey background and fine, unretouched detail."
+    },
+    "generator": "OpenAI built-in image generator, using original generated images as references.",
+    "identity": [
+      "Bald dome with sun spots, strong dark eyebrows, deep brown eyes, a broad irregular nose and a short black-brown beard with silver concentrated at the chin.",
+      "A long pale scar descends from his right temple around the outer corner of his right eye and inward over the cheek. A small separate notch crosses his left eyebrow. Keep both eyes intact.",
+      "Deep chest, powerful bare forearms and substantial hands. Round split neck and elbow-length russet wool over rolled unbleached linen, with two small repairs on his right front.",
+      "Round iron-coloured buckle with a short hanging end, one little leather drawstring purse on his left front hip, charcoal wool hose and brown thong-tied ankle shoes. No helmet."
+    ],
+    "height_cm": null,
+    "assumptions": [
+      "His name, age, history, facial landmarks, clothing and equipment are original design decisions. He is fictional.",
+      "Twelfth-century Lamego is the chosen context. The precise cut and dyes of the clothes are interpretations.",
+      "The ordinary working clothes double as the base layer for service on foot. The field and watch images show the two occupations. Their surroundings, props and light are illustrative.",
+      "See HISTORY.md for the historical sources and the choices made for this character."
+    ],
+    "limitations": [
+      "Use the neutral front and true profiles for proportions. Requested camera directions are approximate.",
+      "The beard obscures the jawline. Cloth folds, repairs, small skin marks and belt fittings vary across the set. Keep the main scar on his right and the purse on his left.",
+      "The walking poses are separate studies. Test stride length, foot contact and timing on a rig. Props and off-camera surfaces have no measured dimensions."
+    ]
+  },
+  "views": [
+    {
+      "shot": {
+        "id": "head-front",
+        "group": "Head",
+        "guide": "Front, neutral jaw, level eyes, straight gaze. Read both ears, hairline and chin.",
+        "references": [],
+        "target": {
+          "azimuth_deg": 0,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/head-front.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+      "prompt": "Use case: photorealistic-natural\nMake one exceptional, native high-resolution vertical 3:4 documentary studio photograph of a living man. An original fictional person, Martim Anes, 52 years old, a small farmer and veteran of many campaigns on foot in the northern Portuguese hill country outside Lamego around 1150. An intimate neutral face reference for a sculptor. He must look like someone you could meet, with a very individual, subtle expression. Deeply tired but alert, steady, quietly kind brown eyes under heavy dark brows. Head completely BALD from forehead to nape, no fringe. Sun-browned olive skin, a slight warm flush and uneven freckling on exposed scalp, cheeks and nose. Deep horizontal forehead furrows, creases from squinting in the fields and living outdoors, strong high cheekbones, a once-broken broad prominent nose with an irregular bridge, a solid square jaw and thick neck. A short, dense, slightly unruly dark beard with coarse individual silver threads concentrated on his chin, a dark grey-streaked moustache over closed lips. He has a memorable HEALED old blade scar on his own RIGHT side, viewer LEFT in this frontal view. A narrow pale slightly depressed diagonal line, beginning near his right temple beside the outer brow and crossing his right cheekbone down and inward toward the middle of that cheek. Leave the eye intact. A small old notch in one brow. Mature scars, no fresh cuts, no blood. Skin has pores, tiny sun spots, creases and fine hairs, no stylized scratches or excessive dirt. At base of thick neck show just the top of an undyed flax linen shirt inside a plain faded russet wool tunic with a small unfastened center neck slit. No armor, jewelry, head covering or modern elements.\nA single close portrait with the complete dome of his skull, both ears, entire beard and top of shoulders in shot. Leave 5 percent clear space above scalp. Level camera directly in front at eye height. Center nose on the vertical axis, gaze straight toward the lens, jaw resting. True skin and hair color. Soft diffuse daylight wrapping from high camera left with generous fill on opposite side. Smooth pale cool grey seamless background. 100mm portrait lens at f/11, crisp details from lashes to ears, natural tonal range, look of a real untreated camera exposure. No retouching, artificial sharpening, stylized color grade, vignette, rim light, theatrical grimace, fantasy warrior tropes, illustration, title, borders, collage or watermark.",
+      "source": null,
+      "inputs": {},
+      "note": "Primary likeness. His right temple scar curves past the outside of his right eye onto the cheek, on the left of this image. A separate narrow gap cuts his left brow. Keep both eyes intact."
+    },
+    {
+      "shot": {
+        "id": "body-front",
+        "group": "Body",
+        "guide": "Front, balanced low A stance, relaxed separate fingers, level hips and both soles flat.",
+        "references": [
+          "head-front"
+        ],
+        "target": {
+          "azimuth_deg": 0,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/body-front.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+      "prompt": "Use case: identity-preserve\nUse image 1 as the exact likeness and neckline of this original character, Martim Anes, a 52-year-old farmer and veteran on foot, northern Portugal, around the year 1150. Create one ultra-realistic native high-resolution vertical 3:4 full-length reference photograph of him. The same face and skin, bald scalp, dark brows, long pale old scar around his own RIGHT eye on screen LEFT, small notch in the other brow, solid black-brown and silver beard with white in the chin. Strong mature build earned by field work. Medium height, about seven and a half heads tall, thick neck, very broad slightly sloping shoulders, deep rib cage, powerful thick forearms, heavy knuckled hands, compact strong thighs and calves, solid waist with a little softness. Natural resting stance. Look of a real living person of that age, utterly grounded.\nPractical clothing of modest means. At neck copy exactly the round bound neckline with small plain vertical slit in the russet outer tunic and unbleached flax shirt underneath in image 1. Faded earthy brick-red russet wool tunic to just ABOVE the knees, elbow-length outer sleeves. The cream linen undershirt sleeves are rolled up into a narrow cuff just BELOW each elbow, leaving his sun-browned forearms exposed. Natural hand-sewn seams, small areas of discreet mending, rubbed fiber and ground-in earth near the hem. A single narrow worn dark brown leather belt with plain little dull iron D buckle, short hanging belt end. One small simple brown drawstring leather purse attached on HIS LEFT hip (screen RIGHT) only. Dark charcoal natural wool hose close over each leg, feet in simple worn dark chestnut medieval soft leather round-toed turnshoes, ankle height with small leather thong ties, thin flat stitched leather soles. No rubber, modern eyelets, heel blocks, modern stitching, trousers, luxury, armor, cloak, jewelry, hat, helmet, weapons or tools. No costume theatrics.\nTrue frontal full figure. Facing lens directly, level chin, expression at rest. Neutral low A pose with both arms angled OUT from his torso, about 20 degrees. Both empty hands visibly clear of his pouch and tunic. Fingers relaxed, individually readable, palms facing inward, both soles planted flat, feet parallel hip width apart. Head to toe, high image occupancy with full outline in view including the whole dome and both shoes with 3 percent margin above and below. Long lens at navel height, level verticals, very little perspective. Match soft natural diffuse daylight and pale cool grey seamless studio backdrop in the first photo. Cool grey floor with very subtle contact shadow. Crisp, honest photographic texture. One person in one image, no inset portrait, text, labels, diagram, border or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017"
+      },
+      "note": "Use the silhouette and the eye, belt, hem and sole levels here for body proportions. The pouch hangs just in front of the left hip. Two small darns sit on the right front of the wool."
+    },
+    {
+      "shot": {
+        "id": "head-profile-right",
+        "group": "Head",
+        "guide": "Camera on the character's right. Nose points toward screen right. Strict profile. One eye visible. Read brow, lips, jaw and back of skull. Do not mirror markings.",
+        "references": [
+          "head-front"
+        ],
+        "target": {
+          "azimuth_deg": 90,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/head-profile-right.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nStrict 90 degree RIGHT profile, camera on his anatomical right at eye level. Nose points horizontally to the RIGHT EDGE of the image. Only his right eye, right cheek, right brow and right ear visible. His skull and shoulders are both side-on. The long pale old scar IS visible on this near side. Copy the curve from the front view starting above the outer end of the right eyebrow, descending just past the outside of the eye and ending forward lower on the cheekbone. No scar behind ear or on central forehead. His gaze is level and straight ahead, toward the right of frame. Preserve the complete arc of the back of his head, the brow, the end of the nose and the beard. No head tilt. No extra hair at the back.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017"
+      },
+      "note": "Right-side depth reference. The scar runs forward from the temple over the cheek. Use the projection of nose and beard, and the outer ear and nape curve."
+    },
+    {
+      "shot": {
+        "id": "head-three-quarter-right",
+        "group": "Head",
+        "guide": "Camera on the character's right. Nose points toward screen right. Halfway between front and profile. Keep both eyes visible. Show cheek projection.",
+        "references": [
+          "head-front",
+          "head-profile-right"
+        ],
+        "target": {
+          "azimuth_deg": 45,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/head-three-quarter-right.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "2a581ebfcf0d65585cacde968c48ec523e7bbab501dba3f7d39a1dba880f3b6e",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nNeutral front three-quarter portrait. Take the camera precisely halfway between the two references, 45 degrees from frontal toward his anatomical RIGHT, level with the eyes. Both eyes visible, the far cheek flattened in projection, near right ear clear. Nose points toward the RIGHT edge, with gaze straight ahead in the SAME direction as the nose, not toward the photographer. Move camera only. Do not twist neck against shoulders. The big pale scar is clearly visible on the near side. Copy its exact path from his right profile, from the temple curving just outside the eye onto the right cheek.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+      },
+      "note": "Cross-check the scar against both the straight portrait and right profile. Its width varies. This view shows the curved path over the cheek and the actual brow projection."
+    },
+    {
+      "shot": {
+        "id": "head-profile-left",
+        "group": "Head",
+        "guide": "Camera on the character's left. Nose points toward screen left. Strict profile. One eye visible. Read brow, lips, jaw and back of skull. Do not mirror markings.",
+        "references": [
+          "head-front",
+          "head-profile-right"
+        ],
+        "target": {
+          "azimuth_deg": -90,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/head-profile-left.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nA NEW view of his opposite, unscarred cheek. Camera is on his anatomical LEFT for a strict, 90-degree profile. Nose and gaze point horizontally to screen LEFT. One eye visible. We see ONLY the man's anatomical LEFT eyebrow with its small nick, LEFT ear and LEFT cheek. That face of his has NO long scar anywhere, the long scar from the second image is entirely hidden on the far side of his skull. Do not mirror scars. Preserve the left temple as uninterrupted weathered skin. Use image 2 for the exact nose depth, dome, ear height, nape curve and silhouette of his beard. Level eyes and camera, no head cant. Keep all of nose, crown and the entire back of head in shot.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+      },
+      "note": "The left cheek is unscarred. The brow notch is visible above the near eye. Check the bridge, chin and back of skull against the right profile."
+    },
+    {
+      "shot": {
+        "id": "head-three-quarter-left",
+        "group": "Head",
+        "guide": "Camera on the character's left. Nose points toward screen left. Halfway between front and profile. Keep both eyes visible. Show cheek projection.",
+        "references": [
+          "head-front",
+          "head-profile-left"
+        ],
+        "target": {
+          "azimuth_deg": -45,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/head-three-quarter-left.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "540c8fee79bf9991f1f468f91fb2573c0e218fb3dbaabdc20b137b0e1884ce8b",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile left. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nNeutral front three-quarter portrait. Take the camera precisely halfway between the two references, 45 degrees from frontal toward his anatomical LEFT, level with the eyes. Both eyes visible, the far cheek flattened in projection, near left ear clear. Nose points toward the LEFT edge, with gaze straight ahead in the SAME direction as the nose, not toward the photographer. Move camera only. Do not twist neck against shoulders. There is NO scar anywhere on the visible near left cheek or left temple. The short notch through his left eyebrow on the near side is visible. His long scar is on the far right temple and is hidden by his face at this angle.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "head-profile-left": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b"
+      },
+      "note": "The short gap in the near eyebrow belongs to his anatomical left. Use the plane between temple and ear and the shape of the cheek beside the nose."
+    },
+    {
+      "shot": {
+        "id": "body-profile-right",
+        "group": "Body",
+        "guide": "Strict right-side profile. Nose and toes point screen right. Match neutral stance and head level.",
+        "references": [
+          "head-front",
+          "body-front",
+          "head-profile-right"
+        ],
+        "target": {
+          "azimuth_deg": 90,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/body-profile-right.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: head profile right. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nStrict 90 degree RIGHT-side profile of the whole man. Nose, chest and toes all facing screen RIGHT. Camera level at belt height. Shoulder and hip points aligned in projection. The near forearm hangs naturally alongside his tunic and the legs and feet overlap in projection. Maintain the weight, depth of chest, solid waist, and the same hem height at his knees with a continuous tunic skirt. Use the third picture for exact face and full head profile. We see his right cheek scar in profile and his RIGHT ear. His belt pouch is on the opposite, far side, hidden behind his body. No visible pouch on this side.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+      },
+      "note": "The bag is on the far side. The near shoulder, belly, belt and hem show the side outline. Use the close profile for the exact head shape."
+    },
+    {
+      "shot": {
+        "id": "body-profile-left",
+        "group": "Body",
+        "guide": "Strict left-side profile. Nose and toes point screen left. Match neutral stance and head level.",
+        "references": [
+          "head-front",
+          "body-front",
+          "head-profile-left"
+        ],
+        "target": {
+          "azimuth_deg": -90,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/body-profile-left.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "9884650de0dc98ba60205eee44bdf8c33ef3a0f50f80a757e2f97119ab5ac9c4",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: head profile left. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nStrict 90 degree LEFT-side profile of the whole man. Nose, chest and toes all facing screen LEFT. Camera level at belt height. Shoulder and hip points aligned in projection. The near forearm hangs naturally alongside his tunic and the legs and feet overlap in projection. Maintain the weight, depth of chest, solid waist, and the same hem height at his knees with a continuous tunic skirt. Use the third picture for exact face and full head profile. We see his LEFT ear and clean unscarred left cheek from image 3. His one leather purse must be visible here on the near LEFT hip, in front of the hanging forearm, partly overlapped by it. The scar belongs on his other cheek, entirely hidden by his face.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "head-profile-left": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b"
+      },
+      "note": "The left hand passes close to the purse and partly covers its lower edge. Allow clearance in the arm swing. Use the front for buckle position."
+    },
+    {
+      "shot": {
+        "id": "body-back",
+        "group": "Body",
+        "guide": "Straight rear, same low A, same heel spacing. Show seams, fasteners and heel shapes.",
+        "references": [
+          "head-front",
+          "body-front"
+        ],
+        "target": {
+          "azimuth_deg": 180,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/body-back.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nDirect BACK view, camera exactly 180 degrees behind him, level at the belt. He is facing straight away. No face visible at all. Both ears equally visible. Show the sturdy back of skull with almost imperceptible stubble, thick neck, slightly sloping broad shoulders, dropped upper sleeve seams, the unadorned BACK of the same faded russet tunic to the knees and the backs of the two calves and heels. No rear neck slit, no belt buckle at back, no rear bag or extra design. The leather belt runs across the back without ornament and the tiny bag from the front is out of sight in front at his left hip. The bottom edge is rubbed and has dried soil marks. The fabric falls in vertical folds from the belt. Retain his thick forearms and empty hands just outside the silhouette as in the front photo.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "Use this for shoulder slope, unbroken back of the belt, sleeve seams and the gathered fabric at the waist. Both heels are planted. The purse sits out of view toward the front."
+    },
+    {
+      "shot": {
+        "id": "head-back",
+        "group": "Head",
+        "guide": "Rear. Show ears, contour of bald skull, nape folds and collar. Keep the face hidden.",
+        "references": [
+          "head-front",
+          "body-back",
+          "head-profile-right"
+        ],
+        "target": {
+          "azimuth_deg": 180,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/head-back.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: body back. Image 3: head profile right. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nDirectly BEHIND his head, eye-level camera exactly 180 degrees from the portrait, as in image 2. It is the back of the skull only. The face is completely invisible, both ears show from behind, near symmetrical ear heights. Match the silhouette and neck of image 2 and arc of image 3. Bald head with just a faint stubble shadow in the occipital region, uneven tan, a few sunspots and two shallow horizontal folds on a thick muscled nape. No line of full hair and no scars on the back. See only the back of the simple rounded neckline, no slit, and a sliver of cream linen under the red-brown wool. Entire back of head, neck and a little shoulder. Avoid posing or bending him.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-back": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+        "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+      },
+      "note": "Set the ear spacing and the nape from this view. Preserve the bald shape and subtle stubble shading. Small sunspots are not stable landmarks."
+    },
+    {
+      "shot": {
+        "id": "head-rear-right",
+        "group": "Head",
+        "guide": "Rear three-quarter from the right. Halfway from profile to back. Show near ear, back of jaw and nape.",
+        "references": [
+          "head-front",
+          "head-profile-right",
+          "head-back"
+        ],
+        "target": {
+          "azimuth_deg": 135,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/head-rear-right.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "484c87fa7c300661d642672b6621eea343156a17a4f0f0e50677340cd338abc0",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 3: head back. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nA true REAR three-quarter image from BEHIND his right shoulder, halfway between the same-side profile and back views. Camera is on his right at eye level, exactly 135 degrees around from his front. Mostly the back of the bald scalp, thick nape and the near right ear on the right side of the frame. The face points AWAY to screen right, appearing only as a sliver of the near cheek with the outer edge of the jaw and beard. No eye contact, far side of face completely hidden. The chin stays level, torso points in the same direction as the head. An outer fragment of the temple scar may be visible in front of the near right ear, ONLY if the temple is visible. No marking along the ear itself or the back of his scalp.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b",
+        "head-back": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b"
+      },
+      "note": "Shows how the right ear projects from the skull and where the sideburn reaches it. The scar is a foreshortened sliver in front of that ear."
+    },
+    {
+      "shot": {
+        "id": "body-three-quarter-right",
+        "group": "Body",
+        "guide": "Front three-quarter from the right. Nose and toes point screen right. Show depth and layer overlap.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-profile-right",
+          "head-three-quarter-right"
+        ],
+        "target": {
+          "azimuth_deg": 45,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/body-three-quarter-right.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "7c61bea2962accd12c076634d747d9dc66160fe34c813b24a8904b813f823034",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body profile right. Image 4: head three quarter right. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nA front three-quarter view. The camera is halfway between images 2 and 3, 45 degrees toward his anatomical right, camera level at belt height. Nose, chest, knees and parallel feet all pointing diagonally toward screen right, without moving or twisting the neck. We see the front AND right side of the same man in full from entire crown to shoes and contact shadow. Match the face and gaze of image 4. The long curved pale scar around the near right eye is clear on the right cheek, as in image 4. The two small darns on the right of his tunic are on the near side (screen left). The leather purse, seen foreshortened on the far edge of his waist toward screen right, is attached ONLY to his anatomical LEFT front hip.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33",
+        "head-three-quarter-right": "2a581ebfcf0d65585cacde968c48ec523e7bbab501dba3f7d39a1dba880f3b6e"
+      },
+      "note": "Use for depth of the upper arm, plane of the chest and how the skirt hangs from the belt. The two repairs are on his right, opposite the purse."
+    },
+    {
+      "shot": {
+        "id": "body-rear-right",
+        "group": "Body",
+        "guide": "Rear three-quarter from the right. Show back construction, near shoulder, side seam and heel.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-back",
+          "body-profile-right",
+          "head-rear-right"
+        ],
+        "target": {
+          "azimuth_deg": 135,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/body-rear-right.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "af4cd0cd6f75cdd7dc366112ea91f96b285b28cfbbd3021359ec182f784ddb85",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body back. Image 4: body profile right. Image 5: head rear right. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nA REAR three-quarter full length portrait from BEHIND his right shoulder. Camera is halfway between rear image 3 and the right side profile of image 4, exactly 135 degrees from front around his right side at belt height. We see the back of the skull, near ear and angle of the jaw as in image 5, mostly the broad back of the plain tunic like image 3 with continuous belt stretching across his back, backs of both legs and backs and right sides of the shoes. Feet, head and chest pointed AWAY toward the RIGHT of frame together. Do not look back. Both feet flat, no stride, no weapons or extra pouches. On the near side is the strong man's RIGHT ear, a glimpse of the scar in front of it and right forearm. Purse is fully hidden around the opposite side.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-back": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+        "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33",
+        "head-rear-right": "484c87fa7c300661d642672b6621eea343156a17a4f0f0e50677340cd338abc0"
+      },
+      "note": "Right ear, right forearm, back neckline, shoulder seam and uninterrupted rear belt read clearly. The pouch is correctly hidden. Use the back view to set the hem height."
+    },
+    {
+      "shot": {
+        "id": "head-rear-left",
+        "group": "Head",
+        "guide": "Rear three-quarter from the left. Halfway from profile to back. Show near ear, back of jaw and nape.",
+        "references": [
+          "head-front",
+          "head-profile-left",
+          "head-back"
+        ],
+        "target": {
+          "azimuth_deg": -135,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/head-rear-left.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "c881d9d4f33d284c476540668a670ebc2775eecf8e27f2902be2e51d2d3acc8d",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile left. Image 3: head back. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nA true REAR three-quarter image from BEHIND his left shoulder, halfway between the same-side profile and back views. Camera is on his left at eye level, exactly 135 degrees around from his front. Mostly the back of the bald scalp, thick nape and the near left ear on the left side of the frame. The face points AWAY to screen left, appearing only as a sliver of the near cheek with the outer edge of the jaw and beard. No eye contact, far side of face completely hidden. The chin stays level, torso points in the same direction as the head. No visible cheek or temple scar from this side, as in his unmarked left profile. His long scar is on the hidden side.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "head-profile-left": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b",
+        "head-back": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b"
+      },
+      "note": "Shows slightly more of the nose than its counterpart. Use this as an oblique view of the ear and neck. The two rear angles are approximate."
+    },
+    {
+      "shot": {
+        "id": "body-three-quarter-left",
+        "group": "Body",
+        "guide": "Front three-quarter from the left. Nose and toes point screen left. Show depth and layer overlap.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-profile-left",
+          "head-three-quarter-left"
+        ],
+        "target": {
+          "azimuth_deg": -45,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/body-three-quarter-left.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "db142ccaa8b630c15313cce934d3f912e3163b0529f5e12a72a5b231f32cc1d6",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body profile left. Image 4: head three quarter left. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nA front three-quarter view. The camera is halfway between images 2 and 3, 45 degrees toward his anatomical left, camera level at belt height. Nose, chest, knees and parallel feet all pointing diagonally toward screen left, without moving or twisting the neck. We see the front AND left side of the same man in full from entire crown to shoes and contact shadow. Match the face and gaze of image 4. Keep the unscarred left cheek and small notch through his left eyebrow from image 4. His old long right cheek scar is on the far side, mostly hidden by the skull. His one purse is very visible at the near LEFT front hip just to the right of center in the frame, in front of his left forearm as in image 3. Keep the two darned spots on the opposite side of the tunic.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-profile-left": "9884650de0dc98ba60205eee44bdf8c33ef3a0f50f80a757e2f97119ab5ac9c4",
+        "head-three-quarter-left": "540c8fee79bf9991f1f468f91fb2573c0e218fb3dbaabdc20b137b0e1884ce8b"
+      },
+      "note": "Shows the left belt loop and width of the pouch against the gathered wool. Use the frontal stance to set the foot spread."
+    },
+    {
+      "shot": {
+        "id": "body-rear-left",
+        "group": "Body",
+        "guide": "Rear three-quarter from the left. Show back construction, near shoulder, side seam and heel.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-back",
+          "body-profile-left",
+          "head-rear-left"
+        ],
+        "target": {
+          "azimuth_deg": -135,
+          "elevation_deg": 0
+        }
+      },
+      "file": "images/body-rear-left.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "b166f00110c8cbe67c94c7dab3596b5d6df401abdc307015003ab05a69e64918",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body back. Image 4: body profile left. Image 5: head rear left. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nA REAR three-quarter full length portrait from BEHIND his left shoulder. Camera is halfway between rear image 3 and the left side profile of image 4, exactly 135 degrees from front around his left side at belt height. We see the back of the skull, near ear and angle of the jaw as in image 5, mostly the broad back of the plain tunic like image 3 with continuous belt stretching across his back, backs of both legs and backs and left sides of the shoes. Feet, head and chest pointed AWAY toward the LEFT of frame together. Do not look back. Both feet flat, no stride, no weapons or extra pouches. The near cheek is his unscarred anatomical LEFT, the near arm is left. The purse sits in FRONT of the left arm at the left front hip, so is almost or entirely HIDDEN by the arm. No facial scar near the left ear.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-back": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+        "body-profile-left": "9884650de0dc98ba60205eee44bdf8c33ef3a0f50f80a757e2f97119ab5ac9c4",
+        "head-rear-left": "c881d9d4f33d284c476540668a670ebc2775eecf8e27f2902be2e51d2d3acc8d"
+      },
+      "note": "Left shoulder and the left side of the skull are clear. Only a little of the purse shows behind the arm. The shoe tie and cloth gathering vary slightly with the view."
+    },
+    {
+      "shot": {
+        "id": "head-high",
+        "group": "Head",
+        "guide": "Downward front view. Read the bald dome, brow depth, eyelids and nose bridge.",
+        "references": [
+          "head-front",
+          "head-profile-right",
+          "head-profile-left"
+        ],
+        "target": {
+          "azimuth_deg": 0,
+          "elevation_deg": 35
+        }
+      },
+      "file": "images/head-high.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "411090e550f2554d9cce343b283fe223dc49ef0293fb6c858e029d5d5fbf13c3",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 3: head profile left. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nThe new photograph is taken from HIGH ABOVE him, centered on his midline 35 degrees above the horizontal in FRONT of him, aiming DOWN towards the bridge of his nose. He stands upright with his face level, gaze fixed on the far horizon well below the camera, never looking up. See a generous area of the freckled dome, the upper surfaces of the brows and nose, mostly eyelids beneath the brow, high-set ears in projection and very little under the chin. No visible nostrils. Do not tip head sideways.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b",
+        "head-profile-left": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b"
+      },
+      "note": "Scalp curvature, brow projection and top of the nose are clear. His gaze drops and his chin is tucked a little. Use the level portrait for eye-line and the profiles for neck pitch."
+    },
+    {
+      "shot": {
+        "id": "head-low",
+        "group": "Head",
+        "guide": "Look up from the front. Read nostrils, lower lip, underside of jaw and chin-to-neck transition.",
+        "references": [
+          "head-front",
+          "head-profile-right",
+          "head-profile-left"
+        ],
+        "target": {
+          "azimuth_deg": 0,
+          "elevation_deg": -25
+        }
+      },
+      "file": "images/head-low.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "ad069444a0cb127826c9fc5a968cdc9ca49e51927ed6498318405ec0ca1bf476",
+      "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 2: head profile right. Image 3: head profile left. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nThe camera is WELL BELOW the man, looking UP at the bottom of his chin from directly in FRONT, on midline at an elevation of MINUS 25 degrees. The man stays perfectly upright, eyes focused straight forward into the distance well ABOVE camera. The photographic perspective shows the underside of both nostrils and tip of nose, the lower lip, the underside of his beard, the sheltered junction of his jaw with his neck. Ears project low in the frame, very little of the bald dome is visible above the forehead. No head tilt, no grimace.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b",
+        "head-profile-left": "e9bb33b9fd788dd121a1b0a8648c5097ee539aff0bbffc6301752bc7e740fa9b"
+      },
+      "note": "The underside of the nose, lower lip and beard are visible. The lifted gaze is specific to this view. The beard still obscures his jawbone."
+    },
+    {
+      "shot": {
+        "id": "head-crown",
+        "group": "Head",
+        "guide": "Overhead. Show the whole bald dome, both ears and scalp shape. Forehead at the bottom, nape at the top.",
+        "references": [
+          "head-front",
+          "head-back",
+          "head-profile-right"
+        ],
+        "target": {
+          "azimuth_deg": 0,
+          "elevation_deg": 90
+        }
+      },
+      "file": "images/head-crown.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "c669bb143ee0a359ab51efff3bc0b77648f5336838360358d3188a89c0027010",
+      "prompt": "Use case: identity-preserve\nCreate ONE new vertical 3:4 high-resolution studio photograph of the top of the same man's bald head. Camera suspended vertically, straight down 90 degrees over the center of his scalp. Entire cranium seen from DIRECTLY OVERHEAD, midline vertical. Put the tip of his NOSE at the BOTTOM pointing down the page and NAPE at TOP. One ear at either side. Very little of the face can be seen from here, at most the brow line and tip of the nose projecting at bottom. Center of image is uninterrupted sun-freckled bald scalp. Include the full outline of skull, ears and just the tops of his russet shoulders. The skull fills most of the picture, crisp and unretouched, with a little margin around it and soft daylight. Pale grey seamless floor far below. No perspective exaggeration or fish-eye.\nImage 1 defines the man from the front, image 2 from the back and image 3 from his right profile. Match the individual Martim Anes, a fictional 52-year-old farmer of medieval Portugal. Preserve natural freckles, the barely visible shadow of residual dark stubble at the sides and nape, bald sun-browned dome, ear shapes, sturdy neck, narrow edge of unbleached linen and coarse russet wool neckline from these images. Bare headed. If visible, the healed temple scar belongs on his RIGHT side, lower LEFT of this image. No added markings, graphics, text or frames. One extreme high angle photographic study for a sculptor.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "head-back": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b",
+        "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+      },
+      "note": "The nose points down the image, ears are separated, nape above, right temple scar at lower left. Use this to check the skull outline. Individual freckles are illustrative."
+    },
+    {
+      "shot": {
+        "id": "body-high",
+        "group": "Body",
+        "guide": "Look down from in front. Read shoulder breadth, collar opening and boot tops.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-profile-right"
+        ],
+        "target": {
+          "azimuth_deg": 0,
+          "elevation_deg": 25
+        }
+      },
+      "file": "images/body-high.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "a082c3efd93780d37439535a5d82874f0209f4970e3c1c8d5fc56355264d5a99",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body profile right. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nPhotograph from a camera on a raised platform centered directly IN FRONT of him, 25 degrees ABOVE level looking DOWN at him, lens aimed at his belt buckle. His head, chest, knees, toes face straight forward and his eyes stay on the far horizon well BELOW camera level. See the tops of both his broad shoulders, bald scalp and tops of shoes, the neckline and folds passing under the belt. His body appears slightly shortened in projection but retains full length and natural proportions. Hands by sides. The two darned spots remain on the right of his tunic at picture left and his small belt purse stays at picture right.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33"
+      },
+      "note": "The tops of his shoes, shoulders and neckline are visible. He looks up slightly toward the lens. The lower legs are foreshortened, so use the level front for length."
+    },
+    {
+      "shot": {
+        "id": "body-back-high",
+        "group": "Body",
+        "guide": "Look down from behind. Show how shoulders, back layers and equipment overlap.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-back",
+          "head-back"
+        ],
+        "target": {
+          "azimuth_deg": 180,
+          "elevation_deg": 25
+        }
+      },
+      "file": "images/body-back-high.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "5a955b56570b24b98660a559071a34ea9a0c9bd5d248b56c6a9026addefeb5ea",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body back. Image 4: head back. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nEntirely REAR view, photographed from a camera well ABOVE him, looking down from behind, 25 degrees above horizontal. Change only the camera position from image 3. See the back of his head with its stubble and nape folds as in image 4, the bony tops of both shoulders and back of his round collar, the entire back of his plain wool tunic gathered under a plain narrow belt with no objects at the back, the heels of his shoes. He stands straight looking AWAY from us. Both ears visible in equal amounts. No face is visible, no front objects visible. See a generous area of the pale studio floor beyond him. Level shoulders.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-back": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+        "head-back": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b"
+      },
+      "note": "Clear shoulder slopes, rear collar, narrow belt and grouped folds down the back. The two heels are distinct. The apparent sole lengths depend on camera height."
+    },
+    {
+      "shot": {
+        "id": "body-low",
+        "group": "Body",
+        "guide": "Low frontal angle. Read hem depth, sleeve openings, jaw and boot silhouette.",
+        "references": [
+          "head-front",
+          "body-front",
+          "head-low",
+          "body-profile-right"
+        ],
+        "target": {
+          "azimuth_deg": 0,
+          "elevation_deg": -10
+        }
+      },
+      "file": "images/body-low.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "984b690d73576b7972da551b9ba60288b008f53329fb74133ae9b8737cf9ec74",
+      "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: head low. Image 4: body profile right. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nFrontal photograph taken JUST ABOVE FLOOR LEVEL, 10 degrees below his belt, camera tilting UP toward him from in front on his center line, eyes looking straight ahead over the lens. See some underside of his chin, lower edges of his sleeves and folds in tunic hem. Lower legs and soft shoes stand clearly in silhouette where they touch the floor. Face more like the one seen in image 3, but from a shallower angle. Keep projection gentle and avoid wide-angle distortion. Square-on, with two small darned repairs on his right tunic front at screen left, narrow dark belt with round buckle and short tail, purse at screen right.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "head-low": "ad069444a0cb127826c9fc5a968cdc9ca49e51927ed6498318405ec0ca1bf476",
+        "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33"
+      },
+      "note": "Shallow low view exposes the back lip of the hem and hollow of the sleeves. The chin is raised a little and the tunic flares slightly farther outward."
+    },
+    {
+      "shot": {
+        "id": "collar",
+        "group": "Detail",
+        "guide": "From base of ears to upper chest. Show neckline, material thickness and shoulder construction.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/collar.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "086fb65a6d9207595f10621711af1f9a8e0a2cd34fcb9e09961f56cae1c57556",
+      "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nA tight horizontal 3:2 photograph principally of the NECKLINE, starting at the base of his right ear, lower edge of short black and silver beard at the upper edge, to his upper chest. Shot slightly from the man's right front side. Include the entire short vertical neck slit front of center, neckline wrapping around his thick neck and his broad near shoulder with its low armhole seam. The focus is on the tactile thickness of his faded russet handwoven wool tunic, self-fabric binding and small, irregular hand stitches around the plain round neckline and slit, soft unbleached linen shirt just peeping through behind. No fastener, no cord. Include the way the fibers and cut of the cloth change direction as they sit around the neck. The eyes and nose are above the frame.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "The folded wool edging meets at the bottom of the short slit. Linen peeks through behind the edge. The right shoulder seam is visible but the ear is outside the frame."
+    },
+    {
+      "shot": {
+        "id": "waist",
+        "group": "Detail",
+        "guide": "Lower ribs to upper thighs. Show layer order, attachments, closures and clearance for hip flexion.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/waist.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a68e429c2c78571314eb7a0be7e515e7e517dd40dc8899d7d418db9089b824f0",
+      "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nAn isolated 3:2 horizontal photograph of this man's WAIST, shot straight on, centered on the narrow brown leather belt across his full waist. Show from the lower ribs down to upper thighs only. Frame both sides of his hips with clear detail from edge to edge. His bent elbows are held out of the way, hands out of frame. Match the exact round dull iron-colored single pin buckle at center, the end of leather threaded through this buckle and looped over the belt, leaving a short perforated strap hanging straight down on the viewer's left of center, with the one small leather purse suspended by a thin loop at his anatomical left hip on the viewer's RIGHT. Same purse with a gathered drawstring top, plain rounded body, stitched edges. The russet woven wool of the tunic is bloused above and gathered in vertical folds under the belt. Show skin oils rubbed into the edges of leather, subtle variation in the grain, fine stitching, small darn above the belt on the left side of the picture. Match the belt width and purse size from image 2.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "Buckle, folded end and the pouch attachment on his left front are visible. Use the front body for overall size. Check how the belt pin engages before making moving hardware."
+    },
+    {
+      "shot": {
+        "id": "foot-side",
+        "group": "Detail",
+        "guide": "Right foot in true side view, planted. Include ankle, toe, heel, ground and fastening.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/foot-side.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "b83ce6f6de051ddef322505b095c87f3567a4f80fcb44a1b5d0b4ab602ebcdf2",
+      "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nTight horizontal 3:2 detail study of a SINGLE planted foot. Camera level just above the floor, perfectly side-on toward the OUTSIDE of his right shoe. Heel on the LEFT, toe pointing to the RIGHT. Entire shoe in the frame, comfortable margin around toe and heel and below the sole. Include the lower part of his right shin wearing charcoal grey wool hose, naturally bunching where they meet his ankle. His medieval brown leather turnshoe has a flexible, thin and flat leather sole with a smooth edge, a soft scuffed chestnut brown leather upper folding over the instep and around the ankle. Toe low rounded, slight flex creases. Same simple narrow leather thong encircles the upper at the ankle and ties with small loops at the front as in image 2. Worn by many miles on foot, tiny flecks of dried earth at sole, no metal eyelets, no nails, no rubber, absolutely no separate heel or welt or raised outsole. Show narrow grounded contact shadow underneath the foot. Other leg fully out of view.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "Outside of the planted right shoe. The toe, heel, thin flexible sole, thong loops and bunching at the ankle are all readable. Match the knot to this view when other angles differ."
+    },
+    {
+      "shot": {
+        "id": "foot-sole",
+        "group": "Detail",
+        "guide": "Right foot lifted, underside facing lens. Include whole sole, wear and heel edge.",
+        "references": [
+          "head-front",
+          "body-front",
+          "foot-side"
+        ]
+      },
+      "file": "images/foot-sole.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "6565452ff3bd557d97a433a222e425a73fd8cefd1d1af0234c9ea0f57dd66a96",
+      "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nVertical 3:4 photograph of the UNDERSIDE of his right leather turnshoe. Image 3 shows the exact shoe to rotate. The man is sitting out of shot, his shod foot is lifted and we look squarely at just the whole worn leather sole from directly underneath, close up. Sole fills most of frame from top to bottom with a wide, unbroken grey margin all round it. Broad rounded natural toe at top, heel at bottom, arch of right foot slightly indented on viewer's right. Narrow rim of soft dark chestnut uppers just visible at sides. One flat continuous piece of plain sole leather, no tread pattern, no separate heel block. Wear is uneven, burnished compressed dark leather at the ball and outer heel, a paler rough scuffed patch with flecks of dry earth at the tip, subtle hand-sewn seam along very edge. No modern materials, rubber, tacks, logos or decoration. Exactly one raised right shoe, no other foot visible.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "foot-side": "b83ce6f6de051ddef322505b095c87f3567a4f80fcb44a1b5d0b4ab602ebcdf2"
+      },
+      "note": "Full perimeter of the sole is readable, with rounded toe above, heel below and rubbed areas across the ball and outer heel. The seam is a design assumption."
+    },
+    {
+      "shot": {
+        "id": "hand-back",
+        "group": "Detail",
+        "guide": "Back of relaxed anatomical right hand. Show individual fingers, thumb, nails, wrist and cuff.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/hand-back.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "b677ebae8467e26303b23bf7585bd51f65e481b560cb5b69bc15e29d7d56d01d",
+      "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nVertical 3:4 close photographic anatomy reference of just ONE bare hand and forearm, his anatomical RIGHT HAND, strong and broad from decades of farm work. BACK OF HAND facing the lens, all four short fingernails visible, wrist entering the top of frame, fingers hanging DOWN freely. From viewer's LEFT to RIGHT in this photograph the digits are little finger, ring finger, slightly longer middle finger, index finger, short thumb at viewer's RIGHT. Fingers gently separated by small gaps, all tips inside the image. No grip, fingers mostly extended with small amount of natural curl. Weather-beaten tan skin with tiny nicks, dry reddened knuckles, dark hairs on the back of hand and robust forearm, a trace of soil in creases and under the thick, imperfect nails. Rolled unbleached linen at the top of his forearm if it fits in the crop, do not move the sleeve down to the wrist. Plain light grey studio backdrop visible between each finger. Cut away the rest of the body. No ring, no glove, no object.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "Right hand with all five digits visible, thumb on the right of the image. Nails and small nicks show the work he does. This crop brings the cuff close to the wrist. Use the full body for sleeve length."
+    },
+    {
+      "shot": {
+        "id": "hand-palm",
+        "group": "Detail",
+        "guide": "Palm of the same right hand open. Show thumb base, finger pads, joints and cuff.",
+        "references": [
+          "head-front",
+          "body-front",
+          "hand-back"
+        ]
+      },
+      "file": "images/hand-palm.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "a3c1569432c0f5f00769d183dee2c3b5c64ff452e13eb3da960e5153407bcce2",
+      "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nUse image 3 to match the exact proportions and width of his broad workman's RIGHT hand. Now rotate that single hand around to show THE PALM to the camera, fully open and relaxed, straight on. Vertical 3:4 view. Preserve the wrist entering at the TOP and fingers pointing DOWN. Thumb on the viewer's LEFT, then index, longest middle, ring, little finger on viewer's RIGHT. All 5 digits clearly separated, all fingertips fully inside frame with margin underneath. Show skin slightly paler on the palm than back, thick calluses over the pads under his fingers and thumb from long use of a wooden hoe, real, irregular deep crease lines and a little field soil ground into a few of them. Emphasize the strong ball of his thumb. Upper edge shows hairy forearm, no glove, ring or wrap. Pale grey backdrop between fingers, no object or other hand in view. No exposed nails, no injuries.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "hand-back": "b677ebae8467e26303b23bf7585bd51f65e481b560cb5b69bc15e29d7d56d01d"
+      },
+      "note": "Corresponding right palm with thumb at image left and all four fingertips distinct. Look for the pads at the base of the fingers and the high mound of the thumb. Wrist is visible, cuff out of view."
+    },
+    {
+      "shot": {
+        "id": "blink",
+        "group": "Expression",
+        "guide": "Same front portrait, both eyelids gently closed. Relaxed brow and mouth.",
+        "references": [
+          "head-front"
+        ]
+      },
+      "file": "images/blink.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "f1bbba063712199c9065ad0debb02e81b02db9864840bd9182d468aa6b8bc98d",
+      "prompt": "Use case: identity-preserve\nProduce a single new ultra-realistic high-resolution frontal studio portrait of the very same fictional man in the supplied photo, as another frame from that session. Keep image 1 exactly as it is except for one new facial movement. Head is upright, straight forward, both ears visible, entire scalp with the same space above, beard, thick neck and same glimpse of the red-brown wool neckline, identical position and scale, 3:4 vertical frame. Match the lighting, grey background, long lens and crisp but natural level of detail.\nBoth eyelids are now GENTLY and completely closed at the middle of a natural blink. Upper eyelid rolls down over the eyeball, lower lid slightly raised to meet it, lash lines together. No squinting, eyebrow raising or squeezing the eye area. No change at all to his closed lips, cheek, jaw or head position. Catch the eyes closing momentarily as he stands for his portrait.\nPreserve all individual features. He is 52, a sun-weathered, powerful northern Portuguese farmer and soldier of the twelfth century, bald and freckled, dark eyebrows and irregular broad nose. His old pale curved scar on his anatomical RIGHT temple and cheek, at viewer LEFT, and separate notch in his LEFT eyebrow, at viewer RIGHT, must stay on the correct sides. His short full dark beard is streaked with silver at chin. Natural lines, facial hair and individual pores. Avoid glamor retouching, age changes, waxy skin, added accessories or different lighting. One photograph, no layout, text, watermark or inset.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017"
+      },
+      "note": "Both lash lines meet while the lips and lower face stay at rest. Retain the brow notch and the scar as the skin of the eyelid moves."
+    },
+    {
+      "shot": {
+        "id": "jaw-open",
+        "group": "Expression",
+        "guide": "Same front portrait, speaking a quiet open vowel. Show jaw travel without a smile.",
+        "references": [
+          "head-front"
+        ]
+      },
+      "file": "images/jaw-open.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "4433c71ea627e649341252415c22945a6c3dbd833f78d3e5e2740be8ab04dec7",
+      "prompt": "Use case: identity-preserve\nProduce a single new ultra-realistic high-resolution frontal studio portrait of the very same fictional man in the supplied photo, as another frame from that session. Keep image 1 exactly as it is except for one new facial movement. Head is upright, straight forward, both ears visible, entire scalp with the same space above, beard, thick neck and same glimpse of the red-brown wool neckline, identical position and scale, 3:4 vertical frame. Match the lighting, grey background, long lens and crisp but natural level of detail.\nHe is quietly voicing a single open 'ah' sound at conversational volume. The lower jaw has hinged down visibly, carrying the chin and beard with it. Open a relaxed natural vertical oval between the lips, show a little muted off-white irregular worn enamel and shadow behind the teeth, tongue low and out of the way. The moustache stays attached to the upper lip. No smile, no shouting or fear. Looking straight ahead at camera with his original calm brow and eyes.\nPreserve all individual features. He is 52, a sun-weathered, powerful northern Portuguese farmer and soldier of the twelfth century, bald and freckled, dark eyebrows and irregular broad nose. His old pale curved scar on his anatomical RIGHT temple and cheek, at viewer LEFT, and separate notch in his LEFT eyebrow, at viewer RIGHT, must stay on the correct sides. His short full dark beard is streaked with silver at chin. Natural lines, facial hair and individual pores. Avoid glamor retouching, age changes, waxy skin, added accessories or different lighting. One photograph, no layout, text, watermark or inset.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017"
+      },
+      "note": "A quiet vowel opens the lips and lowers the beard with the chin. The lips, tongue and teeth provide a front view only. Jaw hinge and individual teeth need their own modeling decisions."
+    },
+    {
+      "shot": {
+        "id": "smile",
+        "group": "Expression",
+        "guide": "Same front portrait, natural smile. Show cheek rise, eyelid compression and lip corners.",
+        "references": [
+          "head-front"
+        ]
+      },
+      "file": "images/smile.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "a7b1988e273eb28b106604451326fa0ff11ffed360e063e8ddd80c0f59b598c1",
+      "prompt": "Use case: identity-preserve\nProduce a single new ultra-realistic high-resolution frontal studio portrait of the very same fictional man in the supplied photo, as another frame from that session. Keep image 1 exactly as it is except for one new facial movement. Head is upright, straight forward, both ears visible, entire scalp with the same space above, beard, thick neck and same glimpse of the red-brown wool neckline, identical position and scale, 3:4 vertical frame. Match the lighting, grey background, long lens and crisp but natural level of detail.\nHe recognizes someone he loves coming across the field. A small genuine, slightly crooked, closed-mouth smile reaches his eyes. Lip corners clearly curl up through the moustache. Cheeks lift into the lower eyelids, eyes softly narrow, crow's feet deepen and the old cheek scar bends a little with the surface. Eyes still open and looking straight ahead at camera. Capture the warm, unguarded moment his serious face softens. No grin, no exposed teeth, do not turn his head.\nPreserve all individual features. He is 52, a sun-weathered, powerful northern Portuguese farmer and soldier of the twelfth century, bald and freckled, dark eyebrows and irregular broad nose. His old pale curved scar on his anatomical RIGHT temple and cheek, at viewer LEFT, and separate notch in his LEFT eyebrow, at viewer RIGHT, must stay on the correct sides. His short full dark beard is streaked with silver at chin. Natural lines, facial hair and individual pores. Avoid glamor retouching, age changes, waxy skin, added accessories or different lighting. One photograph, no layout, text, watermark or inset.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017"
+      },
+      "note": "The cheeks rise into the lower lids. The pale scar bends and creases with the right cheek while the lip corners lift beneath the moustache."
+    },
+    {
+      "shot": {
+        "id": "idle",
+        "group": "Motion",
+        "guide": "Quiet standing three-quarter, weight on right foot, soft left knee. Show the resting silhouette.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/idle.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "27c0eb7401033ee0bd68e7f3a6c0613b48a223a7ff41abb27b9af872949c66ca",
+      "prompt": "Use case: identity-preserve\nA single ultra-realistic full-length studio photograph, vertical 3:4, of Martim Anes performing a single new pose for an animator, sharp focus from scalp to toes, high shutter speed. Match his face to image 1 and his strong, stocky build and exact clothing to image 2. He is the same bald, sun-weathered 52-year-old medieval Portuguese farmer and sometime soldier, scar on his RIGHT temple around his right eye to cheek, small notch through LEFT eyebrow, dark eyes, strong nose, short dark beard with a cluster of grey at chin. Bare head. Identical elbow-length russet wool tunic hanging to the tops of knees with narrow rolls of cream linen below each sleeve, two small darns on right front, mud-worn hem, dark narrow belt with plain round metal buckle and short hanging tongue, just one drawstring pouch on his LEFT FRONT hip opposite the face scar. Charcoal wool hose, soft chestnut ankle shoes tied with thin leather laces and very thin flat soles. Keep the weight and thickness of the cloth and natural folds as he moves. Empty hands.\nA quiet, habitual REST pose just after a morning in the field. See him in front three-quarter view, camera a little around his right side with his right cheek scar in view. Pelvis shifted onto his straight anatomical RIGHT leg at frame left. The other knee is slightly bent with left foot a little forward and turned out. Both feet on the ground. Weight clearly uneven, shoulders and hips at subtle opposite angles. Let his weathered hands hang naturally with loose fingers. His head and eyes turn a little toward something interesting in the middle distance off to picture right. Quiet, watchful expression. This is a moment caught at rest, not his evenly balanced neutral pose.\nFull body including all of his fingers, top of head, both entire shoes and their shadows, with clear space around the entire figure. The same soft, diffuse natural light and grey studio floor and background as the full body reference. Normal long lens far enough away to avoid wide perspective. Camera level at belt, shadows soft and grounded. No motion blur, collage, sequence, text, diagrams, new equipment, markers or additional figures.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "Quarter turn with his right foot nearer the lens and the left turned outward. Shoulders have settled, weight shift is subtle. He looks into the distance with relaxed hands."
+    },
+    {
+      "shot": {
+        "id": "walk-contact",
+        "group": "Motion",
+        "guide": "Side view walking screen right. Right heel just landing, left toe trailing, left arm forward. Show both contacts.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-profile-right"
+        ]
+      },
+      "file": "images/walk-contact.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "307082ec0612b13e78a98543b60a06d0b52b3490d6c9a2b700be0aa01c1ad367",
+      "prompt": "Use case: identity-preserve\nA single ultra-realistic full-length studio photograph, vertical 3:4, of Martim Anes performing a single new pose for an animator, sharp focus from scalp to toes, high shutter speed. Match his face to image 1 and his strong, stocky build and exact clothing to image 2. He is the same bald, sun-weathered 52-year-old medieval Portuguese farmer and sometime soldier, scar on his RIGHT temple around his right eye to cheek, small notch through LEFT eyebrow, dark eyes, strong nose, short dark beard with a cluster of grey at chin. Bare head. Identical elbow-length russet wool tunic hanging to the tops of knees with narrow rolls of cream linen below each sleeve, two small darns on right front, mud-worn hem, dark narrow belt with plain round metal buckle and short hanging tongue, just one drawstring pouch on his LEFT FRONT hip opposite the face scar. Charcoal wool hose, soft chestnut ankle shoes tied with thin leather laces and very thin flat soles. Keep the weight and thickness of the cloth and natural folds as he moves. Empty hands.\nWalk study. Use the exact RIGHT PROFILE camera and side of the face in image 3. He is walking steadily toward the RIGHT edge of frame. See his anatomical right side, his right temple scar, NEAR RIGHT shoulder, right foot and right arm, the left limbs further behind. Purse is on his far hip, mostly or entirely hidden. Keep his head and torso facing screen RIGHT, eyes on horizon. Keep camera perfectly perpendicular to direction of travel, on a level grey floor. Relaxed measured walking with a purposeful but unhurried step, allow the wool to flex around the knees. One shutter exposure of the pose specified below.\nFirst contact phase. The NEAR LEG is in FRONT, extending forward diagonally, nearly straight. His RIGHT heel is just touching the ground on the RIGHT side of the frame with its toe lifted slightly. The far LEFT leg trails back behind him to screen LEFT, heel lifted, planted only on the ball and toes. The NEAR ARM (his RIGHT arm) swings BACK to the LEFT of the picture, with his near hand visible BEHIND the buttock and clear of his tunic. The far LEFT hand and forearm swing forward ahead of him to the right of the picture. The near right arm and near right leg go OPPOSITE directions. Show daylight between the legs and both contact points with the ground.\nFull body including all of his fingers, top of head, both entire shoes and their shadows, with clear space around the entire figure. The same soft, diffuse natural light and grey studio floor and background as the full body reference. Normal long lens far enough away to avoid wide perspective. Camera level at belt, shadows soft and grounded. No motion blur, collage, sequence, text, diagrams, new equipment, markers or additional figures.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33"
+      },
+      "note": "With the near arm back, the front heel and rear toe make separate contacts. The stride is long and the arm swing broad. Use this to stage the pose and adjust step length on the rig."
+    },
+    {
+      "shot": {
+        "id": "walk-passing",
+        "group": "Motion",
+        "guide": "Same side view. Right foot flat under weight, left knee swinging through, left foot clear of ground.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-profile-right"
+        ]
+      },
+      "file": "images/walk-passing.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "45aac6b536da2ea7abdeafdc1febdf62b13803bfc0db88ba642499ead9a79416",
+      "prompt": "Use case: identity-preserve\nA single ultra-realistic full-length studio photograph, vertical 3:4, of Martim Anes performing a single new pose for an animator, sharp focus from scalp to toes, high shutter speed. Match his face to image 1 and his strong, stocky build and exact clothing to image 2. He is the same bald, sun-weathered 52-year-old medieval Portuguese farmer and sometime soldier, scar on his RIGHT temple around his right eye to cheek, small notch through LEFT eyebrow, dark eyes, strong nose, short dark beard with a cluster of grey at chin. Bare head. Identical elbow-length russet wool tunic hanging to the tops of knees with narrow rolls of cream linen below each sleeve, two small darns on right front, mud-worn hem, dark narrow belt with plain round metal buckle and short hanging tongue, just one drawstring pouch on his LEFT FRONT hip opposite the face scar. Charcoal wool hose, soft chestnut ankle shoes tied with thin leather laces and very thin flat soles. Keep the weight and thickness of the cloth and natural folds as he moves. Empty hands.\nWalk study. Use the exact RIGHT PROFILE camera and side of the face in image 3. He is walking steadily toward the RIGHT edge of frame. See his anatomical right side, his right temple scar, NEAR RIGHT shoulder, right foot and right arm, the left limbs further behind. Purse is on his far hip, mostly or entirely hidden. Keep his head and torso facing screen RIGHT, eyes on horizon. Keep camera perfectly perpendicular to direction of travel, on a level grey floor. Relaxed measured walking with a purposeful but unhurried step, allow the wool to flex around the knees. One shutter exposure of the pose specified below.\nMID-STEP PASSING position with the two legs very close together in profile and only ONE FOOT DOWN. The NEAR RIGHT SHOE is FLAT on the ground directly under his hip, weight on this near almost vertical right leg. The FAR left knee is bent and moving slightly ahead of the right knee and the far left foot in the air is passing just BEHIND the right lower calf, about a hand width off the ground, sole angled slightly downward. See the lifted left heel and the daylight underneath the left shoe. His near right arm is relaxed, bent just a little, passing approximately vertically by his near side. The far arm mostly hidden behind him. Quiet natural mid-stride with level shoulders. NOT marching. No exaggerated movement. His head remains upright.\nFull body including all of his fingers, top of head, both entire shoes and their shadows, with clear space around the entire figure. The same soft, diffuse natural light and grey studio floor and background as the full body reference. Normal long lens far enough away to avoid wide perspective. Camera level at belt, shadows soft and grounded. No motion blur, collage, sequence, text, diagrams, new equipment, markers or additional figures.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33"
+      },
+      "note": "Near right foot flat beneath the body and far foot clear of the floor. The far knee is partly hidden by the tunic. Read the ankle clearance and weight shift from this view."
+    },
+    {
+      "shot": {
+        "id": "walk-opposite",
+        "group": "Motion",
+        "guide": "Same side view. Left heel just landing, right toe trailing, right arm forward. Show both contacts.",
+        "references": [
+          "head-front",
+          "body-front",
+          "body-profile-right"
+        ]
+      },
+      "file": "images/walk-opposite.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "ce10f1ef045c9f679e10baa81a9f1b79206bfe8babb4c364370cb023861acf63",
+      "prompt": "Use case: identity-preserve\nA single ultra-realistic full-length studio photograph, vertical 3:4, of Martim Anes performing a single new pose for an animator, sharp focus from scalp to toes, high shutter speed. Match his face to image 1 and his strong, stocky build and exact clothing to image 2. He is the same bald, sun-weathered 52-year-old medieval Portuguese farmer and sometime soldier, scar on his RIGHT temple around his right eye to cheek, small notch through LEFT eyebrow, dark eyes, strong nose, short dark beard with a cluster of grey at chin. Bare head. Identical elbow-length russet wool tunic hanging to the tops of knees with narrow rolls of cream linen below each sleeve, two small darns on right front, mud-worn hem, dark narrow belt with plain round metal buckle and short hanging tongue, just one drawstring pouch on his LEFT FRONT hip opposite the face scar. Charcoal wool hose, soft chestnut ankle shoes tied with thin leather laces and very thin flat soles. Keep the weight and thickness of the cloth and natural folds as he moves. Empty hands.\nWalk study. Use the exact RIGHT PROFILE camera and side of the face in image 3. He is walking steadily toward the RIGHT edge of frame. See his anatomical right side, his right temple scar, NEAR RIGHT shoulder, right foot and right arm, the left limbs further behind. Purse is on his far hip, mostly or entirely hidden. Keep his head and torso facing screen RIGHT, eyes on horizon. Keep camera perfectly perpendicular to direction of travel, on a level grey floor. Relaxed measured walking with a purposeful but unhurried step, allow the wool to flex around the knees. One shutter exposure of the pose specified below.\nSecond heel contact. His NEAR ARM, the RIGHT ARM facing camera, swings clearly FORWARD to picture RIGHT, in front of his body, loose bend in elbow and his right fingers just ahead of the front of his thigh. His far left arm swings BACK, with a little of his left hand visible behind the torso to picture LEFT. His NEAR RIGHT LEG extends BACK diagonally to picture LEFT. Only the ball and TOE of the near shoe touch the ground, heel lifted into the air. His FAR LEFT LEG is IN FRONT with the heel just touching the ground at the RIGHT of the picture, toes up. His near arm and near leg swing in OPPOSITE directions. Show daylight in between the legs with two different ground contacts.\nFull body including all of his fingers, top of head, both entire shoes and their shadows, with clear space around the entire figure. The same soft, diffuse natural light and grey studio floor and background as the full body reference. Normal long lens far enough away to avoid wide perspective. Camera level at belt, shadows soft and grounded. No motion blur, collage, sequence, text, diagrams, new equipment, markers or additional figures.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33"
+      },
+      "note": "The right arm now swings forward as the nearer toe pushes off. The front heel is planted. The wool hem and apparent buckle position shift relative to the other contact."
+    },
+    {
+      "shot": {
+        "id": "reach",
+        "group": "Motion",
+        "guide": "Three-quarter standing reach above eye level with right arm. Show shoulder rotation and opposite weight shift.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/reach.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "734a3b8ebab0a048b31792bea6f32668ee77854947fe632fcd9784dcbaa533a8",
+      "prompt": "Use case: identity-preserve\nA single ultra-realistic full-length studio photograph, vertical 3:4, of Martim Anes performing a single new pose for an animator, sharp focus from scalp to toes, high shutter speed. Match his face to image 1 and his strong, stocky build and exact clothing to image 2. He is the same bald, sun-weathered 52-year-old medieval Portuguese farmer and sometime soldier, scar on his RIGHT temple around his right eye to cheek, small notch through LEFT eyebrow, dark eyes, strong nose, short dark beard with a cluster of grey at chin. Bare head. Identical elbow-length russet wool tunic hanging to the tops of knees with narrow rolls of cream linen below each sleeve, two small darns on right front, mud-worn hem, dark narrow belt with plain round metal buckle and short hanging tongue, just one drawstring pouch on his LEFT FRONT hip opposite the face scar. Charcoal wool hose, soft chestnut ankle shoes tied with thin leather laces and very thin flat soles. Keep the weight and thickness of the cloth and natural folds as he moves. Empty hands.\nWorking reach. Front three-quarter view. His anatomical RIGHT arm on the LEFT of the photograph reaches diagonally OUT and UP past the level of his head as if reaching for a branch above him, though nothing is visible beyond the man. Show all five relaxed fingertips of the open empty hand clear of the face, palm oblique, wrist straight. The right shoulder lifts and rotates, with the elbow almost fully extended. His other arm hangs low with relaxed hand at picture RIGHT beside his purse. Left leg bears weight, feet apart, both soles on the ground. Slight lean and ribcage stretch, tunic drags diagonally from belt towards raised shoulder, rolls of pale shirt at elbows. His head turns toward the elevated hand, gaze on the fingertips, no headwear. Only one arm raised. Leave margin above fingers.\nFull body including all of his fingers, top of head, both entire shoes and their shadows, with clear space around the entire figure. The same soft, diffuse natural light and grey studio floor and background as the full body reference. Normal long lens far enough away to avoid wide perspective. Camera level at belt, shadows soft and grounded. No motion blur, collage, sequence, text, diagrams, new equipment, markers or additional figures.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "Raised right arm, open fingers, planted feet and diagonal tension across the tunic. The hand is foreshortened and the side of his face with the scar turns away."
+    },
+    {
+      "shot": {
+        "id": "grip",
+        "group": "Detail",
+        "guide": "Right hand grasping a simple handle appropriate to the role. Show thumb opposition, pressure and wrist angle.",
+        "references": [
+          "head-front",
+          "body-front",
+          "hand-back"
+        ]
+      },
+      "file": "images/grip.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9595c7fcd845bc82833fdc22ea18d7dd52f4622ab0c535e1e755f68ec399a3e8",
+      "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nTight horizontal photograph, 3:2 ratio, of a single RIGHT hand curled around an upright cylindrical wooden hoe handle. View from the farmer's own eyes looking into his own right palm. The muscular, hairy forearm enters from the RIGHT edge and runs to the LEFT across the picture, the wrist in the RIGHT half of the photograph. Image 3 defines this individual farmer's bare right hand. The unpainted straight grain ash handle comes up at left of center and extends out both the top and bottom edges of the picture. Curl the fingers around the handle in a natural and convincing power grip. Thick index finger uppermost on the curl. The short thumb comes from the RIGHT and crosses across the top to the LEFT over the index finger. On the LEFT side of the handle are the four folded fingers with their short rough nails pointing back toward the RIGHT. Pinkie lowest. The tired callused skin compresses against the wood, firm thumb opposition. Strong thick fingers, small amount of field dirt in the cuticles. Visible irregularities on the handle polished by habitual use. Empty grey background. One hand, one uninterrupted solid wood handle, no other object or limbs.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "hand-back": "b677ebae8467e26303b23bf7585bd51f65e481b560cb5b69bc15e29d7d56d01d"
+      },
+      "note": "Right forearm enters from the right, with the thumb closing over the top of the grip. All four bent fingers and the wooden shaft are legible. Check finger clearance against the actual prop diameter."
+    },
+    {
+      "shot": {
+        "id": "crouch",
+        "group": "Motion",
+        "guide": "Three-quarter working squat with planted feet. Show knee folds, hip bend, balance and layer clearance.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/crouch.png",
+      "format": "png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "da3d0991af302b1e2485b6cad9802d1581a38162d82cfe8d879073e2a61745f1",
+      "prompt": "Use case: identity-preserve\nA single ultra-realistic full-length studio photograph, vertical 3:4, of Martim Anes performing a single new pose for an animator, sharp focus from scalp to toes, high shutter speed. Match his face to image 1 and his strong, stocky build and exact clothing to image 2. He is the same bald, sun-weathered 52-year-old medieval Portuguese farmer and sometime soldier, scar on his RIGHT temple around his right eye to cheek, small notch through LEFT eyebrow, dark eyes, strong nose, short dark beard with a cluster of grey at chin. Bare head. Identical elbow-length russet wool tunic hanging to the tops of knees with narrow rolls of cream linen below each sleeve, two small darns on right front, mud-worn hem, dark narrow belt with plain round metal buckle and short hanging tongue, just one drawstring pouch on his LEFT FRONT hip opposite the face scar. Charcoal wool hose, soft chestnut ankle shoes tied with thin leather laces and very thin flat soles. Keep the weight and thickness of the cloth and natural folds as he moves. Empty hands.\nA deep stable working squat at rest as he would crouch to look at a young plant. Full figure close in a three-quarter view from the front and slightly around his RIGHT side, squatting on both feet at the same level, both soft shoes clearly visible and flat on the grey floor. Knees bent and apart, hips low behind his knees, strong back inclined forward over his base of support, head tilted very slightly down. His right arm on picture left rests on his bent right thigh with right hand free, hanging in the clear gap between his knees. His left hand rests lightly on the opposite raised knee. His russet wool skirt lifts and drapes naturally over both thighs and bunches at the hips, the drawstring purse rides consistently at his left hip. Clear tension and compression of wool and hose at the knees and ankles. Do not allow the tunic to cut through his legs. Frame the entire crouched body large in frame from a level lens at crouching chest height. No prop.\nFull body including all of his fingers, top of head, both entire shoes and their shadows, with clear space around the entire figure. The same soft, diffuse natural light and grey studio floor and background as the full body reference. Normal long lens far enough away to avoid wide perspective. Camera level at belt, shadows soft and grounded. No motion blur, collage, sequence, text, diagrams, new equipment, markers or additional figures.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "Both soles are planted. The hem hangs between the knees and the pouch rests against the raised left thigh. Check cloth against knees and the purse against the belt in a rigged squat."
+    },
+    {
+      "shot": {
+        "id": "field",
+        "group": "Motion",
+        "guide": "Occupation study. Outside on the farm, holding a long wooden-handled hoe. Follow the neutral views for dimensions.",
+        "references": [
+          "head-front",
+          "body-front"
+        ]
+      },
+      "file": "images/field.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "769dd5c2e03ef061a7208a3c0be265969df4d8c61b2f10bb7aa16d67963672bb",
+      "prompt": "Use case: identity-preserve\nOne extraordinary ultra-realistic color photograph. A candid moment on a small hillside farm near Lamego, in what is now northern Portugal, around 1150. The protagonist is Martim Anes, the EXACT SAME original 52 year old man. Image 1 is the identity photo. Image 2 specifies his sturdy proportions and exact clothes. Keep his heavy dark brows and brown eyes, broad nose, bald freckled scalp, dark beard shot through with silver at the chin, and the very characteristic narrow pale old curved scar from his RIGHT temple past the outer eye onto his right cheek. His life has two halves. Today he is a farmer. Let the way his hands carry the work tell the story.\nAn intimate environmental portrait in a gently horizontal 3:2 frame, shot at his shoulder height from just in front of his right side, natural 50mm photography. His head and torso fill much of frame, complete scalp to below the belt, both thick forearms and heavy hands very clear. He is taking one breath between pulls of a hoe, shoulders bent a little forward, right hand farther up the sturdy pale wooden shaft, left lower, holding the same long diagonal handle at distinct points, the iron blade at the ground may be below frame. His head lifted, looking thoughtfully off a little to camera right across his land, the old scar sharply visible on the near cheek at screen left. Quiet, unperformed fatigue. A slight brow furrow from sun, sweat sheen on top of his head and dust caught in the fine hair of his forearms, soil on the calluses. He wears the very same mended dull brick-russet wool tunic, rolled cream linen sleeves, narrow leather belt and little purse on his left hip. No headwear or weapons. His strong back and working hands look real, not posed.\nCool morning shadow lies across the furrows of dark soil, a low hand-built grey fieldstone wall and a few crooked chestnut trees. Soft distant green and ochre hills recede into river mist behind him. Warm early light grazes his temple, the fibers of the rough sleeve and knuckles. Convincing weight, gravity and tiny flaws. Distinct focus on his face and hands against the more distant softened landscape, restrained color, authentic skin. Beautifully observed photojournalism. No modern equipment, no modern buildings, no maize, no fantasy, no theatrical lighting, no fake film border, text or watermark, no other people.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+      },
+      "note": "A pause over the hoe. Use the shoulder load, two-handed grip and squint as acting cues. The blade is out of frame, and minor repairs differ from the studio tunic."
+    },
+    {
+      "shot": {
+        "id": "watch",
+        "group": "Motion",
+        "guide": "Occupation study. On foot keeping watch with a plain spear, bare head. Use for grip and posture only.",
+        "references": [
+          "head-front",
+          "body-front",
+          "head-three-quarter-right"
+        ]
+      },
+      "file": "images/watch.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6f2a582949c7ea716047dbcdb063335de62a4812c6c2457c1e4416212dc477fd",
+      "prompt": "Use case: identity-preserve\nOne original ultra-realistic horizontal 3:2 environmental photograph of Martim Anes, a middle-aged farmer called up as a foot soldier on a watch outside Lamego in northern Portugal around 1150. Image 1 is the authority for his identity, image 2 for clothes and heavy strong build, image 3 for his right cheek and precise scar path. This is exactly this man at 52, on a cold afternoon on duty at the edge of a medieval hill town. Bald, thick neck, dark beard going silver on his chin, weathered sun-browned skin, expressive lined face. His long pale old scar curves on his right temple around the outside of the eye down onto the cheek, on the near side. He is standing watch, not fighting. An authentic unguarded human moment.\nMedium portrait composition, framed from a little below the belt to ABOVE the gleaming iron point of one plain spear. Place the man just right of center in the frame, show him from his front-right so his scarred cheek is in three-quarter view. He stands firmly, shoulders set, alert, eyes tightened, watching something outside of the frame to screen RIGHT. His own right fist at the LEFT of frame grips a simple upright wooden spear at upper chest height. The shaft runs down out of frame and up to a modest narrow leaf-shaped iron head rising just above the level of his scalp. Leave room above both. On his left forearm at screen right the worn upper edge and plain dark earth-colored hide surface of a modest wooden shield enter the bottom of frame. No heraldry, ornament or lettering. The same faded iron-russet tunic and rolled raw linen sleeves as image 2, with a rough dark brown wool cloak thrown over one shoulder and pulled away from his working arm. No helmet, no head covering, no crown, no fantasy armor, no sword. A hint of damp wool and beads of mist on his bald head.\nBehind him softly out of focus is a low rain-darkened rough granite defensive wall receding toward a simple timber gate, a sliver of misty green ridges in north Portugal and a storm-bright sky. No battlements from a later era, no other people, no modern objects. Cool silvery indirect daylight reflected on the eyes, subtle light on the weathered skin, iron and woven cloth. 60mm natural perspective at eye level. Tack-sharp on his eyes. Color and grain of restrained documentary photography, utterly credible as a photograph. No beauty filter, poster lighting, cast of blue tint, lettering, borders, wounds or blood.",
+      "source": null,
+      "inputs": {
+        "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+        "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+        "head-three-quarter-right": "2a581ebfcf0d65585cacde968c48ec523e7bbab501dba3f7d39a1dba880f3b6e"
+      },
+      "note": "An alert stance with the spear in his right hand and a shield and cloak on the left. The equipment and weather are interpretations. Keep the uncovered reference shoulders for the base mesh."
+    }
+  ],
+  "missing": [],
+  "camera_convention": {
+    "basis": "Intended camera directions, not calibrated measurements.",
+    "azimuth": "0 front, +90 character right, -90 character left, 180 back.",
+    "elevation": "0 level, positive above, negative below.",
+    "blender": "Subject faces -Y, +Z up. Right profile camera on -X. Overhead image has forehead at bottom."
+  },
+  "coverage": {
+    "Head": {
+      "camera_frames": [
+        "head-front",
+        "head-three-quarter-right",
+        "head-profile-right",
+        "head-rear-right",
+        "head-back",
+        "head-rear-left",
+        "head-profile-left",
+        "head-three-quarter-left",
+        "head-high",
+        "head-low",
+        "head-crown"
+      ],
+      "level_ids": [
+        "head-front",
+        "head-three-quarter-right",
+        "head-profile-right",
+        "head-rear-right",
+        "head-back",
+        "head-rear-left",
+        "head-profile-left",
+        "head-three-quarter-left"
+      ],
+      "missing_45deg": [],
+      "other_elevations": [
+        "head-high",
+        "head-low",
+        "head-crown"
+      ]
+    },
+    "Body": {
+      "camera_frames": [
+        "body-front",
+        "body-three-quarter-right",
+        "body-profile-right",
+        "body-rear-right",
+        "body-back",
+        "body-rear-left",
+        "body-profile-left",
+        "body-three-quarter-left",
+        "body-high",
+        "body-low",
+        "body-back-high"
+      ],
+      "level_ids": [
+        "body-front",
+        "body-three-quarter-right",
+        "body-profile-right",
+        "body-rear-right",
+        "body-back",
+        "body-rear-left",
+        "body-profile-left",
+        "body-three-quarter-left"
+      ],
+      "missing_45deg": [],
+      "other_elevations": [
+        "body-high",
+        "body-low",
+        "body-back-high"
+      ]
+    }
+  }
+}

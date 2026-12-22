@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "head-crown",
+    "group": "Head",
+    "guide": "Overhead. Show the whole bald dome, both ears and scalp shape. Forehead at the bottom, nape at the top.",
+    "references": [
+      "head-front",
+      "head-back",
+      "head-profile-right"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 90
+    }
+  },
+  "file": "images/head-crown.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "c669bb143ee0a359ab51efff3bc0b77648f5336838360358d3188a89c0027010",
+  "prompt": "Use case: identity-preserve\nCreate ONE new vertical 3:4 high-resolution studio photograph of the top of the same man's bald head. Camera suspended vertically, straight down 90 degrees over the center of his scalp. Entire cranium seen from DIRECTLY OVERHEAD, midline vertical. Put the tip of his NOSE at the BOTTOM pointing down the page and NAPE at TOP. One ear at either side. Very little of the face can be seen from here, at most the brow line and tip of the nose projecting at bottom. Center of image is uninterrupted sun-freckled bald scalp. Include the full outline of skull, ears and just the tops of his russet shoulders. The skull fills most of the picture, crisp and unretouched, with a little margin around it and soft daylight. Pale grey seamless floor far below. No perspective exaggeration or fish-eye.\nImage 1 defines the man from the front, image 2 from the back and image 3 from his right profile. Match the individual Martim Anes, a fictional 52-year-old farmer of medieval Portugal. Preserve natural freckles, the barely visible shadow of residual dark stubble at the sides and nape, bald sun-browned dome, ear shapes, sturdy neck, narrow edge of unbleached linen and coarse russet wool neckline from these images. Bare headed. If visible, the healed temple scar belongs on his RIGHT side, lower LEFT of this image. No added markings, graphics, text or frames. One extreme high angle photographic study for a sculptor.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "head-back": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b",
+    "head-profile-right": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b"
+  },
+  "note": "The nose points down the image, ears are separated, nape above, right temple scar at lower left. Use this to check the skull outline. Individual freckles are illustrative."
+}

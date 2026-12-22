@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "waist",
+    "group": "Detail",
+    "guide": "Lower ribs to upper thighs. Show layer order, attachments, closures and clearance for hip flexion.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  "file": "images/waist.png",
+  "format": "png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "a68e429c2c78571314eb7a0be7e515e7e517dd40dc8899d7d418db9089b824f0",
+  "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nAn isolated 3:2 horizontal photograph of this man's WAIST, shot straight on, centered on the narrow brown leather belt across his full waist. Show from the lower ribs down to upper thighs only. Frame both sides of his hips with clear detail from edge to edge. His bent elbows are held out of the way, hands out of frame. Match the exact round dull iron-colored single pin buckle at center, the end of leather threaded through this buckle and looped over the belt, leaving a short perforated strap hanging straight down on the viewer's left of center, with the one small leather purse suspended by a thin loop at his anatomical left hip on the viewer's RIGHT. Same purse with a gathered drawstring top, plain rounded body, stitched edges. The russet woven wool of the tunic is bloused above and gathered in vertical folds under the belt. Show skin oils rubbed into the edges of leather, subtle variation in the grain, fine stitching, small darn above the belt on the left side of the picture. Match the belt width and purse size from image 2.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+  },
+  "note": "Buckle, folded end and the pouch attachment on his left front are visible. Use the front body for overall size. Check how the belt pin engages before making moving hardware."
+}

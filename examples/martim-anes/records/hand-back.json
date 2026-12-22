@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "hand-back",
+    "group": "Detail",
+    "guide": "Back of relaxed anatomical right hand. Show individual fingers, thumb, nails, wrist and cuff.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  "file": "images/hand-back.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "b677ebae8467e26303b23bf7585bd51f65e481b560cb5b69bc15e29d7d56d01d",
+  "prompt": "Use case: photorealistic-natural\nOne native high-resolution, exceptionally detailed photographic close-up for a character sculptor. Photograph the described small area ONLY. The same rugged 52-year-old farmer and veteran Martim Anes, from near Lamego, northern Portugal around 1150. Image 1 is the reference for his identity, sun-browned, weathered skin and texture. Image 2 defines his exact body and clothes, their scale and color. Match the materials and signs of wear already present. Soft diffuse daylight in the same pale grey seamless studio. Use a long macro lens, accurate perspective and depth of field covering the feature, restrained natural color and an honest unretouched photograph.\nVertical 3:4 close photographic anatomy reference of just ONE bare hand and forearm, his anatomical RIGHT HAND, strong and broad from decades of farm work. BACK OF HAND facing the lens, all four short fingernails visible, wrist entering the top of frame, fingers hanging DOWN freely. From viewer's LEFT to RIGHT in this photograph the digits are little finger, ring finger, slightly longer middle finger, index finger, short thumb at viewer's RIGHT. Fingers gently separated by small gaps, all tips inside the image. No grip, fingers mostly extended with small amount of natural curl. Weather-beaten tan skin with tiny nicks, dry reddened knuckles, dark hairs on the back of hand and robust forearm, a trace of soil in creases and under the thick, imperfect nails. Rolled unbleached linen at the top of his forearm if it fits in the crop, do not move the sleeve down to the wrist. Plain light grey studio backdrop visible between each finger. Cut away the rest of the body. No ring, no glove, no object.\nNo captions, letters, diagram, split screen, framing lines, extraneous accessories, added decorations, artificial sharpening or modern construction details. Just the specified close-up in one photograph.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+  },
+  "note": "Right hand with all five digits visible, thumb on the right of the image. Nails and small nicks show the work he does. This crop brings the cuff close to the wrist. Use the full body for sleeve length."
+}

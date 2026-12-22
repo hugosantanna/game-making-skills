@@ -1,0 +1,25 @@
+{
+  "shot": {
+    "id": "walk-opposite",
+    "group": "Motion",
+    "guide": "Same side view. Left heel just landing, right toe trailing, right arm forward. Show both contacts.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-profile-right"
+    ]
+  },
+  "file": "images/walk-opposite.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "ce10f1ef045c9f679e10baa81a9f1b79206bfe8babb4c364370cb023861acf63",
+  "prompt": "Use case: identity-preserve\nA single ultra-realistic full-length studio photograph, vertical 3:4, of Martim Anes performing a single new pose for an animator, sharp focus from scalp to toes, high shutter speed. Match his face to image 1 and his strong, stocky build and exact clothing to image 2. He is the same bald, sun-weathered 52-year-old medieval Portuguese farmer and sometime soldier, scar on his RIGHT temple around his right eye to cheek, small notch through LEFT eyebrow, dark eyes, strong nose, short dark beard with a cluster of grey at chin. Bare head. Identical elbow-length russet wool tunic hanging to the tops of knees with narrow rolls of cream linen below each sleeve, two small darns on right front, mud-worn hem, dark narrow belt with plain round metal buckle and short hanging tongue, just one drawstring pouch on his LEFT FRONT hip opposite the face scar. Charcoal wool hose, soft chestnut ankle shoes tied with thin leather laces and very thin flat soles. Keep the weight and thickness of the cloth and natural folds as he moves. Empty hands.\nWalk study. Use the exact RIGHT PROFILE camera and side of the face in image 3. He is walking steadily toward the RIGHT edge of frame. See his anatomical right side, his right temple scar, NEAR RIGHT shoulder, right foot and right arm, the left limbs further behind. Purse is on his far hip, mostly or entirely hidden. Keep his head and torso facing screen RIGHT, eyes on horizon. Keep camera perfectly perpendicular to direction of travel, on a level grey floor. Relaxed measured walking with a purposeful but unhurried step, allow the wool to flex around the knees. One shutter exposure of the pose specified below.\nSecond heel contact. His NEAR ARM, the RIGHT ARM facing camera, swings clearly FORWARD to picture RIGHT, in front of his body, loose bend in elbow and his right fingers just ahead of the front of his thigh. His far left arm swings BACK, with a little of his left hand visible behind the torso to picture LEFT. His NEAR RIGHT LEG extends BACK diagonally to picture LEFT. Only the ball and TOE of the near shoe touch the ground, heel lifted into the air. His FAR LEFT LEG is IN FRONT with the heel just touching the ground at the RIGHT of the picture, toes up. His near arm and near leg swing in OPPOSITE directions. Show daylight in between the legs with two different ground contacts.\nFull body including all of his fingers, top of head, both entire shoes and their shadows, with clear space around the entire figure. The same soft, diffuse natural light and grey studio floor and background as the full body reference. Normal long lens far enough away to avoid wide perspective. Camera level at belt, shadows soft and grounded. No motion blur, collage, sequence, text, diagrams, new equipment, markers or additional figures.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+    "body-profile-right": "932f5641c9ed29e67eba10d493f551c879ee59b9e757b339888d349c7bf57f33"
+  },
+  "note": "The right arm now swings forward as the nearer toe pushes off. The front heel is planted. The wool hem and apparent buckle position shift relative to the other contact."
+}

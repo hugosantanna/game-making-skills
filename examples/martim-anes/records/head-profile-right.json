@@ -1,0 +1,25 @@
+{
+  "shot": {
+    "id": "head-profile-right",
+    "group": "Head",
+    "guide": "Camera on the character's right. Nose points toward screen right. Strict profile. One eye visible. Read brow, lips, jaw and back of skull. Do not mirror markings.",
+    "references": [
+      "head-front"
+    ],
+    "target": {
+      "azimuth_deg": 90,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/head-profile-right.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "a9e83bec3838a5b4d90ade8a0a909fc1e9a1128c9dd7cdfda87399d6509e468b",
+  "prompt": "Use case: identity-preserve\nA single native high-resolution vertical 3:4 close-up photograph of the SAME fictional man Martim Anes, a 52-year-old farmer and veteran from northern Portugal around 1150. This is one individual camera angle for a sculptor. Image 1: head front. Image 1 is the authority for his identity and the exact shape, placement and side of all scars. Preserve the sun-freckled BALD dome, fine shadow of scalp stubble, heavy dark eyebrows, brown eyes, prominent once-broken nose, thick short dark beard with silver in the chin, his own facial wrinkles, ears, and thick neck. His long curved old pale scar belongs ONLY to his anatomical RIGHT temple and cheek. His anatomical LEFT brow has one narrow notch. Both eyes intact. Russet wool tunic over unbleached flax, no head covering or jewelry.\nStrict 90 degree RIGHT profile, camera on his anatomical right at eye level. Nose points horizontally to the RIGHT EDGE of the image. Only his right eye, right cheek, right brow and right ear visible. His skull and shoulders are both side-on. The long pale old scar IS visible on this near side. Copy the curve from the front view starting above the outer end of the right eyebrow, descending just past the outside of the eye and ending forward lower on the cheekbone. No scar behind ear or on central forehead. His gaze is level and straight ahead, toward the right of frame. Preserve the complete arc of the back of his head, the brow, the end of the nose and the beard. No head tilt. No extra hair at the back.\nKeep as much actual skin texture as image 1. Single untreated photographic exposure. Steady neutral jaw, lips closed. Entire outline of skull within frame, with uninterrupted margin above and beside head. Include ears where visible, base of neck and just the tops of shoulders. Soft even daylight against the original pale cool grey seamless studio background. Long lens, precise natural focus without wide-angle distortion. No typography, no graphic elements, no beauty treatment or stylization.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017"
+  },
+  "note": "Right-side depth reference. The scar runs forward from the temple over the cheek. Use the projection of nose and beard, and the outer ear and nape curve."
+}

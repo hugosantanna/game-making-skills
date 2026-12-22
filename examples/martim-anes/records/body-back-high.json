@@ -1,0 +1,31 @@
+{
+  "shot": {
+    "id": "body-back-high",
+    "group": "Body",
+    "guide": "Look down from behind. Show how shoulders, back layers and equipment overlap.",
+    "references": [
+      "head-front",
+      "body-front",
+      "body-back",
+      "head-back"
+    ],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 25
+    }
+  },
+  "file": "images/body-back-high.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "5a955b56570b24b98660a559071a34ea9a0c9bd5d248b56c6a9026addefeb5ea",
+  "prompt": "Use case: identity-preserve\nCreate a single new ultra-realistic full-length studio photograph for a 3D turnaround, native high-resolution vertical 3:4. Image 1: head front. Image 2: body front. Image 3: body back. Image 4: head back. Image 1 defines his identity. Image 2 defines his exact proportions, practical clothing, spacing of the hands and shoes, studio backdrop and scale. The remaining references, if any, help with the camera direction. Keep the same fictional Martim Anes, a powerful thickset 52-year-old farmer and veteran in northern Portugal around 1150. BALD, naturally tanned skin, heavy dark brows, brown eyes, short full beard with silver at chin, a long pale scar ONLY around the outside of his RIGHT eye. Do not change sides. His single small brown drawstring leather purse stays on the LEFT front hip, opposite side to the facial scar. Maintain identical faded red-brown wool knee-length tunic over narrow rolls of cream linen at elbows, narrow worn belt, broad forearms, charcoal hose and exactly the same flat, soft brown thong-tied ankle shoes. Keep the costume plain and simple, no metal on footwear, no added gear. Bare head.\nEntirely REAR view, photographed from a camera well ABOVE him, looking down from behind, 25 degrees above horizontal. Change only the camera position from image 3. See the back of his head with its stubble and nape folds as in image 4, the bony tops of both shoulders and back of his round collar, the entire back of his plain wool tunic gathered under a plain narrow belt with no objects at the back, the heels of his shoes. He stands straight looking AWAY from us. Both ears visible in equal amounts. No face is visible, no front objects visible. See a generous area of the pale studio floor beyond him. Level shoulders.\nSame still balanced low A stance as his frontal full body. Neutral expression, chin level, eyes looking straight ahead relative to chest. Feet parallel at hip width, weight even, both soles planted, both empty hands hanging loosely just off tunic. Whole person, from entire scalp to ground, with clear margins top and bottom. Same distant long lens with limited perspective, soft diffuse natural daylight and plain cool pale grey studio backdrop and floor. Fine natural fabric and skin textures. Subtle shadows at feet. No diagram, multiple people, panels, borders, text or watermark.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d",
+    "body-back": "7a6701aaa0a50748dae9c29cfce98fc47a93e10c86f4f2476fb441729ca2fe43",
+    "head-back": "f7c3b11c162a1ec28e737ed9c49dd3f69c94acbd7ce0e1321a3a505c49d27a8b"
+  },
+  "note": "Clear shoulder slopes, rear collar, narrow belt and grouped folds down the back. The two heels are distinct. The apparent sole lengths depend on camera height."
+}

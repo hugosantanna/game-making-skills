@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "reach",
+    "group": "Motion",
+    "guide": "Three-quarter standing reach above eye level with right arm. Show shoulder rotation and opposite weight shift.",
+    "references": [
+      "head-front",
+      "body-front"
+    ]
+  },
+  "file": "images/reach.png",
+  "format": "png",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "734a3b8ebab0a048b31792bea6f32668ee77854947fe632fcd9784dcbaa533a8",
+  "prompt": "Use case: identity-preserve\nA single ultra-realistic full-length studio photograph, vertical 3:4, of Martim Anes performing a single new pose for an animator, sharp focus from scalp to toes, high shutter speed. Match his face to image 1 and his strong, stocky build and exact clothing to image 2. He is the same bald, sun-weathered 52-year-old medieval Portuguese farmer and sometime soldier, scar on his RIGHT temple around his right eye to cheek, small notch through LEFT eyebrow, dark eyes, strong nose, short dark beard with a cluster of grey at chin. Bare head. Identical elbow-length russet wool tunic hanging to the tops of knees with narrow rolls of cream linen below each sleeve, two small darns on right front, mud-worn hem, dark narrow belt with plain round metal buckle and short hanging tongue, just one drawstring pouch on his LEFT FRONT hip opposite the face scar. Charcoal wool hose, soft chestnut ankle shoes tied with thin leather laces and very thin flat soles. Keep the weight and thickness of the cloth and natural folds as he moves. Empty hands.\nWorking reach. Front three-quarter view. His anatomical RIGHT arm on the LEFT of the photograph reaches diagonally OUT and UP past the level of his head as if reaching for a branch above him, though nothing is visible beyond the man. Show all five relaxed fingertips of the open empty hand clear of the face, palm oblique, wrist straight. The right shoulder lifts and rotates, with the elbow almost fully extended. His other arm hangs low with relaxed hand at picture RIGHT beside his purse. Left leg bears weight, feet apart, both soles on the ground. Slight lean and ribcage stretch, tunic drags diagonally from belt towards raised shoulder, rolls of pale shirt at elbows. His head turns toward the elevated hand, gaze on the fingertips, no headwear. Only one arm raised. Leave margin above fingers.\nFull body including all of his fingers, top of head, both entire shoes and their shadows, with clear space around the entire figure. The same soft, diffuse natural light and grey studio floor and background as the full body reference. Normal long lens far enough away to avoid wide perspective. Camera level at belt, shadows soft and grounded. No motion blur, collage, sequence, text, diagrams, new equipment, markers or additional figures.",
+  "source": null,
+  "inputs": {
+    "head-front": "81a3e77d305d689a873e29f89d3d2e69a8bdf2909d4035fe811ed26dcabbe017",
+    "body-front": "d9a4f6f1d6211c7a2b3d5ec0c0d964146c53c7d95ad78dcdd32ec893b56e178d"
+  },
+  "note": "Raised right arm, open fingers, planted feet and diagonal tension across the tunic. The hand is foreshortened and the side of his face with the scar turns away."
+}

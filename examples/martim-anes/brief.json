@@ -1,0 +1,27 @@
+{
+  "name": "Martim Anes",
+  "description": "A 52-year-old farmer and veteran foot soldier from the hills outside Lamego in northern Portugal, imagined around 1150. A lifetime outdoors shows in his face, shoulders and hands.",
+  "style": {
+    "kind": "ultra-realistic",
+    "direction": "Natural photographic realism. Diffuse daylight, a plain cool grey background and fine, unretouched detail."
+  },
+  "generator": "OpenAI built-in image generator, using original generated images as references.",
+  "identity": [
+    "Bald dome with sun spots, strong dark eyebrows, deep brown eyes, a broad irregular nose and a short black-brown beard with silver concentrated at the chin.",
+    "A long pale scar descends from his right temple around the outer corner of his right eye and inward over the cheek. A small separate notch crosses his left eyebrow. Keep both eyes intact.",
+    "Deep chest, powerful bare forearms and substantial hands. Round split neck and elbow-length russet wool over rolled unbleached linen, with two small repairs on his right front.",
+    "Round iron-coloured buckle with a short hanging end, one little leather drawstring purse on his left front hip, charcoal wool hose and brown thong-tied ankle shoes. No helmet."
+  ],
+  "height_cm": null,
+  "assumptions": [
+    "His name, age, history, facial landmarks, clothing and equipment are original design decisions. He is fictional.",
+    "Twelfth-century Lamego is the chosen context. The precise cut and dyes of the clothes are interpretations.",
+    "The ordinary working clothes double as the base layer for service on foot. The field and watch images show the two occupations. Their surroundings, props and light are illustrative.",
+    "See HISTORY.md for the historical sources and the choices made for this character."
+  ],
+  "limitations": [
+    "Use the neutral front and true profiles for proportions. Requested camera directions are approximate.",
+    "The beard obscures the jawline. Cloth folds, repairs, small skin marks and belt fittings vary across the set. Keep the main scar on his right and the purse on his left.",
+    "The walking poses are separate studies. Test stride length, foot contact and timing on a rig. Props and off-camera surfaces have no measured dimensions."
+  ]
+}
