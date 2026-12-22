@@ -77,18 +77,20 @@ function pose(point,fraction) {
 const vertex=`#version 300 es
 layout(location=0) in vec3 pos;
 layout(location=1) in vec3 normal;
-layout(location=2) in vec3 color;
+layout(location=2) in vec4 color;
 uniform vec3 rightAxis,upAxis,eye,center,pivot,axis;
 uniform vec2 fit;
 uniform float angle;
 out vec3 P,N,albedo,localPos;
+out float visibility;
 vec3 turn(vec3 v){
   return v*cos(angle)+cross(axis,v)*sin(angle)+axis*dot(axis,v)*(1.-cos(angle));
 }
 void main(){
  P=turn(pos-pivot)+pivot;
  N=turn(normal);
- albedo=color;
+ albedo=color.rgb;
+ visibility=color.a;
  localPos=pos;
  vec3 d=P-center;
  gl_Position=vec4(dot(rightAxis,d)*fit.x,dot(upAxis,d)*fit.y,-dot(eye,d)*.28,1.);
@@ -99,6 +101,7 @@ uniform vec3 eye,rightAxis,upAxis;
 uniform bool bronze;
 uniform int idMode;
 in vec3 P,N,albedo,localPos;
+in float visibility;
 out vec4 pixel;
 float hash(vec3 p){
  p=fract(p*.1031);p+=dot(p,p.zyx+31.32);
@@ -128,7 +131,10 @@ void main(){
     grain=noise(t*159.)-.5;
     float m=macro*.46+veins*.26+chips*.18+.10*(grain+.5);
     patina=smoothstep(.565,.723,m+.065*grain);
-    vec3 alloy=mix(vec3(.049,.017,.009),vec3(.255,.108,.038),smoothstep(.18,.77,macro*.65+chips*.35));
+    float warmth=smoothstep(-.022,.023,albedo.r-albedo.g);
+    vec3 alloy=mix(vec3(.028,.025,.021),vec3(.189,.114,.054),smoothstep(.18,.77,macro*.65+chips*.35));
+    alloy=mix(alloy,vec3(dot(alloy,vec3(.25,.63,.12)))*vec3(.83,.91,.85),.68*(1.-warmth));
+    alloy+=vec3(.042,.003,.001)*warmth*smoothstep(.49,.62,veins*.6+macro*.4);
     vec3 oxide=mix(vec3(.022,.052,.035),vec3(.070,.205,.149),smoothstep(.4,.9,veins*.45+chips*.55));
     L=mix(alloy,oxide,patina)*(.77+.32*macro+.35*grain);
     n=normalize(n+.032*(vec3(grain,chips-.5,veins-.5)));
@@ -139,6 +145,7 @@ void main(){
  vec3 sheen=vec3(1.,.87,.64)*(.78*spec(n,l,51.)+.23*spec(n,l,9.));
  sheen+=vec3(.75,.9,1.)*(.9*spec(n,r,19.)+.15*edge);
  vec3 c=L*max(diffuse,.12)+smoothness*sheen;
+ c*=.07+.93*pow(clamp(visibility,0.,1.),1.35);
  c*=mix(.62,1.,smoothstep(-1.03,-.65,P.z));
  c=c/(.90+c*.44);
  pixel=vec4(pow(max(c,vec3(.0002)),vec3(.454545)),1.);
@@ -311,12 +318,14 @@ async function start(){
  vao=gl.createVertexArray();gl.bindVertexArray(vao);
  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Uint8Array(raw,0,model.verticesBytes),gl.STATIC_DRAW);
  for(const [n,t,offset] of [[0,gl.SHORT,0],[1,gl.BYTE,6],[2,gl.UNSIGNED_BYTE,9]]){
-    gl.enableVertexAttribArray(n);gl.vertexAttribPointer(n,3,t,true,12,offset);
+    gl.enableVertexAttribArray(n);gl.vertexAttribPointer(n,n===2?4:3,t,true,14,offset);
  }
  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());
- gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(raw,model.verticesBytes),gl.STATIC_DRAW);
+ // A 14-byte vertex stride can place the first 32-bit index at a two-byte boundary.
+ // Upload its bytes directly. drawElements reads the new buffer from offset zero.
+ gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint8Array(raw,model.verticesBytes),gl.STATIC_DRAW);
  const coords=new Int16Array(raw,0,model.verticesBytes/2),xyz=[];
- const skip=Math.max(1,Math.floor(model.verticesBytes/12/12000))*6;
+ const skip=Math.max(1,Math.floor(model.verticesBytes/14/12000))*7;
  for(let i=0;i<coords.length;i+=skip)xyz.push(coords[i]/32767,coords[i+1]/32767,coords[i+2]/32767);
  positions=new Float32Array(xyz);
  ready=true;resize();input();new ResizeObserver(resize).observe(canvas);

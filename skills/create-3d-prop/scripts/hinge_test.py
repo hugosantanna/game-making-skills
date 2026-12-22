@@ -142,17 +142,49 @@ def mean(points):
     return sum(points, Vector()) / len(points)
 
 
-def encode(chunks, norm):
+def visibility_sampler(chunk, radius):
+    """Bake nearby occlusion within a rigid assembly, so the lid casts no permanent shadow on the body."""
+    points = [p for p, _, _ in chunk]
+    faces = [(i, i + 1, i + 2) for i in range(0, len(points), 3)]
+    bvh = BVHTree.FromPolygons(points, faces, all_triangles=True)
+    directions = []
+    for i in range(32):
+        z = (2 * i + 1) / 32 - 1
+        width = math.sqrt(1 - z * z)
+        az = i * math.pi * (3 - math.sqrt(5))
+        directions.append(Vector((width * math.cos(az), width * math.sin(az), z)))
+
+    def visibility(p, n):
+        start = p + n * (radius * .00045)
+        total = blocked = 0
+        for ray in directions:
+            cosine = n.dot(ray)
+            if cosine <= 0:
+                continue
+            total += cosine
+            distance = bvh.ray_cast(start, ray, radius)[3]
+            if distance is not None:
+                blocked += cosine * (1 - (distance / radius) ** 2)
+        return round(255 * (1 - blocked / max(total, .0001)))
+
+    return visibility
+
+
+def encode(chunks, norm, radius):
     # Signed positions, split normals and sRGB colors. Shared corners use a 32-bit index.
     vertices, indices, table = bytearray(), bytearray(), {}
     fmt = struct.Struct("<hhhbbbBBB")
     for chunk in chunks:
+        table.clear()
+        visibility = visibility_sampler(chunk, radius) if radius else None
         for point, normal, color in chunk:
             entry = fmt.pack(*(round(v * 32767) for v in norm(point)), *(round(127 * v) for v in normal), *color)
             index = table.get(entry)
             if index is None:
-                index = table[entry] = len(table)
+                index = table[entry] = len(vertices) // 14
                 vertices.extend(entry)
+                # The extra padding byte keeps the next signed short aligned.
+                vertices.extend((visibility(point, normal) if visibility else 255, 0))
             indices.extend(struct.pack("<I", index))
     raw = zlib.compress(vertices + indices, 7)
     return len(vertices), base64.b64encode(raw).decode("ascii")
@@ -186,7 +218,7 @@ def build(args):
     anchor.z = low.z
     def norm(point):
         return (point - center) / size
-    count, payload = encode(chunks, norm)
+    count, payload = encode(chunks, norm, size if args.occlusion else 0)
     meta = dict(name=args.name or master.stem, finish=args.finish, axis=list(axis), pivot=list(norm(pivot)),
                 grip=list(norm(grip)), middle=list(norm(middle)), base=list(norm(anchor)), limit=angle,
                 radius=max((v - pivot).length for v in lid) / size, verticesBytes=count,
@@ -194,7 +226,8 @@ def build(args):
     checks = dict(master=master.name, master_sha256=before, blender=bpy.app.version_string, angle_deg=math.degrees(angle),
                   axis=list(axis), pivot_m=list(pivot * scene.unit_settings.scale_length),
                   moving=sorted(moving), fixed=sorted(o.name for o in objects if o.name not in moving),
-                  frames_deg=samples, triangles=(meta["fixed"] + meta["moving"]) // 3, finish=args.finish)
+                  frames_deg=samples, triangles=(meta["fixed"] + meta["moving"]) // 3, finish=args.finish,
+                  occlusion=args.occlusion)
     checks["surface_samples"] = contact_samples(chunks, owners, pivot, axis, angle)
     contacts = sum(bool(c["intersections"]) for c in checks["surface_samples"])
     print(f"Surface intersections at {contacts}/13 positions. Inspect these pairs for unintended contact.")
@@ -219,5 +252,6 @@ if __name__ == "__main__":
     parser.add_argument("--closed", type=int, default=1)
     parser.add_argument("--open", type=int, required=True)
     parser.add_argument("--finish", choices=("materials", "bronze"), default="materials")
+    parser.add_argument("--occlusion", action="store_true", help="Bake local shading on each rigid assembly")
     parser.add_argument("--name")
     build(parser.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []))

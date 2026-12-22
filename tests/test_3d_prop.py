@@ -26,6 +26,24 @@ def write(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False), encoding="utf-8")
 
 
+class LampExample(unittest.TestCase):
+    def test_lamp_master_and_interaction_are_the_same_revision(self):
+        folder = ROOT / "examples" / "bronze-lamp-3d"
+        record = json.loads((folder / "hinge.json").read_text(encoding="utf-8"))
+        self.assertEqual(record["master"], "Lamp.blend")
+        self.assertEqual(record["master_sha256"], sha((folder / "Lamp.blend").read_bytes()))
+        self.assertEqual(record["html_sha256"], sha((folder / "hinge.html").read_bytes()))
+        self.assertEqual(set(record["moving"]), {"Shell lid", "Lid stop under hinge", "Lid knuckle"})
+        self.assertIn("Hinge pin", record["fixed"])
+        self.assertEqual(len(record["fixed"]), 13)
+        self.assertEqual(record["axis"], [0, 1, 0])
+        self.assertAlmostEqual(record["angle_deg"], 95, places=3)
+        self.assertEqual(record["frames_deg"][0], [1, 0])
+        self.assertEqual(record["frames_deg"][-1], [24, 95])
+        self.assertEqual(len(record["surface_samples"]), 13)
+        self.assertFalse(any(sample["intersections"] for sample in record["surface_samples"]))
+
+
 class PropInputs(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory(prefix="Blender and Claude ")

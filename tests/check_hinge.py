@@ -18,9 +18,10 @@ def check(browser, path, width, touch):
     page.on("request", lambda req: requests.append(req.url))
     page.goto(path.as_uri())
     canvas = page.locator("#scene")
-    page.wait_for_selector("#scene[data-ready=true]", timeout=30000)
+    page.wait_for_function("""() => document.querySelector('#scene').dataset.ready ||
+                            !document.querySelector('#problem').hidden""", timeout=30000)
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
-    assert not page.locator("#problem").is_visible()
+    assert not page.locator("#problem").is_visible(), page.locator("#problem").inner_text()
     assert len(requests) == 1, requests
     info = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
     assert info["html_sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
@@ -98,6 +99,15 @@ def check(browser, path, width, touch):
         assert pixels()[1] > 1000
         assert 0 < drag([(0, -22)])[0] < 1
         page.locator("#close").click()
+    assert pixels() == closed, "Full view changed after switching between the viewing angles"
+    # Drag outside the moving assembly and confirm the camera changes without lifting the lid.
+    x, y = box["x"] + 23, box["y"] + box["height"] * .4
+    page.mouse.move(x, y)
+    page.mouse.down()
+    page.mouse.move(x + 82, y - 17, steps=3)
+    page.mouse.up()
+    assert fraction() == 0 and pixels() != closed
+    page.locator('[data-view="object"]').click()
     assert pixels() == closed
     assert not messages, messages
     page.close()

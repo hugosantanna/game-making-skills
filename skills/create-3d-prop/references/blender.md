@@ -46,7 +46,9 @@ Build the actual asset with a project-specific script. A typical invocation is b
 blender -b --factory-startup --disable-autoexec --offline-mode --python-exit-code 1 -P build_prop.py -- Guide.blend Master.blend
 ```
 
-Preserve the generator, source dimensions and material inputs. Keep an existing artist master intact. Link only geometry for the prop into its collection. Exclude stands, image planes, floors, cutters, collision proxies and unrelated scenery. Realize instances in a check copy. Use the same render and viewport subdivision settings. A script passed through `-P` always runs, so use only code you wrote or reviewed.
+Preserve the generator, source dimensions and material inputs. If a fitted photo profile exceeds a documented dimension, check perspective, orientation and the parts included in the measurement. Keep the agreed bounds and document any change to the profile. Never replace a source dimension with the model's measured size just to pass review.
+
+Keep an existing artist master intact. Link only geometry for the prop into its collection. Exclude stands, image planes, floors, cutters, collision proxies and unrelated scenery. Realize instances in a check copy. Use the same render and viewport subdivision settings. A script passed through `-P` always runs, so use only code you wrote or reviewed.
 
 ## Compare and verify
 

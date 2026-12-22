@@ -39,12 +39,12 @@ python install.py create-3d-prop --claude
 In a fresh Claude Code session, point the command at your reference pack.
 
 ```text
-/create-3d-prop path/to/bronze-lamp — Model the lamp at its documented size. Build the hinged shell lid and let me drag it open and closed.
+/create-3d-prop examples/bronze-lamp — Model the lamp at its documented size. Build the hinged shell lid and let me drag it open and closed.
 ```
 
-[Read the Blender CLI workflow](skills/create-3d-prop/references/blender.md) · [Test a moving part](skills/create-3d-prop/references/hinge.md)
+[Try the bronze lamp](examples/bronze-lamp-3d/README.md) · [Read the Blender CLI workflow](skills/create-3d-prop/references/blender.md) · [Test a moving part](skills/create-3d-prop/references/hinge.md)
 
-The skill works from a local reference pack. With an explicit request it can also start from loose photos and measurements. Blender 5.3 and Python 3.10 or later were used for the examples. Run `python tests/check_3d_prop.py blender` for the CLI checks. Run `python tests/check_hinge.py Hinge.html` with Playwright and Chromium for the interaction checks.
+The skill works from a local reference pack. With an explicit request it can also start from loose photos and measurements. Blender 5.3 and Python 3.10 or later were used for the examples. Run `python tests/check_3d_prop.py blender` for the CLI checks. Run `python tests/check_hinge.py examples/bronze-lamp-3d/hinge.html` with Playwright and Chromium for the interaction checks.
 
 ## Get started with character references
 
