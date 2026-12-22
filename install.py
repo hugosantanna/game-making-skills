@@ -1,4 +1,4 @@
-"""Copy one skill from this checkout into a local Codex skills directory."""
+"""Copy one skill from this checkout into Codex or Claude Code."""
 
 import argparse
 import os
@@ -29,14 +29,21 @@ def install(name, dest):
 
 
 if __name__ == "__main__":
-    home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("name", help="Directory name inside skills/")
-    parser.add_argument("--dest", type=Path, default=home / "skills",
-                        help="Parent skills directory (defaults to CODEX_HOME/skills)")
+    parser.add_argument("--claude", action="store_true", help="Install for Claude Code instead of Codex")
+    parser.add_argument("--dest", type=Path, help="Override the parent skills directory")
     args = parser.parse_args()
+    if args.claude:
+        home = Path(os.environ.get("CLAUDE_CONFIG_DIR") or Path.home() / ".claude")
+    else:
+        home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
     try:
-        print(f"Installed {install(args.name, args.dest)}")
-        print(f"Open a fresh Codex session to use ${args.name}")
+        installed = install(args.name, args.dest or home / "skills")
+        print(f"Installed {installed}")
+        if args.claude or installed.parent.parent.name == ".claude":
+            print(f"Open a fresh Claude Code session to use /{args.name}")
+        else:
+            print(f"Open a fresh Codex session to use ${args.name}")
     except (OSError, ValueError) as error:
         sys.exit(str(error))

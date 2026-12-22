@@ -28,7 +28,25 @@ A farmer’s callused hands grip a hoe in one scene and a spear in the other. Th
 
 [Explore Edda’s 24-view study](examples/edda-vale/HANDOFF.md) · [Read the exact prompts](examples/edda-vale/manifest.json) · [Try a stylized creature plan](examples/rill/README.md)
 
-## Get started
+## Create 3D Prop
+
+[Create 3D Prop](skills/create-3d-prop/SKILL.md) is the Blender step for Claude Code. Codex prepares the art, original photographs and dimensioned drawing with [Create Prop Reference](https://github.com/maulmota/game-making-skills/pull/1). Give Claude the resulting folder. It models the object in Blender CLI, reopens the editable master, measures the evaluated geometry and compares renders against the art.
+
+```sh
+python install.py create-3d-prop --claude
+```
+
+In a fresh Claude Code session, point the command at your reference pack.
+
+```text
+/create-3d-prop path/to/bronze-lamp — Model the lamp at its documented size. Build the hinged shell lid and let me drag it open and closed.
+```
+
+[Read the Blender CLI workflow](skills/create-3d-prop/references/blender.md) · [Test a moving part](skills/create-3d-prop/references/hinge.md)
+
+The skill works from a local reference pack. With an explicit request it can also start from loose photos and measurements. Blender 5.3 and Python 3.10 or later were used for the examples. Run `python tests/check_3d_prop.py blender` for the CLI checks. Run `python tests/check_hinge.py Hinge.html` with Playwright and Chromium for the interaction checks.
+
+## Get started with character references
 
 [Download the repository ZIP](https://github.com/maulmota/game-making-skills/archive/refs/heads/main.zip) and extract it, or clone the public repository.
 

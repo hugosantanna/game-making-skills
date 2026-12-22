@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create 3D Prop"
+  short_description: "Model and check an editable prop in Blender from real references"
+  default_prompt: "Use $create-3d-prop to model one object from my references in Blender and compare its renders to the source views."
