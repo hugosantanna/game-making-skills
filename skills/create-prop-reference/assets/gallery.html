@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{{name}} · Prop reference</title>
+<style>
+:root{--ink:#182e32;--teal:#1b545b;--muted:#4c6266;--paper:#f9f7f0;--line:#cdd5ce;--gold:#944818}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+button,a{color:inherit}button{font:inherit;cursor:pointer}button:disabled{opacity:.45;cursor:auto}
+a{text-underline-offset:4px}
+button:focus-visible,a:focus-visible{outline:3px solid #cf7625;outline-offset:3px}
+main{max-width:1680px;margin:auto;padding:0 clamp(16px,4vw,62px) 42px}
+header,footer,.bar,.toolbar,.links,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,footer,.bar,.toolbar{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding:22px 0 18px}
+.eyebrow,.caption span,header strong{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}
+header strong{display:flex;align-items:center;gap:11px}
+svg{width:26px;height:26px}
+.links{font-size:14px;gap:22px}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;align-items:end;gap:24px;padding:36px 0 28px}
+.eyebrow{color:var(--gold)}
+h1,h2,p{margin:0;overflow-wrap:anywhere}
+h1{font:normal clamp(43px,5.5vw,86px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:7px 0 0}
+.intro p{max-width:54ch;font-size:clamp(16px,1.35vw,20px);line-height:1.4}
+.intro small{display:block;color:var(--muted);margin-top:9px}
+details{margin:0 0 18px}
+summary{cursor:pointer;color:var(--teal);font-size:14px;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px 32px;margin:12px 0 0;font-size:14px}
+.facts dt{color:var(--teal);font-weight:bold}
+.facts dd{margin:2px 0 0;color:var(--muted);overflow-wrap:anywhere}
+.bar{margin:0 0 22px;border-top:1px solid var(--line);padding-top:20px}
+nav{gap:6px}
+#origin{color:var(--teal);margin-left:auto;font-size:14px}
+select{cursor:pointer;background:transparent;font:inherit;color:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:5px}
+#hint{flex-basis:100%}
+#opposite[aria-pressed=true]{background:#f5f4ee;color:#172d2a}
+nav button,dialog button,#orbit{font-size:14px;border:1px solid var(--line);background:none;border-radius:24px;padding:7px 16px}
+nav button[aria-pressed=true],nav button:hover{color:white;background:var(--teal);border-color:var(--teal)}
+#orbit{background:var(--teal);border-color:var(--teal);color:white;white-space:nowrap}
+#orbit:hover{background:var(--ink)}
+#hint{font-size:14px;color:var(--muted)}
+#board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(12px,1.5vw,28px)}
+article:not([hidden]){min-width:0;display:flex;flex-direction:column}
+article.selected .photo{box-shadow:0 0 0 3px var(--gold)}
+.photo{position:relative;display:block;background:#e7e6e2;cursor:zoom-in;border-radius:5px;overflow:hidden}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.photo span{position:absolute;top:9px;left:9px;border-radius:3px;background:var(--teal);color:white;padding:4px 8px;font:600 11px/1.25 system-ui,sans-serif}
+article[data-origin="Generated"] .photo span{background:#87441c}
+.credit{font-size:12px;color:var(--muted);margin:-4px 0 12px;overflow-wrap:anywhere}
+.credit a{text-underline-offset:2px}
+#board:has(article:only-child){grid-template-columns:minmax(0,680px);justify-content:center}
+.caption{flex:1;display:flex;flex-direction:column;padding:16px 0 0}
+.caption span{color:var(--gold);font-size:11px}
+h2{font:normal clamp(22px,2vw,32px)/1.2 Georgia,serif;margin:5px 0 8px;letter-spacing:-.02em}
+.caption small{display:block;color:var(--teal);font:13px ui-monospace,monospace;margin-bottom:9px}
+.caption p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.actions{margin-top:auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 10px;padding-top:7px}
+.actions button{padding:3px 0;background:none;border:0;text-align:left;color:var(--teal);font-size:14px;font-weight:600}
+.actions button:hover{text-decoration:underline;text-underline-offset:3px}
+.inputs::after{content:" ↗"}
+.pin:before{content:"+ ";font:18px monospace}
+.pin:hover,.pin[aria-pressed=true]{color:var(--gold)}
+.pin[aria-pressed=true]:before{content:"✓ "}
+aside{padding:22px 0;margin-top:40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+aside h2{color:var(--ink)}
+aside ul{margin:6px 0;padding-left:1.3em}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding:16px 0}
+dialog{border:0;background:#102422;color:#f5f4ee;width:100%;max-width:none;height:100%;max-height:none;padding:16px;margin:0}
+dialog[open]{display:flex;flex-direction:column;gap:14px}
+body:has(dialog[open]){overflow:hidden}
+.toolbar{flex:none;gap:9px}
+.toolbar button{padding:6px 13px;border-color:#718482}
+.toolbar button:not(:disabled):hover{background:#365551}
+#close{background:#f5f4ee;color:var(--ink)}
+#close:hover{color:white}
+#pair{display:flex;gap:14px;flex:1;min-height:0}
+figure{margin:0;flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+.window{overflow:hidden;min-height:0;flex:1;display:grid;place-items:center;background:#0d1b1a;border-radius:4px;touch-action:none}
+.window img{width:100%;height:100%;max-height:100%;object-fit:contain;min-height:0;user-select:none;cursor:zoom-in}
+.window{grid-template: minmax(0,1fr) / minmax(0,1fr)}
+figcaption{font-size:14px;color:#d4dedb;overflow:auto;overflow-wrap:anywhere;max-height:25vh}
+figcaption a{display:inline-block;color:white;margin-right:10px;font-weight:600}
+@media(max-width:1050px){#board{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){#board{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr;gap:16px;padding:22px 0}nav button{padding:6px 11px}#pair{gap:6px}dialog{padding:10px}.toolbar{gap:6px}figcaption{font-size:12px}}
+@media(max-width:480px){header{padding:14px 0;gap:8px}header .links{gap:15px;font-size:13px}
+.intro{gap:10px;padding:16px 0 12px}.intro small{display:none}.bar{padding-top:12px;gap:8px;margin-bottom:14px}
+details{margin-bottom:12px}nav{gap:5px}nav button{font-size:13px}#origin{margin-left:0}#hint{font-size:13px}
+#board{grid-template-columns:minmax(0,1fr)}.toolbar .links{gap:5px}#pair:has(figure+figure){flex-direction:column}figure{min-height:0}figcaption{max-height:70px;overflow:auto}}
+@media print{nav,.bar,button,dialog{display:none !important}#board{grid-template-columns:repeat(3,1fr)}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<strong><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2H2v8M18 2h8v8M10 26H2v-8M18 26h8v-8"/><circle cx="14" cy="14" r="7"/><path d="M7 14h14M14 7v14"/></svg>Prop reference</strong>
+<div class="links"><button id="orbit" hidden>Turntable</button><a href="HANDOFF.md">Artist notes</a><a href="manifest.json">Manifest</a></div>
+</header>
+<div class="intro">
+<div><div class="eyebrow">{{count}} views &nbsp;·&nbsp; {{state}}</div><h1>{{name}}</h1></div>
+<div><p>{{description}}</p><small>{{style}}</small></div>
+</div>
+<details id="setup" open>
+<summary>Orientation and scale</summary>
+<dl class="facts">
+<div><dt>Front</dt><dd>{{front}}</dd></div>
+<div><dt>Resting state</dt><dd>{{rest}}</dd></div>
+<div><dt>Contact</dt><dd>{{contact}}</dd></div>
+<div><dt>Dimensions</dt><dd>{{scale}}</dd></div>
+</dl>
+</details>
+<div class="bar">
+<nav aria-label="View group"></nav>
+<label id="origin" hidden>Show <select aria-label="Image origin">
+<option value="all">All origins</option><option value="supplied">Sources ({{supplied}})</option><option value="generated">Generated ({{generated}})</option>
+</select></label>
+<span id="hint" role="status">Open an image at full resolution.</span>
+</div>
+<section id="board" aria-label="Reference images">{{tiles}}</section>
+<aside><h2>Before modeling</h2><p>Fit photo scale and perspective to visible landmarks. Camera angles are approximate.</p><ul>{{issues}}</ul></aside>
+<footer><span>Prop reference &nbsp; / &nbsp; {{name}}</span><a href="#board">Back to views ↑</a></footer>
+</main>
+<dialog aria-label="Image comparison">
+<div class="toolbar">
+<div class="links"><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button><span id="position" aria-live="polite"></span></div>
+<div class="links"><button id="opposite" aria-pressed="false" hidden>Opposite view</button><button id="out" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="in" aria-label="Zoom in">+</button><button id="close">Close</button></div>
+</div>
+<div id="pair"></div>
+</dialog>
+<script>
+"use strict";
+const $ = selector => document.querySelector(selector);
+const tiles = [...document.querySelectorAll("article")];
+if (matchMedia("(max-width: 1024px)").matches) $("#setup").open = false;
+const dialog = $("dialog"), pair = $("#pair");
+let pinned = null, current, zoom = 1, offsetX = 0, offsetY = 0;
+const title = t => t.querySelector("h2").textContent;
+const visible = () => tiles.filter(t => !t.hidden && t !== pinned);
+const controls = [...new Set(["All", ...tiles.map(t => t.dataset.group)])];
+const source = $("select");
+let group = "All";
+function filter() {
+  const pool = tiles.filter(t => source.value === "all" ||
+    (source.value === "generated") === (t.dataset.origin === "Generated"));
+  if (!pool.some(t => t.dataset.group === group)) group = "All";
+  for (const b of $("nav").children) {
+    b.hidden = b.textContent !== "All" && !pool.some(t => t.dataset.group === b.textContent);
+    b.setAttribute("aria-pressed", b.textContent === group);
+  }
+  for (const t of tiles) t.hidden = !pool.includes(t) || (group !== "All" && group !== t.dataset.group);
+  angles = pool.filter(t => t.hasAttribute("data-azimuth"));
+  $("#orbit").hidden = angles.length < 2;
+  refresh();
+}
+for (const name of controls) {
+  const b = document.createElement("button");
+  b.textContent = name;
+  b.onclick = () => { group = name; filter(); };
+  $("nav").append(b);
+}
+source.onchange = filter;
+function refresh() {
+  $("#hint").textContent = pinned ? title(pinned) + " pinned. Open another view to compare." :
+    tiles.length > 1 ? "Pin one view and open another to compare. Arrow keys turn or step through views." :
+    "Open the image to inspect it at full resolution.";
+  for (const t of tiles) {
+    const b = t.querySelector(".pin");
+    b.hidden = tiles.length < 2;
+    b.setAttribute("aria-pressed", pinned === t);
+    b.textContent = t === pinned ? "Unpin" : pinned ? "Compare with pinned view" : "Pin for comparison";
+    t.classList.toggle("selected", pinned === t);
+  }
+}
+function transform() {
+  const limit = (zoom - 1) / 2;
+  const clamp = n => Math.max(-limit, Math.min(limit, n));
+  offsetX = clamp(offsetX);
+  offsetY = clamp(offsetY);
+  for (const img of pair.querySelectorAll("img")) {
+    img.style.transform = "translate(" + offsetX*100 + "%," + offsetY*100 + "%) scale(" + zoom + ")";
+    img.style.cursor = zoom > 1 ? "grab" : "zoom-in";
+  }
+  $("#fit").textContent = zoom === 1 ? "Fit" : Math.round(zoom * 100) + "% · Fit";
+  $("#out").disabled = zoom <= 1;
+  $("#in").disabled = zoom >= 8;
+}
+function setZoom(scale) {
+  const before = zoom;
+  zoom = Math.min(8, Math.max(1, scale));
+  offsetX *= zoom / before;
+  offsetY *= zoom / before;
+  transform();
+}
+function pane(t) {
+  const figure = document.createElement("figure"), frame = document.createElement("div");
+  frame.className = "window";
+  const img = t.querySelector("img").cloneNode();
+  img.loading = "eager";
+  img.draggable = false;
+  frame.append(img);
+  let drag;
+  frame.onpointerdown = e => {
+    frame.setPointerCapture(e.pointerId);
+    drag = { x: e.clientX, y: e.clientY, ox: offsetX, oy: offsetY };
+  };
+  frame.onpointermove = e => {
+    if (!drag) return;
+    offsetX = drag.ox + (e.clientX - drag.x) / frame.clientWidth;
+    offsetY = drag.oy + (e.clientY - drag.y) / frame.clientHeight;
+    transform();
+  };
+  frame.onpointerup = e => {
+    if (drag && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 5) setZoom(zoom === 1 ? 2 : 1);
+    drag = null;
+  };
+  frame.onpointercancel = () => { drag = null; };
+  const caption = document.createElement("figcaption"), a = document.createElement("a");
+  a.href = img.src; a.textContent = title(t) + " ↗"; a.target = "_blank"; a.rel = "noopener";
+  const angles = t.querySelector("small");
+  caption.append(a, t.dataset.origin + " · ", angles ? angles.textContent + " · " : "", t.querySelector("p").textContent);
+  figure.append(frame, caption);
+  return figure;
+}
+function show(t) {
+  inputs = null;
+  turn = null;
+  $("#opposite").hidden = true;
+  current = t;
+  if (t === pinned) {
+    pinned = null;
+    refresh();
+  }
+  const set = visible();
+  pair.replaceChildren(...(pinned ? [pane(pinned), pane(t)] : [pane(t)]));
+  $("#prev").disabled = $("#next").disabled = set.length <= 1;
+  $("#position").textContent = (set.indexOf(t) + 1) + " / " + set.length;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
+let inputs = null, inputIndex = 0;
+function compareInputs(t, index) {
+  turn = null;
+  current = t;
+  inputs = t.dataset.inputs.split(" ").map(id => document.getElementById(id));
+  inputIndex = (index + inputs.length) % inputs.length;
+  opposite.hidden = true;
+  pair.replaceChildren(pane(inputs[inputIndex]), pane(t));
+  $("#position").textContent = "Input " + (inputIndex + 1) + " / " + inputs.length;
+  $("#prev").disabled = $("#next").disabled = inputs.length < 2;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
+let angles = [];
+const opposite = $("#opposite");
+let turn = null;
+function showAngle(index) {
+  inputs = null;
+  turn = (index + angles.length) % angles.length;
+  const face = angles[turn], az = Number(face.dataset.azimuth);
+  const other = angles.find(t => Number(t.dataset.azimuth) === (az + 180) % 360);
+  opposite.hidden = !other;
+  const compare = other && opposite.getAttribute("aria-pressed") === "true";
+  pair.replaceChildren(...(compare ? [pane(face), pane(other)] : [pane(face)]));
+  $("#position").textContent = (az > 180 ? az - 360 : az) + "°  ·  " + (turn + 1) + " / " + angles.length;
+  $("#prev").disabled = $("#next").disabled = false;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
+opposite.onclick = () => {
+  opposite.setAttribute("aria-pressed", opposite.getAttribute("aria-pressed") !== "true");
+  showAngle(turn);
+};
+function move(step) {
+  if (inputs) { compareInputs(current, inputIndex + step); return; }
+  if (turn !== null) { showAngle(turn + step); return; }
+  const set = visible();
+  if (set.length) show(set[(set.indexOf(current) + step + set.length) % set.length]);
+}
+if (typeof dialog.showModal === "function") {
+  $("#origin").hidden = !tiles.some(t => t.dataset.origin === "Generated") ||
+    tiles.every(t => t.dataset.origin === "Generated");
+  $("#orbit").onclick = () => showAngle(0);
+  dialog.onclose = () => { turn = null; inputs = null; };
+  for (const t of tiles) {
+    t.querySelector(".photo").onclick = e => {
+      if (!e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); show(t); }
+    };
+    const compare = t.querySelector(".inputs");
+    if (compare) {
+      compare.hidden = false;
+      compare.onclick = () => compareInputs(t, 0);
+    }
+    t.querySelector(".pin").onclick = () => {
+      if (pinned && pinned !== t) show(t);
+      else { pinned = t === pinned ? null : t; refresh(); }
+    };
+  }
+  filter();
+  $("#next").onclick = () => move(1);
+  $("#prev").onclick = () => move(-1);
+  $("#fit").onclick = () => setZoom(1);
+  $("#out").onclick = () => setZoom(zoom / 1.5);
+  $("#in").onclick = () => setZoom(zoom * 1.5);
+  $("#close").onclick = () => dialog.close();
+  dialog.onkeydown = e => {
+    if (e.key === "ArrowRight") move(1);
+    if (e.key === "ArrowLeft") move(-1);
+  };
+}
+</script>
+</body>
+</html>

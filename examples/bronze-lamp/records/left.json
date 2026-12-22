@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "left",
+    "group": "Form",
+    "guide": "Seen from the nozzle, the flared cross sits above a pair of outward-facing bird heads. The rim overlaps the lower bowl.",
+    "references": [],
+    "target": {
+      "azimuth_deg": -90,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/left.jpg",
+  "format": "jpg",
+  "width": 2448,
+  "height": 3264,
+  "sha256": "d4464d9c97a142c3c520bc144832426f4c1f0f6f7c9eddaf01271d58e37702fc",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "form",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s4",
+  "inputs": {},
+  "note": "Seen from the nozzle, the flared cross sits above a pair of outward-facing bird heads. The rim overlaps the lower bowl."
+}

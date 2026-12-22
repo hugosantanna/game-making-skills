@@ -1,0 +1,34 @@
+[
+  {
+    "id": "marked-face",
+    "group": "Form",
+    "guide": "Show the broad front face, crest loop and both strands of cord. Keep the white wave and cut in the right rim easy to read. Center the clay bead under the opening.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "inside-skirt",
+    "group": "Form",
+    "guide": "Look straight up into the mouth. Put the front edge at the top of the picture, the chip at upper right and the bead on the central axis. Show the thickness of the ceramic rim.",
+    "references": [
+      "marked-face"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": -90
+    }
+  },
+  {
+    "id": "stall-hook",
+    "group": "Use",
+    "guide": "Show the taut doubled cord resting in the deep bend of a single stall hook. Keep the bell hanging vertically and clear of the post. Show the gap around the bead.",
+    "references": [
+      "marked-face",
+      "inside-skirt"
+    ],
+    "framing": "Frame the complete bell, the knot and the bent hook. Show a narrow slice of the supporting timber at the far left. Leave the paper around the bell unprinted."
+  }
+]

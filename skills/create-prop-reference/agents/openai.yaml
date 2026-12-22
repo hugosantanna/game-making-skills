@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Prop Reference"
+  short_description: "Build matched prop studies from real objects or a brief"
+  default_prompt: "Use $create-prop-reference to turn my object photos or description into a multi-angle prop reference pack for Blender."

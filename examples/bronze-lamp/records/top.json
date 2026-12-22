@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "top",
+    "group": "Form",
+    "guide": "Closed, seen from overhead. The spout, cap hinge and finial lie on a common long axis. Compare with Alternate to locate the filling hole.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 90
+    }
+  },
+  "file": "images/top.jpg",
+  "format": "jpg",
+  "width": 2115,
+  "height": 1017,
+  "sha256": "157f1a2db60742aac54bd653a300367031e58c8e0e5876bf3b65c78f3c422bb9",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "form",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s9",
+  "inputs": {},
+  "note": "Closed, seen from overhead. The spout, cap hinge and finial lie on a common long axis. Compare with Alternate to locate the filling hole."
+}

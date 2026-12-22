@@ -1,0 +1,183 @@
+[
+  {
+    "id": "hero",
+    "group": "Form",
+    "guide": "The spout comes toward the left foreground. Use this view for the shell-shaped lid, the transition into the nozzle and the color of the reservoir.",
+    "references": [],
+    "target": {
+      "azimuth_deg": -45,
+      "elevation_deg": 30
+    }
+  },
+  {
+    "id": "front",
+    "group": "Form",
+    "guide": "Broadside convention. The spout is on the left. The finger ring, short brace and backward sweep of the crest are clearest here.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "right",
+    "group": "Form",
+    "guide": "From the ring end the brace cuts across the birds and ends at the cross. The spout is hidden behind the reservoir.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 90,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "back",
+    "group": "Form",
+    "guide": "On the opposite broadside the ring is to the left, the spout to the right. Check the steep rise of the outer lip against this photo.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "left",
+    "group": "Form",
+    "guide": "Seen from the nozzle, the flared cross sits above a pair of outward-facing bird heads. The rim overlaps the lower bowl.",
+    "references": [],
+    "target": {
+      "azimuth_deg": -90,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "top",
+    "group": "Form",
+    "guide": "Closed, seen from overhead. The spout, cap hinge and finial lie on a common long axis. Compare with Alternate to locate the filling hole.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 90
+    }
+  },
+  {
+    "id": "feature",
+    "group": "Detail",
+    "guide": "Check the two incised eyes and the metal between the beaks. The small asymmetries are easier to see in this close-up than in the end views.",
+    "references": []
+  },
+  {
+    "id": "join",
+    "group": "Detail",
+    "guide": "The shell pivots toward the crest. Zoom into the opening to see the rim and lid joint. The full photo retains the orientation of the open lid.",
+    "references": []
+  },
+  {
+    "id": "surface",
+    "group": "Detail",
+    "guide": "Zoom into the nozzle rim and shoulder. Light catches the smooth red-brown belly while traces of green collect around the opening and crest.",
+    "references": []
+  },
+  {
+    "id": "support",
+    "group": "Detail",
+    "guide": "The turned-over lamp shows a worn circular foot with a squarish socket. Use this photograph for the recess and the way the ring meets the body.",
+    "references": []
+  },
+  {
+    "id": "alternate",
+    "group": "State",
+    "guide": "Open lid from above. The aperture is round. Compare with Top to see which parts stay fixed. The angle of travel is unmeasured.",
+    "references": []
+  },
+  {
+    "id": "in-use",
+    "group": "Use",
+    "guide": "The lamp sits above a separate stand. Use the silhouette for placement only. The stand is outside the lamp dimensions.",
+    "references": []
+  },
+  {
+    "id": "front-right",
+    "group": "Form",
+    "guide": "Halfway between front and right. Show the overlap at the near corner without looking down.",
+    "references": [
+      "right",
+      "front",
+      "hero"
+    ],
+    "target": {
+      "azimuth_deg": 45,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "rear-right",
+    "group": "Form",
+    "guide": "Halfway between back and right. Show how the far silhouette joins the near face. Keep the same part count.",
+    "references": [
+      "right",
+      "back",
+      "hero"
+    ],
+    "target": {
+      "azimuth_deg": 135,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "front-left",
+    "group": "Form",
+    "guide": "Halfway between front and left. Show the overlap at the near corner without looking down.",
+    "references": [
+      "front",
+      "left",
+      "hero"
+    ],
+    "target": {
+      "azimuth_deg": -45,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "rear-left",
+    "group": "Form",
+    "guide": "Halfway between back and left. Show how the far silhouette joins the near face. Keep the same part count.",
+    "references": [
+      "left",
+      "back",
+      "hero"
+    ],
+    "target": {
+      "azimuth_deg": -135,
+      "elevation_deg": 0
+    }
+  },
+  {
+    "id": "bottom",
+    "group": "Form",
+    "guide": "Directly underneath. Front edge at the top, right side on screen right. Hide the support surface. Resolve the underside, recesses and actual bearing edges.",
+    "references": [
+      "support",
+      "right",
+      "front",
+      "top"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": -90
+    }
+  },
+  {
+    "id": "low",
+    "group": "Form",
+    "guide": "Low rear-right three-quarter. Show the underside meeting the sides and the gap below overhangs, with the ground removed.",
+    "references": [
+      "support",
+      "back",
+      "right"
+    ],
+    "target": {
+      "azimuth_deg": 135,
+      "elevation_deg": -25
+    }
+  }
+]

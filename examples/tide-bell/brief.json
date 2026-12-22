@@ -1,0 +1,25 @@
+{
+  "references": [],
+  "name": "Tide bell",
+  "description": "A little ceramic signal bell that hangs from a harbor stall. The clapper is a fired clay bead on a rust-red cord.",
+  "style": {
+    "kind": "artistic",
+    "direction": "Two-color linocut with indigo shadows and vermilion accents on warm unprinted paper. Broad carved contours and short broken hatching."
+  },
+  "front": "The broad face with a single white wave cut into the indigo and one triangular chip at the right lip.",
+  "rest_state": "Hanging upright, clapper centered, cord taut.",
+  "contact": "The suspension cord passes through the crest loop. Keep the clapper free inside the flared skirt.",
+  "identity": [
+    "One flat pierced crest with a doubled red cord",
+    "Indigo flared skirt with a single wave on the front",
+    "One triangular chip on the front-right rim",
+    "One red clay bead just below the lip"
+  ],
+  "assumptions": [
+    "The wave mark, colors, chip and proposed clapper construction are original design choices."
+  ],
+  "limitations": [
+    "No reference photos or generated views. Clapper travel and the cord attachment need a physical fit check."
+  ],
+  "generator": "Pending. Prompts only."
+}

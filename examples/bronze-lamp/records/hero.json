@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "hero",
+    "group": "Form",
+    "guide": "The spout comes toward the left foreground. Use this view for the shell-shaped lid, the transition into the nozzle and the color of the reservoir.",
+    "references": [],
+    "target": {
+      "azimuth_deg": -45,
+      "elevation_deg": 30
+    }
+  },
+  "file": "images/hero.jpg",
+  "format": "jpg",
+  "width": 2176,
+  "height": 1889,
+  "sha256": "138c92a3beba78359271802af36fc7b8ab950c99f403a07959d3fed8755c1691",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "form",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s1",
+  "inputs": {},
+  "note": "The spout comes toward the left foreground. Use this view for the shell-shaped lid, the transition into the nozzle and the color of the reservoir."
+}

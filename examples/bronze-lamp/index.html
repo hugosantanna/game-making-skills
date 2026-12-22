@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Bronze oil lamp · Prop reference</title>
+<style>
+:root{--ink:#182e32;--teal:#1b545b;--muted:#4c6266;--paper:#f9f7f0;--line:#cdd5ce;--gold:#944818}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+button,a{color:inherit}button{font:inherit;cursor:pointer}button:disabled{opacity:.45;cursor:auto}
+a{text-underline-offset:4px}
+button:focus-visible,a:focus-visible{outline:3px solid #cf7625;outline-offset:3px}
+main{max-width:1680px;margin:auto;padding:0 clamp(16px,4vw,62px) 42px}
+header,footer,.bar,.toolbar,.links,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,footer,.bar,.toolbar{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding:22px 0 18px}
+.eyebrow,.caption span,header strong{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}
+header strong{display:flex;align-items:center;gap:11px}
+svg{width:26px;height:26px}
+.links{font-size:14px;gap:22px}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;align-items:end;gap:24px;padding:36px 0 28px}
+.eyebrow{color:var(--gold)}
+h1,h2,p{margin:0;overflow-wrap:anywhere}
+h1{font:normal clamp(43px,5.5vw,86px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:7px 0 0}
+.intro p{max-width:54ch;font-size:clamp(16px,1.35vw,20px);line-height:1.4}
+.intro small{display:block;color:var(--muted);margin-top:9px}
+details{margin:0 0 18px}
+summary{cursor:pointer;color:var(--teal);font-size:14px;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px 32px;margin:12px 0 0;font-size:14px}
+.facts dt{color:var(--teal);font-weight:bold}
+.facts dd{margin:2px 0 0;color:var(--muted);overflow-wrap:anywhere}
+.bar{margin:0 0 22px;border-top:1px solid var(--line);padding-top:20px}
+nav{gap:6px}
+#origin{color:var(--teal);margin-left:auto;font-size:14px}
+select{cursor:pointer;background:transparent;font:inherit;color:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:5px}
+#hint{flex-basis:100%}
+#opposite[aria-pressed=true]{background:#f5f4ee;color:#172d2a}
+nav button,dialog button,#orbit{font-size:14px;border:1px solid var(--line);background:none;border-radius:24px;padding:7px 16px}
+nav button[aria-pressed=true],nav button:hover{color:white;background:var(--teal);border-color:var(--teal)}
+#orbit{background:var(--teal);border-color:var(--teal);color:white;white-space:nowrap}
+#orbit:hover{background:var(--ink)}
+#hint{font-size:14px;color:var(--muted)}
+#board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(12px,1.5vw,28px)}
+article:not([hidden]){min-width:0;display:flex;flex-direction:column}
+article.selected .photo{box-shadow:0 0 0 3px var(--gold)}
+.photo{position:relative;display:block;background:#e7e6e2;cursor:zoom-in;border-radius:5px;overflow:hidden}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.photo span{position:absolute;top:9px;left:9px;border-radius:3px;background:var(--teal);color:white;padding:4px 8px;font:600 11px/1.25 system-ui,sans-serif}
+article[data-origin="Generated"] .photo span{background:#87441c}
+.credit{font-size:12px;color:var(--muted);margin:-4px 0 12px;overflow-wrap:anywhere}
+.credit a{text-underline-offset:2px}
+#board:has(article:only-child){grid-template-columns:minmax(0,680px);justify-content:center}
+.caption{flex:1;display:flex;flex-direction:column;padding:16px 0 0}
+.caption span{color:var(--gold);font-size:11px}
+h2{font:normal clamp(22px,2vw,32px)/1.2 Georgia,serif;margin:5px 0 8px;letter-spacing:-.02em}
+.caption small{display:block;color:var(--teal);font:13px ui-monospace,monospace;margin-bottom:9px}
+.caption p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.actions{margin-top:auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 10px;padding-top:7px}
+.actions button{padding:3px 0;background:none;border:0;text-align:left;color:var(--teal);font-size:14px;font-weight:600}
+.actions button:hover{text-decoration:underline;text-underline-offset:3px}
+.inputs::after{content:" ↗"}
+.pin:before{content:"+ ";font:18px monospace}
+.pin:hover,.pin[aria-pressed=true]{color:var(--gold)}
+.pin[aria-pressed=true]:before{content:"✓ "}
+aside{padding:22px 0;margin-top:40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+aside h2{color:var(--ink)}
+aside ul{margin:6px 0;padding-left:1.3em}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding:16px 0}
+dialog{border:0;background:#102422;color:#f5f4ee;width:100%;max-width:none;height:100%;max-height:none;padding:16px;margin:0}
+dialog[open]{display:flex;flex-direction:column;gap:14px}
+body:has(dialog[open]){overflow:hidden}
+.toolbar{flex:none;gap:9px}
+.toolbar button{padding:6px 13px;border-color:#718482}
+.toolbar button:not(:disabled):hover{background:#365551}
+#close{background:#f5f4ee;color:var(--ink)}
+#close:hover{color:white}
+#pair{display:flex;gap:14px;flex:1;min-height:0}
+figure{margin:0;flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+.window{overflow:hidden;min-height:0;flex:1;display:grid;place-items:center;background:#0d1b1a;border-radius:4px;touch-action:none}
+.window img{width:100%;height:100%;max-height:100%;object-fit:contain;min-height:0;user-select:none;cursor:zoom-in}
+.window{grid-template: minmax(0,1fr) / minmax(0,1fr)}
+figcaption{font-size:14px;color:#d4dedb;overflow:auto;overflow-wrap:anywhere;max-height:25vh}
+figcaption a{display:inline-block;color:white;margin-right:10px;font-weight:600}
+@media(max-width:1050px){#board{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){#board{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr;gap:16px;padding:22px 0}nav button{padding:6px 11px}#pair{gap:6px}dialog{padding:10px}.toolbar{gap:6px}figcaption{font-size:12px}}
+@media(max-width:480px){header{padding:14px 0;gap:8px}header .links{gap:15px;font-size:13px}
+.intro{gap:10px;padding:16px 0 12px}.intro small{display:none}.bar{padding-top:12px;gap:8px;margin-bottom:14px}
+details{margin-bottom:12px}nav{gap:5px}nav button{font-size:13px}#origin{margin-left:0}#hint{font-size:13px}
+#board{grid-template-columns:minmax(0,1fr)}.toolbar .links{gap:5px}#pair:has(figure+figure){flex-direction:column}figure{min-height:0}figcaption{max-height:70px;overflow:auto}}
+@media print{nav,.bar,button,dialog{display:none !important}#board{grid-template-columns:repeat(3,1fr)}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<strong><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2H2v8M18 2h8v8M10 26H2v-8M18 26h8v-8"/><circle cx="14" cy="14" r="7"/><path d="M7 14h14M14 7v14"/></svg>Prop reference</strong>
+<div class="links"><button id="orbit" hidden>Turntable</button><a href="HANDOFF.md">Artist notes</a><a href="manifest.json">Manifest</a></div>
+</header>
+<div class="intro">
+<div><div class="eyebrow">18 views &nbsp;·&nbsp; Complete</div><h1>Bronze oil lamp</h1></div>
+<div><p>A sixth-century Byzantine lamp with a ribbed lid and two birds tucked into the openwork above its finger ring.</p><small>Museum photography with soft, even light. Preserve the worn bronze and small deposits of green patina.</small></div>
+</div>
+<details id="setup" open>
+<summary>Orientation and scale</summary>
+<dl class="facts">
+<div><dt>Front</dt><dd>Broadside with the nozzle on the left and the ring on the right.</dd></div>
+<div><dt>Resting state</dt><dd>Upright, shell lid shut, unlit, off its stand.</dd></div>
+<div><dt>Contact</dt><dd>The rim of the round foot bears on the surface. Leave the recessed socket clear.</dd></div>
+<div><dt>Dimensions</dt><dd>At rest — width 17.8 cm · depth 7.8 cm · height 18.4 cm — The Metropolitan Museum of Art, Fletcher Fund, 1947, accession 47.100.43. Lamp only.</dd></div>
+</dl>
+</details>
+<div class="bar">
+<nav aria-label="View group"></nav>
+<label id="origin" hidden>Show <select aria-label="Image origin">
+<option value="all">All origins</option><option value="supplied">Sources (12)</option><option value="generated">Generated (6)</option>
+</select></label>
+<span id="hint" role="status">Open an image at full resolution.</span>
+</div>
+<section id="board" aria-label="Reference images"><article data-group="Form" data-origin="Photo" data-inputs="" id="view-front" data-azimuth="0">
+<a class="photo" href="images/front.jpg" aria-label="Inspect Front">
+<img src="images/front.jpg" alt="Front" loading="lazy" width="3264" height="2448"><span>Photo</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 3264 × 2448</span>
+<h2>Front</h2><small title="Target direction, not a measured camera">Az +0° · El +0°</small><p>Broadside convention. The spout is on the left. The finger ring, short brace and backward sweep of the crest are clearest here.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s5</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Form" data-origin="Generated" data-inputs="view-right view-front view-hero" id="view-front-right" data-azimuth="45">
+<a class="photo" href="images/front-right.png" aria-label="Inspect Front right">
+<img src="images/front-right.png" alt="Front right" loading="lazy" width="1254" height="1254"><span>Generated</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 1254 × 1254</span>
+<h2>Front right</h2><small title="Target direction, not a measured camera">Az +45° · El +0°</small><p>The brace overlaps the birds and the nozzle recedes to the left. The far lip is soft and a little high. Use Front to set the nozzle height.</p>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button><button class="inputs" hidden>Compare inputs (3)</button></div></div></article>
+<article data-group="Form" data-origin="Photo" data-inputs="" id="view-right" data-azimuth="90">
+<a class="photo" href="images/right.jpg" aria-label="Inspect Right">
+<img src="images/right.jpg" alt="Right" loading="lazy" width="2448" height="3264"><span>Photo</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 2448 × 3264</span>
+<h2>Right</h2><small title="Target direction, not a measured camera">Az +90° · El +0°</small><p>From the ring end the brace cuts across the birds and ends at the cross. The spout is hidden behind the reservoir.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s6</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Form" data-origin="Generated" data-inputs="view-right view-back view-hero" id="view-rear-right" data-azimuth="135">
+<a class="photo" href="images/rear-right.png" aria-label="Inspect Rear right">
+<img src="images/rear-right.png" alt="Rear right" loading="lazy" width="1254" height="1254"><span>Generated</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 1254 × 1254</span>
+<h2>Rear right</h2><small title="Target direction, not a measured camera">Az +135° · El +0°</small><p>The ring projects in front of the body. Its opening looks narrow here. Use Back for the radius and Right for the centerline of the brace.</p>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button><button class="inputs" hidden>Compare inputs (3)</button></div></div></article>
+<article data-group="Form" data-origin="Photo" data-inputs="" id="view-back" data-azimuth="180">
+<a class="photo" href="images/back.jpg" aria-label="Inspect Back">
+<img src="images/back.jpg" alt="Back" loading="lazy" width="3264" height="2448"><span>Photo</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 3264 × 2448</span>
+<h2>Back</h2><small title="Target direction, not a measured camera">Az +180° · El +0°</small><p>On the opposite broadside the ring is to the left, the spout to the right. Check the steep rise of the outer lip against this photo.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s7</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Form" data-origin="Generated" data-inputs="view-left view-back view-hero" id="view-rear-left" data-azimuth="225">
+<a class="photo" href="images/rear-left.png" aria-label="Inspect Rear left">
+<img src="images/rear-left.png" alt="Rear left" loading="lazy" width="1254" height="1254"><span>Generated</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 1254 × 1254</span>
+<h2>Rear left</h2><small title="Target direction, not a measured camera">Az -135° · El +0°</small><p>The near nozzle is on the right and the ring recedes behind the body. Compare Surface for actual wear and Feature for eye spacing.</p>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button><button class="inputs" hidden>Compare inputs (3)</button></div></div></article>
+<article data-group="Form" data-origin="Photo" data-inputs="" id="view-left" data-azimuth="270">
+<a class="photo" href="images/left.jpg" aria-label="Inspect Left">
+<img src="images/left.jpg" alt="Left" loading="lazy" width="2448" height="3264"><span>Photo</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 2448 × 3264</span>
+<h2>Left</h2><small title="Target direction, not a measured camera">Az -90° · El +0°</small><p>Seen from the nozzle, the flared cross sits above a pair of outward-facing bird heads. The rim overlaps the lower bowl.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s4</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Form" data-origin="Generated" data-inputs="view-front view-left view-hero" id="view-front-left" data-azimuth="315">
+<a class="photo" href="images/front-left.png" aria-label="Inspect Front left">
+<img src="images/front-left.png" alt="Front left" loading="lazy" width="1254" height="1254"><span>Generated</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 1254 × 1254</span>
+<h2>Front left</h2><small title="Target direction, not a measured camera">Az -45° · El +0°</small><p>The near spout overlaps the left shoulder of the reservoir. More of the mouth is visible than a level camera should show. Use Left and Front to set the rim.</p>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button><button class="inputs" hidden>Compare inputs (3)</button></div></div></article>
+<article data-group="Form" data-origin="Photo" data-inputs="" id="view-top">
+<a class="photo" href="images/top.jpg" aria-label="Inspect Top">
+<img src="images/top.jpg" alt="Top" loading="lazy" width="2115" height="1017"><span>Photo</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 2115 × 1017</span>
+<h2>Top</h2><small title="Target direction, not a measured camera">Az +0° · El +90°</small><p>Closed, seen from overhead. The spout, cap hinge and finial lie on a common long axis. Compare with Alternate to locate the filling hole.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s9</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Form" data-origin="Photo" data-inputs="" id="view-hero">
+<a class="photo" href="images/hero.jpg" aria-label="Inspect Hero">
+<img src="images/hero.jpg" alt="Hero" loading="lazy" width="2176" height="1889"><span>Photo</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 2176 × 1889</span>
+<h2>Hero</h2><small title="Target direction, not a measured camera">Az -45° · El +30°</small><p>The spout comes toward the left foreground. Use this view for the shell-shaped lid, the transition into the nozzle and the color of the reservoir.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s1</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Form" data-origin="Generated" data-inputs="view-support view-back view-right" id="view-low">
+<a class="photo" href="images/low.png" aria-label="Inspect Low">
+<img src="images/low.png" alt="Low" loading="lazy" width="1254" height="1254"><span>Generated</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 1254 × 1254</span>
+<h2>Low</h2><small title="Target direction, not a measured camera">Az +135° · El -25°</small><p>The lip of the foot clears the curved belly. This view suggests the overlap from below. Check the ring attachment in Back before modeling.</p>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button><button class="inputs" hidden>Compare inputs (3)</button></div></div></article>
+<article data-group="Form" data-origin="Generated" data-inputs="view-support view-right view-front view-top" id="view-bottom">
+<a class="photo" href="images/bottom.png" aria-label="Inspect Bottom">
+<img src="images/bottom.png" alt="Bottom" loading="lazy" width="1849" height="851"><span>Generated</span></a>
+<div class="caption"><span>Form &nbsp; / &nbsp; 1849 × 851</span>
+<h2>Bottom</h2><small title="Target direction, not a measured camera">Az +0° · El -90°</small><p>The square socket sits inside the round foot. The brace ends at the cross and the triangular opening stays clear. Use Support for the actual socket edge and Right for the brace.</p>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button><button class="inputs" hidden>Compare inputs (4)</button></div></div></article>
+<article data-group="Detail" data-origin="Photo" data-inputs="" id="view-feature">
+<a class="photo" href="images/feature.jpg" aria-label="Inspect Feature">
+<img src="images/feature.jpg" alt="Feature" loading="lazy" width="1920" height="2560"><span>Photo</span></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1920 × 2560</span>
+<h2>Feature</h2><p>Check the two incised eyes and the metal between the beaks. The small asymmetries are easier to see in this close-up than in the end views.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43d1</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Detail" data-origin="Photo" data-inputs="" id="view-join">
+<a class="photo" href="images/join.jpg" aria-label="Inspect Join">
+<img src="images/join.jpg" alt="Join" loading="lazy" width="2182" height="1857"><span>Photo</span></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 2182 × 1857</span>
+<h2>Join</h2><p>The shell pivots toward the crest. Zoom into the opening to see the rim and lid joint. The full photo retains the orientation of the open lid.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s2</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Detail" data-origin="Photo" data-inputs="" id="view-surface">
+<a class="photo" href="images/surface.jpg" aria-label="Inspect Surface">
+<img src="images/surface.jpg" alt="Surface" loading="lazy" width="3264" height="2448"><span>Photo</span></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 3264 × 2448</span>
+<h2>Surface</h2><p>Zoom into the nozzle rim and shoulder. Light catches the smooth red-brown belly while traces of green collect around the opening and crest.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s8</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Detail" data-origin="Photo" data-inputs="" id="view-support">
+<a class="photo" href="images/support.jpg" aria-label="Inspect Support">
+<img src="images/support.jpg" alt="Support" loading="lazy" width="1984" height="1507"><span>Photo</span></a>
+<div class="caption"><span>Detail &nbsp; / &nbsp; 1984 × 1507</span>
+<h2>Support</h2><p>The turned-over lamp shows a worn circular foot with a squarish socket. Use this photograph for the recess and the way the ring meets the body.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s3</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="State" data-origin="Photo" data-inputs="" id="view-alternate">
+<a class="photo" href="images/alternate.jpg" aria-label="Inspect Alternate">
+<img src="images/alternate.jpg" alt="Alternate" loading="lazy" width="2162" height="994"><span>Photo</span></a>
+<div class="caption"><span>State &nbsp; / &nbsp; 2162 × 994</span>
+<h2>Alternate</h2><p>Open lid from above. The aperture is round. Compare with Top to see which parts stay fixed. The angle of travel is unmeasured.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · sf47-100-43s10</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article>
+<article data-group="Use" data-origin="Photo" data-inputs="" id="view-in-use">
+<a class="photo" href="images/in-use.jpg" aria-label="Inspect In use">
+<img src="images/in-use.jpg" alt="In use" loading="lazy" width="3000" height="4000"><span>Photo</span></a>
+<div class="caption"><span>Use &nbsp; / &nbsp; 3000 × 4000</span>
+<h2>In use</h2><p>The lamp sits above a separate stand. Use the silhouette for placement only. The stand is outside the lamp dimensions.</p><div class="credit"><a href="https://www.metmuseum.org/art/collection/search/468205" rel="noreferrer">The Met · DP147197</a> · CC0</div>
+<div class="actions"><button class="pin" hidden aria-pressed="false">Pin for comparison</button></div></div></article></section>
+<aside><h2>Before modeling</h2><p>Fit photo scale and perspective to visible landmarks. Camera angles are approximate.</p><ul><li>Fit the silhouette to Front, Back, Left, Right and Top first. The generated angles vary in foreshortening, ring width and patina.</li><li>Use Support and Right to build the socket and rear brace. Inspect the hinge in Join and Alternate before choosing an opening angle.</li></ul></aside>
+<footer><span>Prop reference &nbsp; / &nbsp; Bronze oil lamp</span><a href="#board">Back to views ↑</a></footer>
+</main>
+<dialog aria-label="Image comparison">
+<div class="toolbar">
+<div class="links"><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button><span id="position" aria-live="polite"></span></div>
+<div class="links"><button id="opposite" aria-pressed="false" hidden>Opposite view</button><button id="out" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="in" aria-label="Zoom in">+</button><button id="close">Close</button></div>
+</div>
+<div id="pair"></div>
+</dialog>
+<script>
+"use strict";
+const $ = selector => document.querySelector(selector);
+const tiles = [...document.querySelectorAll("article")];
+if (matchMedia("(max-width: 1024px)").matches) $("#setup").open = false;
+const dialog = $("dialog"), pair = $("#pair");
+let pinned = null, current, zoom = 1, offsetX = 0, offsetY = 0;
+const title = t => t.querySelector("h2").textContent;
+const visible = () => tiles.filter(t => !t.hidden && t !== pinned);
+const controls = [...new Set(["All", ...tiles.map(t => t.dataset.group)])];
+const source = $("select");
+let group = "All";
+function filter() {
+  const pool = tiles.filter(t => source.value === "all" ||
+    (source.value === "generated") === (t.dataset.origin === "Generated"));
+  if (!pool.some(t => t.dataset.group === group)) group = "All";
+  for (const b of $("nav").children) {
+    b.hidden = b.textContent !== "All" && !pool.some(t => t.dataset.group === b.textContent);
+    b.setAttribute("aria-pressed", b.textContent === group);
+  }
+  for (const t of tiles) t.hidden = !pool.includes(t) || (group !== "All" && group !== t.dataset.group);
+  angles = pool.filter(t => t.hasAttribute("data-azimuth"));
+  $("#orbit").hidden = angles.length < 2;
+  refresh();
+}
+for (const name of controls) {
+  const b = document.createElement("button");
+  b.textContent = name;
+  b.onclick = () => { group = name; filter(); };
+  $("nav").append(b);
+}
+source.onchange = filter;
+function refresh() {
+  $("#hint").textContent = pinned ? title(pinned) + " pinned. Open another view to compare." :
+    tiles.length > 1 ? "Pin one view and open another to compare. Arrow keys turn or step through views." :
+    "Open the image to inspect it at full resolution.";
+  for (const t of tiles) {
+    const b = t.querySelector(".pin");
+    b.hidden = tiles.length < 2;
+    b.setAttribute("aria-pressed", pinned === t);
+    b.textContent = t === pinned ? "Unpin" : pinned ? "Compare with pinned view" : "Pin for comparison";
+    t.classList.toggle("selected", pinned === t);
+  }
+}
+function transform() {
+  const limit = (zoom - 1) / 2;
+  const clamp = n => Math.max(-limit, Math.min(limit, n));
+  offsetX = clamp(offsetX);
+  offsetY = clamp(offsetY);
+  for (const img of pair.querySelectorAll("img")) {
+    img.style.transform = "translate(" + offsetX*100 + "%," + offsetY*100 + "%) scale(" + zoom + ")";
+    img.style.cursor = zoom > 1 ? "grab" : "zoom-in";
+  }
+  $("#fit").textContent = zoom === 1 ? "Fit" : Math.round(zoom * 100) + "% · Fit";
+  $("#out").disabled = zoom <= 1;
+  $("#in").disabled = zoom >= 8;
+}
+function setZoom(scale) {
+  const before = zoom;
+  zoom = Math.min(8, Math.max(1, scale));
+  offsetX *= zoom / before;
+  offsetY *= zoom / before;
+  transform();
+}
+function pane(t) {
+  const figure = document.createElement("figure"), frame = document.createElement("div");
+  frame.className = "window";
+  const img = t.querySelector("img").cloneNode();
+  img.loading = "eager";
+  img.draggable = false;
+  frame.append(img);
+  let drag;
+  frame.onpointerdown = e => {
+    frame.setPointerCapture(e.pointerId);
+    drag = { x: e.clientX, y: e.clientY, ox: offsetX, oy: offsetY };
+  };
+  frame.onpointermove = e => {
+    if (!drag) return;
+    offsetX = drag.ox + (e.clientX - drag.x) / frame.clientWidth;
+    offsetY = drag.oy + (e.clientY - drag.y) / frame.clientHeight;
+    transform();
+  };
+  frame.onpointerup = e => {
+    if (drag && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 5) setZoom(zoom === 1 ? 2 : 1);
+    drag = null;
+  };
+  frame.onpointercancel = () => { drag = null; };
+  const caption = document.createElement("figcaption"), a = document.createElement("a");
+  a.href = img.src; a.textContent = title(t) + " ↗"; a.target = "_blank"; a.rel = "noopener";
+  const angles = t.querySelector("small");
+  caption.append(a, t.dataset.origin + " · ", angles ? angles.textContent + " · " : "", t.querySelector("p").textContent);
+  figure.append(frame, caption);
+  return figure;
+}
+function show(t) {
+  inputs = null;
+  turn = null;
+  $("#opposite").hidden = true;
+  current = t;
+  if (t === pinned) {
+    pinned = null;
+    refresh();
+  }
+  const set = visible();
+  pair.replaceChildren(...(pinned ? [pane(pinned), pane(t)] : [pane(t)]));
+  $("#prev").disabled = $("#next").disabled = set.length <= 1;
+  $("#position").textContent = (set.indexOf(t) + 1) + " / " + set.length;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
+let inputs = null, inputIndex = 0;
+function compareInputs(t, index) {
+  turn = null;
+  current = t;
+  inputs = t.dataset.inputs.split(" ").map(id => document.getElementById(id));
+  inputIndex = (index + inputs.length) % inputs.length;
+  opposite.hidden = true;
+  pair.replaceChildren(pane(inputs[inputIndex]), pane(t));
+  $("#position").textContent = "Input " + (inputIndex + 1) + " / " + inputs.length;
+  $("#prev").disabled = $("#next").disabled = inputs.length < 2;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
+let angles = [];
+const opposite = $("#opposite");
+let turn = null;
+function showAngle(index) {
+  inputs = null;
+  turn = (index + angles.length) % angles.length;
+  const face = angles[turn], az = Number(face.dataset.azimuth);
+  const other = angles.find(t => Number(t.dataset.azimuth) === (az + 180) % 360);
+  opposite.hidden = !other;
+  const compare = other && opposite.getAttribute("aria-pressed") === "true";
+  pair.replaceChildren(...(compare ? [pane(face), pane(other)] : [pane(face)]));
+  $("#position").textContent = (az > 180 ? az - 360 : az) + "°  ·  " + (turn + 1) + " / " + angles.length;
+  $("#prev").disabled = $("#next").disabled = false;
+  if (!dialog.open) { setZoom(1); dialog.showModal(); }
+  transform();
+}
+opposite.onclick = () => {
+  opposite.setAttribute("aria-pressed", opposite.getAttribute("aria-pressed") !== "true");
+  showAngle(turn);
+};
+function move(step) {
+  if (inputs) { compareInputs(current, inputIndex + step); return; }
+  if (turn !== null) { showAngle(turn + step); return; }
+  const set = visible();
+  if (set.length) show(set[(set.indexOf(current) + step + set.length) % set.length]);
+}
+if (typeof dialog.showModal === "function") {
+  $("#origin").hidden = !tiles.some(t => t.dataset.origin === "Generated") ||
+    tiles.every(t => t.dataset.origin === "Generated");
+  $("#orbit").onclick = () => showAngle(0);
+  dialog.onclose = () => { turn = null; inputs = null; };
+  for (const t of tiles) {
+    t.querySelector(".photo").onclick = e => {
+      if (!e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); show(t); }
+    };
+    const compare = t.querySelector(".inputs");
+    if (compare) {
+      compare.hidden = false;
+      compare.onclick = () => compareInputs(t, 0);
+    }
+    t.querySelector(".pin").onclick = () => {
+      if (pinned && pinned !== t) show(t);
+      else { pinned = t === pinned ? null : t; refresh(); }
+    };
+  }
+  filter();
+  $("#next").onclick = () => move(1);
+  $("#prev").onclick = () => move(-1);
+  $("#fit").onclick = () => setZoom(1);
+  $("#out").onclick = () => setZoom(zoom / 1.5);
+  $("#in").onclick = () => setZoom(zoom * 1.5);
+  $("#close").onclick = () => dialog.close();
+  dialog.onkeydown = e => {
+    if (e.key === "ArrowRight") move(1);
+    if (e.key === "ArrowLeft") move(-1);
+  };
+}
+</script>
+</body>
+</html>

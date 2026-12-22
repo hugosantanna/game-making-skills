@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "feature",
+    "group": "Detail",
+    "guide": "Check the two incised eyes and the metal between the beaks. The small asymmetries are easier to see in this close-up than in the end views.",
+    "references": []
+  },
+  "file": "images/feature.jpg",
+  "format": "jpg",
+  "width": 1920,
+  "height": 2560,
+  "sha256": "d91ec1a3e84f7dd920ac8ecb758ea1d7bbc192bd5c84d19be9a1ab3652806036",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "construction",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43d1",
+  "inputs": {},
+  "note": "Check the two incised eyes and the metal between the beaks. The small asymmetries are easier to see in this close-up than in the end views."
+}

@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "support",
+    "group": "Detail",
+    "guide": "The turned-over lamp shows a worn circular foot with a squarish socket. Use this photograph for the recess and the way the ring meets the body.",
+    "references": []
+  },
+  "file": "images/support.jpg",
+  "format": "jpg",
+  "width": 1984,
+  "height": 1507,
+  "sha256": "bbde90572b130c580cdab613edc2471acebbaa9bdf23ada0fa53baa099e0b3bb",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "construction",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s3",
+  "inputs": {},
+  "note": "The turned-over lamp shows a worn circular foot with a squarish socket. Use this photograph for the recess and the way the ring meets the body."
+}

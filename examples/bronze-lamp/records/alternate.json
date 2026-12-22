@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "alternate",
+    "group": "State",
+    "guide": "Open lid from above. The aperture is round. Compare with Top to see which parts stay fixed. The angle of travel is unmeasured.",
+    "references": []
+  },
+  "file": "images/alternate.jpg",
+  "format": "jpg",
+  "width": 2162,
+  "height": 994,
+  "sha256": "3c84089a4a18c29ffe4f7ca349f96d0508bfd13515751097d8bb79576830cc53",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "use",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s10",
+  "inputs": {},
+  "note": "Open lid from above. The aperture is round. Compare with Top to see which parts stay fixed. The angle of travel is unmeasured."
+}

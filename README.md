@@ -1,6 +1,6 @@
 # Game Making Skills
 
-Reusable skills for taking a game character from an idea to production. Each skill lives in its own folder and works independently.
+Reusable skills for taking game characters and [props](#create-prop-reference) from an idea to production. Each skill lives in its own folder and works independently.
 
 ## Create Character Reference
 
@@ -111,6 +111,26 @@ For Blender CLI, use the [frame selection example](skills/create-character-refer
 
 PNG packs work with the Python standard library. JPEG and WebP checking also needs Pillow. The [pack workflow](skills/create-character-reference/references/pack-workflow.md) covers custom views and source records. The [directing guide](skills/create-character-reference/references/directing-views.md) explains consistency checks.
 
+## Create Prop Reference
+
+[Create Prop Reference](skills/create-prop-reference/SKILL.md) starts with the real object. Supply a photo or link, ask the assistant to find one, or choose to work from a description alone. A workshop photo can establish the construction of a painted prop. A matching photograph can also fill a view directly.
+
+| The Met · photograph | Generated angle | The Met · photograph |
+| :---: | :---: | :---: |
+| [![Broadside of a bronze oil lamp](examples/bronze-lamp/images/front.jpg)](examples/bronze-lamp/images/front.jpg) | [![Proposed view between the two photographs](examples/bronze-lamp/images/front-right.png)](examples/bronze-lamp/images/front-right.png) | [![Lamp from the finger ring end](examples/bronze-lamp/images/right.jpg)](examples/bronze-lamp/images/right.jpg) |
+
+**[Browse the bronze lamp](examples/bronze-lamp/README.md)** · [Modeling notes](examples/bronze-lamp/HANDOFF.md) · [Exact prompts and inputs](examples/bronze-lamp/manifest.json) · [Try a linocut bell without photos](examples/tide-bell/README.md)
+
+Install from a checkout containing the skill with `python install.py create-prop-reference`. Start a fresh session and give it a brief.
+
+```text
+$create-prop-reference Find a real Byzantine bronze oil lamp in a museum collection. Match the photography. Show all sides, the underside and how the lid opens. Prepare a Blender board.
+```
+
+Choose one defining view, a five-view study or twelve modeling angles. The full set adds four detail studies, a view in use and an optional second state. Adapt the views to the object. The [workflow](skills/create-prop-reference/references/pack-workflow.md) covers source credits, prompt-only plans, verification and Blender.
+
+Open `examples/bronze-lamp/index.html` locally. Choose **Compare inputs** under a generated angle to step through the photographs that guided it. The [example](examples/bronze-lamp/README.md#verify-the-pack) includes reproducible checks for the gallery and twelve Blender cameras.
+
 ## Contribute
 
 Add each new skill under `skills/<skill-name>/` with its own `SKILL.md`. Include a short invocation, output expectations and a reproducible check. Keep examples outside the installable folder. Use `output/` or a separate workspace for local experiments.
@@ -124,8 +144,9 @@ To exercise gallery controls, run the following with Playwright and Chromium. Se
 ```sh
 python tests/check_gallery.py examples/martim-anes/index.html
 python tests/check_gallery.py examples/edda-vale/index.html
+python tests/check_prop_gallery.py examples/bronze-lamp/index.html
 ```
 
 ## License
 
-The [MIT license](LICENSE) covers the skill instructions, documentation, prompt text and code. The example images are original AI-generated studies included for demonstration and are outside this license. The license does not grant rights to user-supplied references or other artwork.
+The [MIT license](LICENSE) covers the skill instructions, documentation, prompt text and code. AI-generated example images are included for demonstration and are outside this license. The bronze lamp photographs come from [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/468205) under its [Open Access program (CC0)](https://www.metmuseum.org/hubs/open-access). The license does not grant rights to user-supplied references or other artwork.
