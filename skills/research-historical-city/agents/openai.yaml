@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research a historical city"
+  short_description: "Scope a city at a chosen date and trace its changes"
+  default_prompt: "Use $research-historical-city to scope one walkable block of the waterfront before the rebuilding."

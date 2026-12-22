@@ -1,0 +1,97 @@
+{
+  "source": "ipp",
+  "crs": "SIRGAS 2000 / UTM 23S (EPSG:31983)",
+  "page_units": "PDF points, page 1 from upper left",
+  "control": [
+    [
+      [
+        325.32,
+        1050.64
+      ],
+      [
+        687200,
+        7459400
+      ]
+    ],
+    [
+      [
+        608.76,
+        1050.64
+      ],
+      [
+        687400,
+        7459400
+      ]
+    ],
+    [
+      [
+        325.32,
+        1334.08
+      ],
+      [
+        687200,
+        7459200
+      ]
+    ],
+    [
+      [
+        608.76,
+        1334.08
+      ],
+      [
+        687400,
+        7459200
+      ]
+    ]
+  ],
+  "checks": [
+    [
+      [
+        325.32,
+        1617.52
+      ],
+      [
+        687200,
+        7459000
+      ]
+    ],
+    [
+      [
+        892.2,
+        1334.08
+      ],
+      [
+        687600,
+        7459200
+      ]
+    ]
+  ],
+  "tolerance_m": 0.25,
+  "origin": [
+    201.6,
+    1348.7
+  ],
+  "along": [
+    229.1,
+    1336.7
+  ],
+  "trace": [
+    [
+      201.6,
+      1348.7
+    ],
+    [
+      229.1,
+      1336.7
+    ],
+    [
+      218.1,
+      1311.7
+    ],
+    [
+      190.6,
+      1323.7
+    ]
+  ],
+  "assumptions": "Virtual tangent intersection at the fair-faced street corner. A rectangular envelope spans multiple shop bays. Return and rear are estimates. The control error measures grid registration only."
+}

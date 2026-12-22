@@ -1,0 +1,90 @@
+[
+  {
+    "id": "plaster",
+    "srgb": "E7D7B9",
+    "roughness": 0.83,
+    "metallic": 0,
+    "use": "Upper masonry",
+    "claim": "palette"
+  },
+  {
+    "id": "stone",
+    "srgb": "BDA88A",
+    "roughness": 0.67,
+    "metallic": 0,
+    "use": "String courses and coping",
+    "claim": "palette"
+  },
+  {
+    "id": "paint",
+    "srgb": "26514C",
+    "roughness": 0.43,
+    "metallic": 0,
+    "use": "Shop frames",
+    "claim": "palette"
+  },
+  {
+    "id": "metal",
+    "srgb": "463D37",
+    "roughness": 0.36,
+    "metallic": 0.78,
+    "use": "Balcony rails",
+    "claim": "palette"
+  },
+  {
+    "id": "glass",
+    "srgb": "3C5960",
+    "roughness": 0.24,
+    "metallic": 0.3,
+    "use": "Opaque sky reflection proxy",
+    "claim": "palette"
+  },
+  {
+    "id": "linen",
+    "srgb": "F6EBD4",
+    "roughness": 0.92,
+    "metallic": 0,
+    "use": "Curtains",
+    "claim": "palette"
+  },
+  {
+    "id": "letter",
+    "srgb": "ECCC85",
+    "roughness": 0.35,
+    "metallic": 0.57,
+    "use": "Raised lettering",
+    "claim": "palette"
+  },
+  {
+    "id": "shade",
+    "srgb": "263238",
+    "roughness": 0.85,
+    "metallic": 0,
+    "use": "Recesses",
+    "claim": "palette"
+  },
+  {
+    "id": "pavement",
+    "srgb": "A8A69D",
+    "roughness": 0.84,
+    "metallic": 0,
+    "use": "Walking surface",
+    "claim": "palette"
+  },
+  {
+    "id": "road",
+    "srgb": "52565A",
+    "roughness": 0.9,
+    "metallic": 0,
+    "use": "Carriageway",
+    "claim": "palette"
+  },
+  {
+    "id": "tile",
+    "srgb": "9C5244",
+    "roughness": 0.78,
+    "metallic": 0,
+    "use": "Shops and planters",
+    "claim": "palette"
+  }
+]

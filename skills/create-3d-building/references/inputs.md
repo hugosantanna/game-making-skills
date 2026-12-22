@@ -1,0 +1,8 @@
+# Rounded corner inputs
+
+Use UTF-8 JSON. Compute each SHA-256 over the exact file bytes after saving. Keep hashes with the corresponding revision.
+
+- **Blueprint**. Use metres. Give `site.origin` [east,north], `site.crs`, `site.axes` as two XY unit vectors in grid coordinates, `radius`, `size` [width,depth,height], cumulative `levels` from zero, `runs.front` and `runs.side` as arrays from radius to width and depth respectively. Include `sign`, integer `sign_bays`, `evidence_sha256` and `anchors` mapping names to actual wall joint XYZ positions. The corner arc is centered at [radius,radius] in the southwest quadrant with 24 segments. Optional `context` is an array of neighboring blocks with `width` >5 and integer `stories` from 1 to 60.
+- **Kit**. Give `blueprint_sha256`, `types` mapping type names to width, height and kind (display, door, balcony or sash), and `instances` with type name in `type`, `face` (front or side), `start` distance from virtual street intersection and base `z`. The side is rotated −90° and offset by the module width.
+- **Materials**. Give `evidence_sha256` and `finishes` keyed by plaster, stone, paint, metal, glass, linen, letter, shade, pavement, road and tile. Each has `linear` RGB, `roughness` and `metallic`, all in [0,1]. Include `basis.status` for each finish to label the material in Blender.
+- **Camera**. Give `blueprint_sha256`, `photo.size_px` [width,height], `eye_m` XYZ, `axes` as a 3×3 world rotation with Blender camera basis vectors as columns, `principal_px` from the top left and `focal_px` in square pixels. Include the photo record, control and check points for subsequent validation.

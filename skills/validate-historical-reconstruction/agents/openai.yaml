@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate a historical reconstruction"
+  short_description: "Check reopened geometry against a historical view"
+  default_prompt: "Use $validate-historical-reconstruction to check this saved building against the original view and list what remains uncertain."

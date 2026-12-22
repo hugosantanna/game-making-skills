@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconstruct a historical map"
+  short_description: "Fit a map grid and trace a metric footprint"
+  default_prompt: "Use $reconstruct-historical-map to register this scanned sheet and recover the corner footprint in metres."

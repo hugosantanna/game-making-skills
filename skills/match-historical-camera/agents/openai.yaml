@@ -1,0 +1,4 @@
+interface:
+  display_name: "Match a historical camera"
+  short_description: "Fit a perspective camera with reserved landmarks"
+  default_prompt: "Use $match-historical-camera to recover this street view and keep five points out of the fit."

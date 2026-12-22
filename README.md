@@ -2,6 +2,14 @@
 
 Reusable skills for taking a game character from an idea to production. Each skill lives in its own folder and works independently.
 
+## Historical reconstruction
+
+Start with a real place and a date. [Ten independent skills](examples/rio-1959/README.md#the-ten-skills) take a site from archival records and a measured plan to an editable Blender study. A plan alone can supply the first volume. A period photograph adds a camera and testable points.
+
+[![Model of the rounded corner by Praça do Lido, Copacabana](examples/rio-1959/corner.png)](examples/rio-1959/README.md)
+
+**[Rebuild the Copacabana corner](examples/rio-1959/README.md)** · [Dimensioned drawing](examples/rio-1959/blueprint.svg) · [Matched view](examples/rio-1959/matched.png)
+
 ## Create Character Reference
 
 Give [the first skill](skills/create-character-reference/SKILL.md) a description. It designs one original character, generates separate high-resolution views and collects the accepted images in an offline gallery for artists and models. Use it before building a mesh or rig.

@@ -1,0 +1,35 @@
+{
+  "city": "Rio de Janeiro",
+  "site": "Praça do Lido · Avenida Nossa Senhora de Copacabana × Rua Ronald de Carvalho",
+  "year": 1959,
+  "language": "pt-BR",
+  "boundary": "The rounded Veiga corner, its avenue shopfronts and one return along Ronald de Carvalho. December is the art target. Exclude the rest of the square.",
+  "purpose": "Fit a single architectural study to a period street photograph and inspect its scale from across the road.",
+  "aliases": [
+    "Palacete Veiga",
+    "Edifício Santa Helena",
+    "Perfumaria Carneiro"
+  ],
+  "search_terms": [
+    "fotografia",
+    "anúncios",
+    "planta cadastral"
+  ],
+  "changes": [
+    {
+      "year": 1928,
+      "source": "construction",
+      "effect": "Construction view shows the return and curved corner. The later shopfront differs."
+    },
+    {
+      "year": 2013,
+      "source": "ipp",
+      "effect": "Aerial survey long after the target. Use grid and approximate street alignment only."
+    }
+  ],
+  "questions": [
+    "Which shop signs were present in December 1959?",
+    "How deep was the corner building before subsequent alterations?",
+    "Can a contemporary plan independently constrain the floor heights?"
+  ]
+}

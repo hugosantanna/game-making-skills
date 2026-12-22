@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create historical materials"
+  short_description: "Compile evidence-linked colors and shader settings"
+  default_prompt: "Use $create-historical-materials to propose finishes for this façade using the black-and-white reference."

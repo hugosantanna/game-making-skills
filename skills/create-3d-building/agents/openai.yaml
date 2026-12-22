@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create a 3D building"
+  short_description: "Build and check an editable structure with Blender CLI"
+  default_prompt: "Use $create-3d-building to build this measured corner in Blender CLI and verify the saved mesh."

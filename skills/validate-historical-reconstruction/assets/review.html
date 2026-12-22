@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corner study · Camera review</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.52 system-ui,sans-serif;color:#173e44;margin:0 auto;padding:3vw;max-width:1180px;background:#faf8f1}
+h1,h2,p{margin:0 0 .65em}h1,h2{font:normal clamp(26px,4vw,44px)/1.16 Georgia,serif;letter-spacing:-.025em}h2{font-size:24px}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:24px}
+nav,.actions{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}button,.upload{border:1px solid #abbab2;color:inherit;border-radius:20px;background:none;padding:7px 15px;font:inherit;font-size:14px;cursor:pointer}
+button[aria-pressed=true],.upload{background:#164447;color:white;border-color:#164447}
+small,.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#466961}
+img,svg{display:block;width:100%;height:auto}figure{margin:0;position:relative}figure img+img,svg{position:absolute;inset:0}
+#stage{overflow:hidden;background:#e2e4da;border-radius:6px}#stage.zoom{overflow:auto;max-height:75vh}#stage.zoom figure{width:180%}
+[hidden]{display:none!important}a{color:#126461}aside,footer{font-size:14px}#msg{color:#91421e}aside strong{font:normal 29px Georgia;display:block}aside div{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:4px 0;border-bottom:1px solid #ced7d1}td:first-child,th:first-child{text-align:left}
+label{display:flex;gap:8px;align-items:center}input{accent-color:#164447;width:100%;min-width:40px}footer{padding-top:16px;margin-top:24px;border-top:1px solid #ced7d1}#mix{margin:12px 0;font-size:14px}
+@media(max-width:740px){main{grid-template-columns:1fr}body{padding:16px}.actions button{padding:6px 11px}}
+</style>
+<header><p class="eyebrow">Historical reconstruction · Camera review</p><h1>Street corner study</h1></header>
+<main><section>
+<nav><button id="scene" aria-pressed="true">Model</button><button id="fit" aria-pressed="false">Matched camera</button></nav>
+<div id="stage"><img id="hero" alt="Blender model in an overview"><figure hidden><img id="render" alt="Blender render from the fitted camera"><img id="photo" hidden alt="Local archival source"><svg aria-label="Measured and projected landmarks" role="img"></svg></figure></div>
+<div id="mix" hidden>
+<div class="actions"><button id="marks" aria-pressed="true">Landmarks</button><button id="zoom" aria-pressed="false">Enlarge</button><button id="load">Load original</button><input id="upload" hidden type="file" accept="image/*"></div>
+<label>Render <input aria-label="Photograph opacity" type="range" id="blend" min="0" max="100" value="50" disabled> Photograph</label>
+<p id="msg" role="status"></p>
+<p>The red circles mark observed points. The blue crosses mark the projected mesh. Only points reserved from the fit appear here.</p>
+</div>
+</section>
+<aside>
+<small id="status"></small><div><strong id="rms"></strong>Reserved points · RMS</div>
+<table><thead><tr><th>Landmark</th><th>Error (px)</th></tr></thead><tbody></tbody></table>
+<p id="worst"></p><h2>Check the photograph</h2><p><a id="source" target="_blank" rel="noopener noreferrer">Source record</a> · <span id="loc"></span></p>
+<p id="caption"></p>
+<p>Choose Matched camera and load an original copy to compare locally. The image stays in your browser.</p></aside>
+</main>
+<footer><p id="notes"></p><p>Residuals measure 2D alignment. Inspect the street line, openings, signs and roof separately. A close fit does not prove historical dimensions, occupancy, material colors or visibility of every landmark.</p></footer>
+<script>
+const data=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const fig=document.querySelector('figure'),svg=document.querySelector('svg');
+const [w,h]=data.source.size_px;
+$('hero').src='data:image/png;base64,'+data.corner;
+$('render').src='data:image/png;base64,'+data.matched;
+$('status').textContent=data.passed?'Within stated tolerance':'Needs revision';
+$('rms').textContent=data.check_rms_px.toFixed(2)+' px';
+$('worst').textContent='Maximum '+data.worst_px.toFixed(2)+' px · limit '+data.limit_px+' px';
+$('notes').textContent=data.assumptions;
+const url=new URL(data.source.url);
+if(['https:','http:'].includes(url.protocol))$('source').href=url.href;
+$('loc').textContent=data.source.locator;
+$('caption').textContent=data.source.credit+' '+data.source.limitations;
+svg.setAttribute('viewBox','0 0 '+w+' '+h);
+function node(tag,attrs){
+ const n=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);
+ svg.append(n);
+}
+for(const row of data.rows.filter(r=>r.group==='check')){
+ const tr=document.querySelector('tbody').insertRow();
+ tr.insertCell().textContent=row.id;tr.insertCell().textContent=row.error_px.toFixed(2);
+ const [a,b]=row.expected,[x,y]=row.actual;
+ for(const [width,color] of [[2.6,'white'],[1.4,'#d14418']]){
+  node('circle',{cx:a,cy:b,r:4.6,stroke:color,'stroke-width':width,fill:'none'});
+  node('path',{d:'M'+(x-3)+' '+y+'h6M'+x+' '+(y-3)+'v6',stroke:width>2?'white':'#00599d','stroke-width':width});
+ }
+}
+function pressed(id,yes){$(id).setAttribute('aria-pressed',String(yes))}
+function mode(match){
+ if(!match){$('stage').classList.remove('zoom');pressed('zoom',false)}
+ fig.hidden=$('mix').hidden=!match;$('hero').hidden=match;pressed('scene',!match);pressed('fit',match);
+}
+$('scene').onclick=()=>mode(false);$('fit').onclick=()=>mode(true);
+$('marks').onclick=()=>{svg.style.display=svg.style.display==='none'?'block':'none';pressed('marks',svg.style.display!=='none')};
+$('zoom').onclick=()=>pressed('zoom',$('stage').classList.toggle('zoom'));
+$('load').onclick=()=>$('upload').click();
+$('blend').oninput=()=>$('photo').style.opacity=$('blend').value/100;
+$('upload').onchange=async()=>{
+ const file=$('upload').files[0];if(!file)return;
+ $('blend').disabled=$('photo').hidden=true;
+ try{
+  const bytes=await crypto.subtle.digest('SHA-256',await file.arrayBuffer());
+  const sha=Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');
+  if(sha!==data.source.sha256)throw Error('This file differs from the image used for the fit.');
+  const prev=$('photo').src;
+  $('photo').src=URL.createObjectURL(file);
+  if(prev)URL.revokeObjectURL(prev);
+  await $('photo').decode();
+  if($('photo').naturalWidth!==w||$('photo').naturalHeight!==h)throw Error('Check image dimensions.');
+  $('blend').disabled=$('photo').hidden=false;$('blend').oninput();$('msg').textContent='Original verified';
+ }catch(error){$('msg').textContent=error.message}
+};
+</script>
+</html>

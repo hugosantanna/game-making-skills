@@ -1,0 +1,62 @@
+[
+  {
+    "id": "alignment",
+    "status": "inferred",
+    "sources": [
+      "ipp",
+      "shop",
+      "street"
+    ],
+    "statement": "Use the avenue alignment and an approximately 21 m commercial run.",
+    "basis": "Extend the two straight wall lines through the rounded corner. The model includes adjacent frontage and simplifies the rear."
+  },
+  {
+    "id": "curve",
+    "status": "inferred",
+    "sources": [
+      "construction",
+      "shop",
+      "street"
+    ],
+    "statement": "Use a curved corner, narrow balcony rails and vertically stacked window bays.",
+    "basis": "These features appear in views attributed to different decades."
+  },
+  {
+    "id": "shopfront",
+    "status": "inferred",
+    "sources": [
+      "shop"
+    ],
+    "statement": "Use Perfumaria Carneiro on the main canopy.",
+    "basis": "Lettering is legible in the photograph. Occupancy in December is unconfirmed."
+  },
+  {
+    "id": "scale",
+    "status": "speculative",
+    "sources": [
+      "shop",
+      "street"
+    ],
+    "statement": "Adopt 22.8 m to the roof slab from a 4 m retail floor, a 4.8 m first residential story and four 3.5 m stories.",
+    "basis": "Vertical dimensions use perspective and storey proportions. No measured elevation or lens record was found."
+  },
+  {
+    "id": "palette",
+    "status": "speculative",
+    "sources": [
+      "shop"
+    ],
+    "statement": "Warm mineral plaster, dark metal, deep green joinery and pale stone.",
+    "basis": "Monochrome photos constrain contrast only. Color and roughness are design choices."
+  },
+  {
+    "id": "street",
+    "status": "inferred",
+    "sources": [
+      "shop",
+      "street"
+    ],
+    "statement": "Two rails parallel to the avenue and a curb outside the shop.",
+    "basis": "Rails and the pavement edge appear in both views. Placement and gauge are illustrative."
+  }
+]

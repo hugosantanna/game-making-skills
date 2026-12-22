@@ -1,0 +1,73 @@
+[
+  {
+    "id": "shop",
+    "kind": "photograph",
+    "credit": "O Rio de Outrora, Praça e Praia do Lido compilation. Original photographer unconfirmed.",
+    "url": "https://oriodeoutrora.blogspot.com/2021/02/copacabana-praca-e-praia-do-lido.html",
+    "locator": "Photograph 30d",
+    "years": [
+      1950,
+      1959
+    ],
+    "observed": "Perfume shop lettering, display glazing, canopy, tall windows, street rails and the change of frontage.",
+    "limitations": "Decade attribution only. The frame cuts off the roof and return. The car hides part of the curb.",
+    "file": "shop.jpg",
+    "asset_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-fSLsrI_muid9116lcVmKIvvmXpoAQzJnmQtYYMAsZpXj0Tt5tVw6MTxJosQIoIJxw9Ja64qyAITe-oIgGqsy417sVSfCggCDBaHMBE5ovEH-9RV_RskoldYNV0Do9IRGKoleEffYTdap/s516/a.jpg",
+    "sha256": "0200913249d472b91e3d3688d55b71e5c594a8e8cbb5f4f7bd58780b3950c622",
+    "rights": "Link only. Reproduction permission unconfirmed.",
+    "size_px": [
+      516,
+      401
+    ]
+  },
+  {
+    "id": "street",
+    "kind": "photograph",
+    "credit": "O Rio de Outrora, Praça e Praia do Lido compilation. Original photographer unconfirmed.",
+    "url": "https://oriodeoutrora.blogspot.com/2021/02/copacabana-praca-e-praia-do-lido.html",
+    "locator": "Photograph 30e, first image",
+    "years": [
+      1950,
+      1959
+    ],
+    "observed": "Longer view toward the curved corner with upper stories, balconies and the street corridor.",
+    "limitations": "Distant façade and occlusion. The caption number is repeated on another image.",
+    "file": "street.png",
+    "asset_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsruUDn_XwGx77BkEfk4COlHpoNrUd4hiOGkhYFysFP7aHRL02jWUdwFHGYOTbmXc3vimRo3p1_Z5pGrEhjugjflFzBKSgJe_rUruLdHtba9fQeLoAe1bpZdQn4P0RbEa1DLu3xP9bC9o3FAo536V_kRiX5lEeLfbpsTPk12045NXxBsJyXgschnlnw8No/s1199/lido.png",
+    "sha256": "8dc9bece71925670ccd8fcb0d57fd15153ac3a8e05a82a76bafeae254162bc1c",
+    "rights": "Link only. Reproduction permission unconfirmed."
+  },
+  {
+    "id": "construction",
+    "kind": "photograph",
+    "credit": "O Rio de Outrora, Praça e Praia do Lido compilation. Original photographer unconfirmed.",
+    "url": "https://oriodeoutrora.blogspot.com/2021/02/copacabana-praca-e-praia-do-lido.html",
+    "locator": "Photograph 30a",
+    "years": [
+      1928,
+      1928
+    ],
+    "observed": "Earlier oblique view along the return, with projecting balconies and rounded bays.",
+    "limitations": "Construction stage. Later storefronts cannot be dated from this view.",
+    "file": "construction.jpg",
+    "asset_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1-GcS7gs4sY2SqcSB7DKOGBnWxaV6-odOyrzcKGaK3_ex09BE4ViuGqrIPsyGRIRNl901SQIHXHaA6wKZ6nowXjcfP27ObSqnHzDyCUsZhQW3mq80mDjQotJZNAurC7SA62vZ-aE_pD13/s776/a.png",
+    "sha256": "8fde26a26c5556ec8477f109a0476e48812cb9df0079a6d355f6a7c316e1a917",
+    "rights": "Link only. Reproduction permission unconfirmed."
+  },
+  {
+    "id": "ipp",
+    "kind": "map",
+    "credit": "Prefeitura da Cidade do Rio de Janeiro, Instituto Pereira Passos",
+    "url": "https://apps.data.rio/cartografia/escala1_2000/2013/287F12.pdf",
+    "locator": "Sheet 287-F-I-2, scale 1:2000, page 1. Flight May–June 2013, edition 2019.",
+    "years": [
+      2013,
+      2013
+    ],
+    "file": "287F12.pdf",
+    "sha256": "da48d4e9bca86ea2dd8f780f9adfe1adbc7949bf7e9776ccab69bb7bc635e59a",
+    "rights": "Link only. No source map included.",
+    "observed": "Projected grid, corner near street number 132 and neighboring storefront 178.",
+    "limitations": "Later survey. Its outlines and lot divisions cannot establish the 1959 footprint."
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "name": "Palacete Veiga · Lido",
+  "year": 1959,
+  "radius": 2.65,
+  "front": [
+    3.85,
+    2.95,
+    2.85,
+    3,
+    3,
+    2.9
+  ],
+  "side": [
+    2.9,
+    2.9,
+    2.5,
+    2.5,
+    2.9,
+    2.9
+  ],
+  "heights": [
+    4,
+    4.8,
+    3.5,
+    3.5,
+    3.5,
+    3.5
+  ],
+  "sign": "PERFUMARIA  CARNEIRO",
+  "sign_bays": 3,
+  "claims": {
+    "plan": "alignment",
+    "corner": "curve",
+    "sign": "shopfront",
+    "heights": "scale",
+    "road": "street"
+  },
+  "span_tolerance_m": 1,
+  "notes": "Provisional dimensions. Adjacent blocks give scale. Rear, roofline, colors and balcony details are interpretations.",
+  "context": [
+    {
+      "width": 14.3,
+      "stories": 10
+    },
+    {
+      "width": 13.1,
+      "stories": 9
+    },
+    {
+      "width": 15.2,
+      "stories": 8
+    }
+  ]
+}

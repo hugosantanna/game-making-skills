@@ -1,0 +1,90 @@
+{
+  "source": "shop",
+  "principal_px": [
+    258,
+    305
+  ],
+  "eye_m": [
+    -20,
+    -20,
+    1.2
+  ],
+  "yaw_pitch_roll_deg": [
+    64,
+    0,
+    0
+  ],
+  "focal_px": 620,
+  "solve_focal": true,
+  "range_px": [
+    320,
+    1150
+  ],
+  "fit_limit_px": 5,
+  "check_limit_px": 8,
+  "assumptions": "Full 516 × 401 blog image, border included. Square pixels, no distortion. Vertical lines are nearly parallel. Principal point placed near the inferred horizon for architectural shift. Scale and lens are coupled.",
+  "fit": {
+    "front.0.1": [
+      82,
+      242
+    ],
+    "front.0.2": [
+      82,
+      131
+    ],
+    "front.1.1": [
+      130,
+      250
+    ],
+    "front.1.2": [
+      130,
+      152
+    ],
+    "front.3.0": [
+      192,
+      323
+    ],
+    "front.3.2": [
+      192,
+      175
+    ],
+    "front.6.1": [
+      257,
+      266
+    ],
+    "front.6.2": [
+      257,
+      196
+    ],
+    "curve.1": [
+      37,
+      236
+    ],
+    "curve.2": [
+      37,
+      125
+    ]
+  },
+  "check": {
+    "front.2.2": [
+      164,
+      165
+    ],
+    "front.3.1": [
+      192,
+      257
+    ],
+    "front.4.2": [
+      218,
+      185
+    ],
+    "front.5.1": [
+      239,
+      265
+    ],
+    "front.6.0": [
+      257,
+      321
+    ]
+  }
+}

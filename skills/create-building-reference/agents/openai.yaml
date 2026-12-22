@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create a building reference"
+  short_description: "Draw a metric plan and two corner elevations"
+  default_prompt: "Use $create-building-reference to draw both façades and a plan, and flag dimensions we can only estimate."

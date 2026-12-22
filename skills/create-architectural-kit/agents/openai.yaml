@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create an architectural kit"
+  short_description: "Schedule linked façade modules from measured runs"
+  default_prompt: "Use $create-architectural-kit to separate repeated bays from corner pieces and check that each run closes."

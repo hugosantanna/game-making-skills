@@ -1,0 +1,4 @@
+interface:
+  display_name: "Collect historical references"
+  short_description: "Index real site references and verify private originals"
+  default_prompt: "Use $collect-historical-references to find the earliest useful views of the corner and keep the originals private."

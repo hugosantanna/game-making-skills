@@ -1,0 +1,4 @@
+interface:
+  display_name: "Catalog historical evidence"
+  short_description: "Link reconstruction decisions to dated sources"
+  default_prompt: "Use $catalog-historical-evidence to identify which waterfront features have evidence for the target year."
