@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "name": "Dyers’ Row",
+  "seed": 21,
+  "length_m": 68,
+  "width_m": 10,
+  "clear_m": 4,
+  "story": "Ferry cargo arrives at first light. The dye yard and its neighbours sell at noon. The cook stays open after dusk.",
+  "origin_m": [
+    0,
+    0,
+    0
+  ],
+  "heading_deg": 0,
+  "crossings": [
+    [
+      19,
+      23
+    ],
+    [
+      45,
+      51
+    ]
+  ],
+  "quiet": [
+    [
+      33,
+      39
+    ]
+  ],
+  "door_width_m": 1.8,
+  "shops": [
+    {
+      "id": "kiln",
+      "side": "left",
+      "span": [
+        2,
+        17
+      ],
+      "door": 8,
+      "trade": "potter",
+      "goods": [
+        "jar",
+        "basket",
+        "crate"
+      ],
+      "color": "#B55B39",
+      "job": "Inspect the last firing",
+      "sound": "Glazed rims touch",
+      "wear": "Pale clay and a few sherds under the jars",
+      "night": "shut"
+    },
+    {
+      "id": "dye",
+      "side": "right",
+      "span": [
+        6,
+        18
+      ],
+      "door": 13,
+      "trade": "dyer",
+      "goods": [
+        "cloth",
+        "barrel",
+        "basket"
+      ],
+      "color": "#38657B",
+      "job": "Unroll the cloth",
+      "sound": "A wooden reel clicks",
+      "wear": "A dark drip line below the drying cloth",
+      "night": "lamp"
+    },
+    {
+      "id": "forge",
+      "side": "left",
+      "span": [
+        24,
+        32
+      ],
+      "door": 28,
+      "trade": "smith",
+      "goods": [
+        "anvil",
+        "crate",
+        "barrel"
+      ],
+      "color": "#495458",
+      "job": "Straighten a hinge",
+      "sound": "Three hammer strikes then a pause",
+      "wear": "A fan of scale beside the anvil",
+      "night": "shut"
+    },
+    {
+      "id": "inn",
+      "side": "right",
+      "span": [
+        24,
+        32
+      ],
+      "door": 30,
+      "trade": "cook",
+      "goods": [
+        "sacks",
+        "jar",
+        "basket"
+      ],
+      "color": "#A35F32",
+      "job": "Portion hot stew",
+      "sound": "Bowls and a ladle",
+      "wear": "Grease at the counter and ash near the hearth",
+      "night": "open"
+    },
+    {
+      "id": "grain",
+      "side": "left",
+      "span": [
+        52,
+        66
+      ],
+      "door": 58,
+      "trade": "grain seller",
+      "goods": [
+        "sacks",
+        "barrel",
+        "crate"
+      ],
+      "color": "#A58746",
+      "job": "Weigh grain for the ferry",
+      "sound": "Seeds rattle in a scoop",
+      "wear": "Grain gathers along the threshold",
+      "night": "lamp"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Art"
+  short_description: "Review a building or prop against the supplied references"
+  default_prompt: "Use $review-art to compare this building or prop with its reference. Tell me what to keep, what needs fixing and how to check it."

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "name": "Reedmaw",
+  "seed": 21,
+  "habitat": "A reed-choked ferry crossing below a broken tide gate",
+  "motif": "Weathered shell ridges, dark hide and a bright exposed breathing sac",
+  "behavior_range_m": {
+    "notice": 14,
+    "leash": 23
+  },
+  "reward": "Opens the shallow crossing",
+  "player": {
+    "hp": 100,
+    "radius_m": 0.34,
+    "reaction_s": 0.3,
+    "move_mps": 4.1,
+    "punish_s": 0.55
+  },
+  "weak_multiplier": 1.65,
+  "frame_rate": 30,
+  "body": "stalker",
+  "role": "Ambusher",
+  "anatomy": "Lean four-legged hunter with swept horns, a taut spine and a long counterbalancing tail.",
+  "behavior": "Wait behind cover, break into a straight rush and expose the throat while braking.",
+  "height_m": 1.8,
+  "weak_point": "throat",
+  "palette": [
+    "#284D4C",
+    "#96B493",
+    "#F98248"
+  ],
+  "hp": 120,
+  "speed_mps": 5.8,
+  "attacks": [
+    {
+      "id": "rush",
+      "name": "Reed rush",
+      "windup_s": 0.98,
+      "active_s": 0.18,
+      "recovery_s": 0.95,
+      "reach_m": 3.8,
+      "arc_deg": 36,
+      "damage": 28,
+      "lock_s": 0.3,
+      "test_distance_m": 2.8,
+      "tell": "Horns flatten and both forefeet press down",
+      "counter": "Sidestep after the horns lock",
+      "cooldown_s": 3.31
+    },
+    {
+      "id": "rake",
+      "name": "Hook rake",
+      "windup_s": 0.84,
+      "active_s": 0.24,
+      "recovery_s": 1.05,
+      "reach_m": 2.0,
+      "arc_deg": 102,
+      "damage": 18,
+      "lock_s": 0.22,
+      "test_distance_m": 1.55,
+      "tell": "One shoulder rises above the other",
+      "counter": "Back away, then enter under the raised chin",
+      "cooldown_s": 3.33
+    }
+  ]
+}

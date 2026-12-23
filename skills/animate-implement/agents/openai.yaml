@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animate Implement"
+  short_description: "Connect and test animation clips in Three.js or Unreal"
+  default_prompt: "Use $animate-implement to load Edda’s exported actions into Three.js, match travel to the walk cycle and test sitting and waving."

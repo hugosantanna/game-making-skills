@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "name": "Tanners’ Bend",
+  "seed": 73,
+  "length_m": 26.0,
+  "width_m": 7.0,
+  "clear_m": 2.6,
+  "origin_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "heading_deg": 0.0,
+  "slope_pct": -0.35,
+  "crown_cm": 4.0,
+  "surface": "mixed",
+  "upkeep": 0.24,
+  "days_since_swept": 6,
+  "season": "autumn",
+  "rain_mm": 19.0,
+  "drying_hours": 5.0,
+  "carts": 0.9,
+  "feet": 0.78,
+  "horses": 0.95,
+  "door_width_m": 1.45,
+  "crossings": [
+    [
+      12,
+      14
+    ]
+  ],
+  "quiet": [],
+  "protected": [],
+  "shops": [
+    {
+      "id": "stable",
+      "side": "left",
+      "door": 3.3,
+      "trade": "stable"
+    },
+    {
+      "id": "butcher",
+      "side": "right",
+      "door": 4.8,
+      "trade": "butcher"
+    },
+    {
+      "id": "dye",
+      "side": "left",
+      "door": 8.2,
+      "trade": "dyer"
+    },
+    {
+      "id": "forge",
+      "side": "right",
+      "door": 9.6,
+      "trade": "smith"
+    },
+    {
+      "id": "kiln",
+      "side": "left",
+      "door": 16.2,
+      "trade": "potter"
+    },
+    {
+      "id": "inn",
+      "side": "right",
+      "door": 17.9,
+      "trade": "cook"
+    },
+    {
+      "id": "grain",
+      "side": "left",
+      "door": 22.3,
+      "trade": "grain seller"
+    },
+    {
+      "id": "hides",
+      "side": "right",
+      "door": 23.2,
+      "trade": "tanner"
+    }
+  ],
+  "drains": [
+    {
+      "x": 6.0,
+      "side": "right",
+      "flow": 0.27
+    },
+    {
+      "x": 10.7,
+      "side": "left",
+      "flow": 0.95
+    },
+    {
+      "x": 20.0,
+      "side": "right",
+      "flow": 0.74
+    },
+    {
+      "x": 24.6,
+      "side": "left",
+      "flow": 0.4
+    }
+  ]
+}

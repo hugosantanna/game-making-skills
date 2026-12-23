@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Weathering"
+  short_description: "Build mud, ruts, runoff and trade waste on game streets"
+  default_prompt: "Use $create-weathering to dress this market lane after rain, keeping drains, doorways and routes readable."

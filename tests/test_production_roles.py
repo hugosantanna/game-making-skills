@@ -1,4 +1,4 @@
-"""Every independently installable game skill must carry the same 3D handoff."""
+"""Production skills share a handoff. Art review is Codex-only."""
 from pathlib import Path
 import unittest
 
@@ -11,6 +11,12 @@ class ProductionRoles(unittest.TestCase):
         for file in skills:
             with self.subTest(skill=file.parent.name):
                 content=file.read_text(encoding="utf8")
+                if file.parent.name == "review-art":
+                    self.assertIn("Codex only", content)
+                    self.assertIn("Do not delegate", content)
+                    self.assertNotIn("delegate_task", content)
+                    self.assertFalse((file.parent/"scripts/review.py").exists())
+                    continue
                 self.assertEqual(content.count("## Production roles"),1)
                 block = content.split("## Production roles",1)[1].strip().split("\n\n")[:2]
                 rule="\n".join(block)

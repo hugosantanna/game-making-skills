@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awning repair · Matched views</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,light-dark(#22332f,#f1f2ed));--soft:var(--muted-foreground,light-dark(#59655e,#b9c3bd));--edge:var(--border,light-dark(#cbd1cb,#3a4540));--fill:var(--secondary,light-dark(#e9efec,#263934));--teal:var(--chart-2,light-dark(#0e6858,#7ddbbb))}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1260px;font-family:var(--font-sans,system-ui,sans-serif);color:var(--ink);font-size:14px;line-height:1.42}
+nav,.modes,.foot,.tools{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+nav{gap:14px;border-bottom:1px solid var(--edge);margin-bottom:12px}
+button{font:inherit;font-size:13px;font-weight:550;cursor:pointer;color:inherit;border:1px solid transparent;background:none;border-radius:8px;min-height:34px;padding:5px 10px}
+button:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+button:hover{background:var(--fill)}nav button{color:var(--soft);border:0;border-radius:0;border-bottom:2px solid transparent;padding:7px 0 9px}
+nav button[aria-pressed=true]{border-color:var(--teal);color:var(--ink)}nav button:hover{color:var(--ink);background:none}
+.modes button[aria-pressed=true]{background:var(--fill);border-color:var(--edge)}
+.tools{justify-content:space-between;margin:9px 0 0}
+#frame{display:grid;gap:8px;position:relative;isolation:isolate}
+#frame[data-mode=pair]{grid-template-columns:1fr 1fr}
+figure{position:relative;margin:0;min-width:0;overflow:hidden;border-radius:var(--radius,9px);line-height:0;aspect-ratio:var(--ratio,16/9);background:var(--fill)}
+img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none}
+figcaption{position:absolute;left:9px;top:9px;letter-spacing:.015em;padding:5px 9px;font-weight:550;border-radius:6px;color:#fff;background:rgba(20,29,30,.80);font-size:12px;line-height:1.2}
+#frame[data-mode=wipe] figure:first-child{position:absolute;inset:0;z-index:2;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+#frame[data-mode=wipe] figure:nth-child(2) figcaption{left:auto;right:9px}
+#frame[data-mode=wipe]{gap:0;touch-action:pan-y;cursor:ew-resize}
+#frame[data-mode=wipe] input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+#frame:focus-within{outline:2px solid var(--teal);outline-offset:2px;border-radius:var(--radius,9px)}
+#divider{position:absolute;top:0;bottom:0;left:var(--x);transform:translateX(-50%);width:2px;background:white;z-index:3;pointer-events:none;box-shadow:0 0 3px #1115}
+#divider:after{content:'‹ ›';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:32px;height:32px;font-weight:650;word-spacing:2px;background:#fff;color:#28342f;border-radius:50%;box-shadow:0 2px 16px #15282255}
+#kind{color:var(--soft);font-size:12px}.foot{gap:6px 15px;margin-top:10px;padding-top:10px;border-top:1px solid var(--edge);font-size:13px}
+.foot strong{font-weight:600;color:var(--ink)}p{margin:6px 0 0;color:var(--soft);font-size:13px}
+@media(max-width:560px){nav{gap:6px 14px}nav button{font-size:12px}#frame[data-mode=pair]{grid-template-columns:1fr}button{padding:5px 8px}.modes{gap:0}.tools{align-items:flex-start}#kind{width:100%}figcaption{top:6px;left:6px}}
+</style>
+<nav aria-label="View" id="tabs"></nav>
+<div id="frame" style="--x:45%" data-mode="pair"></div>
+<div class="tools">
+<div class="modes" role="group" aria-label="Compare shapes">
+<button data-kind="pair" type="button">Both</button>
+<button data-kind="wipe" type="button">Slide</button>
+<button data-kind="before" type="button">Before</button>
+<button data-kind="after" type="button">After</button>
+<button data-kind="photo" type="button">F12</button>
+</div>
+<span id="kind"></span>
+</div>
+<div class="foot"><strong id="count"></strong><span id="checks"></span><span>Game unchanged</span></div>
+<p id="caption" aria-live="polite"></p>
+<script>
+const data=__PAYLOAD__;
+const frame=document.getElementById('frame'), tabs=document.getElementById('tabs'), buttons=[...document.querySelectorAll('button[data-kind]')];
+let current=0,display='pair',fraction=45;
+function write(id,value){document.getElementById(id).textContent=value}
+function show(i,mode){
+  current=i;
+  const item=data.panels[i],source=Boolean(item.photo);
+  if(mode==='photo'&&!source)mode='pair';
+  display=mode;
+  frame.dataset.mode=mode;
+  frame.style.setProperty('--ratio',item.size.join(' / '));
+  frame.replaceChildren();
+  [...tabs.children].forEach((button,k)=>button.setAttribute('aria-pressed',String(i===k)));
+  buttons.forEach(b=>{b.hidden=b.dataset.kind==='photo'&&!source;b.setAttribute('aria-pressed',String(b.dataset.kind===mode))});
+  const states=mode==='pair'||mode==='wipe'?['before','after']:[mode];
+  for(const id of states){
+    const box=document.createElement('figure'),pic=document.createElement('img'),title=document.createElement('figcaption');
+    title.textContent={before:'Before',after:'Repaired',photo:'Original F12'}[id];
+    pic.alt=item.title+' · '+title.textContent;
+    pic.src=item[id];pic.draggable=false;
+    box.append(pic,title);frame.append(box)
+  }
+  if(mode==='wipe'){
+    const line=document.createElement('div'),slider=document.createElement('input');
+    line.id='divider';slider.type='range';slider.min='0';slider.max='100';slider.value=String(fraction);
+    slider.setAttribute('aria-label','Percentage showing original geometry');
+    slider.oninput=()=>{fraction=+slider.value;frame.style.setProperty('--x',fraction+'%')};
+    frame.append(line,slider)
+  }
+  write('kind',mode==='photo'?'Game capture':(mode==='wipe'?'Drag to compare':'Blender · matched views'));
+  write('caption',mode==='photo'?'Original game capture. Choose Both to inspect the exported geometry at the same camera.':'Actual cloth, timber and ropes under neutral light. The posts and ground are simplified for this test.');
+}
+data.panels.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.textContent=p.title;b.onclick=()=>show(i,display);tabs.append(b)});
+buttons.forEach(b=>b.onclick=()=>show(current,b.dataset.kind));
+write('count',data.bays+' awnings');write('checks',data.tests.toLocaleString('en-US')+' wind samples');
+show(0,'pair');
+</script>
+</html>

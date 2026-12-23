@@ -1,0 +1,13 @@
+{
+  "name": "Edda Vale",
+  "height_m": 1.70,
+  "height_basis": "Provisional adult height for animation tests. No measured height in the pack.",
+  "design": "Full-length likeness study from the Edda Vale photographs. Short curls with a silver right temple, teal kerchief, ochre jacket with four snaps and two flap pockets, navy trousers and brown boots.",
+  "shoulders_m": 0.34,
+  "hips_m": 0.21,
+  "palette": {
+    "skin": "AA6445", "hair": "28222A", "temple": "B1ACA4", "eyes": "273D38",
+    "lips": "783C37", "coat": "CC8532", "trim": "9C5A21", "brass": "E8B86D",
+    "scarf": "196463", "pants": "233349", "boots": "634133", "sole": "272126"
+  }
+}

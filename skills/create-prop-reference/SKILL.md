@@ -5,6 +5,12 @@ description: Create consistent multi-angle game prop art and dimensioned bluepri
 
 # Create Prop Reference
 
+## Production roles
+
+**Codex creates all 2D work** including prototypes, concepts, reference art, storyboards, pose sheets, measured drawings and revisions. Codex directs and reviews. **Claude Opus 5.6 alone sculpts, models, rigs, animates and revises 3D assets through Blender CLI**, including generated geometry and the Blender scripts that build it. **Codex implements in Unreal Engine or Three.js**, including import, placement, scene integration, runtime materials, lighting, gameplay, optimization and tests.
+
+When 3D work is in scope, Codex uses the T3 provider catalog and `delegate_task` with the Claude provider and exact model `claude-opus-5-6`. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. The assigned Opus 5.6 builder works directly and returns the editable master, export and matched views. Codex sends asset defects back to that builder and fixes engine issues itself. If Opus 5.6 is unavailable, report the blocker and preserve the handoff. Never substitute another builder. A reference or review request alone does not authorize a build.
+
 Treat the text after `$create-prop-reference` as the brief. Work in the user's language. Keep the deliverable outside this skill.
 
 ## First, settle the optional real reference
@@ -44,4 +50,4 @@ Open the actual drawing. Compare all three projections to the originals. Fix inc
 
 ## Hand off
 
-Deliver the originals, offline comparison gallery, blueprint, manifest and artist notes for the requested scope. Use `--require-modeling` for the twelve-view turn and `--require-blueprint` for a dimensioned sheet. When a Blender handoff is requested and available, build and reopen the optional board. Explain which images are evidence, which are interpretations, what dimensions remain unknown and where a modeler must check fit or movement. For a Claude modeling handoff, give the path to the verified pack with its drawing and original views. Stop at references unless the user asks for more.
+Deliver the originals, offline comparison gallery, blueprint, manifest and artist notes for the requested scope. Use `--require-modeling` for the twelve-view turn and `--require-blueprint` for a dimensioned sheet. When a Blender handoff is requested and available, build and reopen the optional board. Explain which images are evidence, which are interpretations, what dimensions remain unknown and where a modeler must check fit or movement. For a Claude Opus 5.6 modeling handoff, give the path to the verified pack with its drawing and original views. Stop at references unless the user asks for more.

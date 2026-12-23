@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animate Model"
+  short_description: "Animate a reviewed rig in Blender CLI with Claude Opus 5.6"
+  default_prompt: "Use $animate-model to animate the reviewed character rig in Blender from my timing plan. Return the editable motion and tested clips."

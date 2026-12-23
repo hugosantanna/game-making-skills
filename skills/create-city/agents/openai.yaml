@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create City"
+  short_description: "Lay out streets, plots and a walkable city blockout"
+  default_prompt: "Use $create-city to plan a hilly market district around its existing roads and make an editable blockout."

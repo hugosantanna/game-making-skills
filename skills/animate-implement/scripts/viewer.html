@@ -1,0 +1,259 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@TITLE@ · Motion study</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;overflow:hidden}body{margin:0;background:radial-gradient(ellipse at 50% 33%,#f5f2eb,#c8c4ba);font:15px system-ui;color:#292721}
+canvas{position:fixed;left:0;top:0;touch-action:none;outline:0}
+header{position:fixed;left:4vw;top:5vh;pointer-events:none}
+small{font:600 11px system-ui;letter-spacing:.14em;text-transform:uppercase;color:#705634}
+h1{font:normal clamp(29px,4vw,58px) Georgia;margin:6px 0;letter-spacing:-.045em}
+nav,footer{position:fixed;display:flex;gap:6px}
+nav{left:4vw;top:33%;flex-direction:column;align-items:start}
+button{border:1px solid #2d2b2330;border-radius:22px;padding:10px 18px;font:inherit;color:inherit;cursor:pointer;background:#f7f5ed99}
+button:hover{background:white}button[aria-pressed=true],#toggle{background:#292721;color:#faf7f2}
+footer{left:50%;transform:translateX(-50%);bottom:3vh;align-items:center;padding:8px 12px;border-radius:40px;background:#fffaf1df;box-shadow:0 5px 32px #49392014}
+footer button{white-space:nowrap}input{width:clamp(96px,25vw,365px);accent-color:#935026}time{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:13px;margin:0 8px}
+aside{position:fixed;right:4vw;top:5vh;font-size:13px;text-align:right;color:#594f41}
+aside div{margin-top:12px;opacity:.8}
+#source{position:fixed;right:0;top:0;object-fit:contain;width:42vw;height:100%;background:#dad9d6}
+.compare aside{right:2vw;top:2vh}
+.compare aside div{display:none}
+.compare footer{left:29vw}
+.compare nav{left:2vw}
+.compare header{left:2vw;top:2vh}
+.compare h1{font-size:28px}
+.compare nav button{font-size:13px;padding:7px 12px}
+.compare input{width:14vw}
+nav:before{content:"PERFORMANCE";font:600 10px system-ui;letter-spacing:.14em;color:#705634;padding-bottom:8px}
+[hidden]{display:none!important}
+#toggle{min-width:84px}
+@media(max-width:900px){#compare{display:none}.compare #compare{display:inline}}
+
+#credit{position:fixed;bottom:4vh;left:3vw;font-size:12px;line-height:1.5;width:18vw;color:#5f5145;pointer-events:none}
+.compare #credit{left:auto;right:2vw;bottom:2vh;width:34vw;text-align:right;background:#f8f6efa6;padding:6px 10px}
+.compare nav:before{display:none}
+@media(max-width:900px){#credit{top:10vh;bottom:auto;width:25vw;font-size:10px} .compare #credit{display:none}}
+@media(max-width:600px){#credit{top:8vh;left:4vw;width:90vw;font-size:10px}}
+#status{position:fixed;top:40%;left:50%;transform:translateX(-50%)}
+#rig-readout{position:fixed;right:4vw;top:25%;background:#fffaf1e8;padding:12px 15px;
+ border:1px solid #534f4326;border-radius:12px;max-width:205px;font-size:12px}
+#joint{font:inherit;display:block;width:100%;border-radius:5px;border:1px solid #bdb4a5;padding:5px;background:#fff;margin:7px 0}
+#joint-value{display:block;font:12px/1.5 monospace;white-space:pre}
+#reference-label{position:fixed;top:14vh;right:2vw;background:#fffaf1da;padding:6px 12px;border-radius:12px;font:600 12px system-ui}
+.compare #rig-readout{top:auto;bottom:12vh;right:2vw}
+.rig-on #rig{background:#114855;color:#fff}
+@media(max-width:720px){nav{top:auto;bottom:12vh;flex-direction:row;left:50%;transform:translateX(-50%);gap:4px}button{padding:8px 12px;font-size:13px;white-space:nowrap}aside{top:3vh}aside div,nav:before{display:none}header{top:2vh}footer{width:95%;justify-content:center}time{margin:0}input{min-width:36px;flex:1}}
+.transport{display:flex;align-items:center;gap:5px;justify-content:center}
+.transport button,.transport select{border:1px solid #78604642;border-radius:24px;min-width:35px;padding:7px 10px;color:inherit;font:13px system-ui;background:#f8f6efe6;cursor:pointer}
+.transport button[aria-pressed=true]{background:#493c2f;color:#fff}
+#frame{font:12px/1.3 ui-monospace,monospace;color:#675441;min-width:40px;text-align:center}
+footer{display:grid;border-radius:24px;padding:9px 14px;gap:6px}
+.seek{display:flex;align-items:center;gap:5px}
+#guide{font-size:12px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9e4a19;outline-offset:2px}
+@media(max-width:900px){#credit{top:13vh}}
+@media(max-width:720px){footer{bottom:1vh;display:flex;flex-direction:column;gap:5px;padding:7px 10px}.seek{width:100%}nav{bottom:calc(1vh + 100px)}#credit{top:75px}header{top:12px}aside{top:14px}.transport{width:100%;gap:4px}.transport button,.transport select{padding:6px 7px}#toggle{min-width:60px}#guide{min-width:60px}}
+@media(max-width:380px){.transport button,.transport select,nav button,footer .seek button{font-size:12px;padding:6px 8px}time{font-size:11px}.transport{gap:2px}#frame{min-width:30px}#guide{font-size:11px}}
+@media(max-width:720px){#rig-readout{top:102px;right:2vw;max-width:116px;padding:6px 8px;font-size:11px}#rig-readout small{font-size:9px}#joint-value{font-size:10px}#joint{font-size:11px;margin:4px 0}aside button{font-size:12px;padding:7px 9px}}
+@media(max-width:420px){header small{font-size:9px}h1{font-size:25px}aside{right:2vw}#credit{top:62px}#rig-readout{top:90px}}
+</style>
+<script type="importmap">@MAP@</script>
+<canvas></canvas><header><small>Character study &nbsp; / &nbsp; 01</small><h1>@TITLE@</h1></header>
+<img id="source" hidden alt="Modeling reference">
+<aside><button id="rig" aria-pressed="false" title="Inspect the live bones at this frame">Skeleton</button> <button id="framing" aria-pressed="false">Portrait</button> <button id="compare" aria-pressed="false" hidden>Reference</button><div>Drag to rotate &nbsp; · &nbsp; Scroll to zoom</div></aside>
+<span id="reference-label" hidden>2D reference</span>
+<section id="rig-readout" hidden><small>Joint · metres</small><select id="joint" aria-label="Inspect joint"></select><output id="joint-value"></output></section>
+<nav aria-label="Motion"></nav>
+<footer hidden><div class="seek"><button id="toggle">Pause</button><input type="range" aria-label="Clip position" min="0" max="1" step=".001" value="0"><time>0.00 s</time><button id="reset">Reset view</button></div>
+<div class="transport">
+<button id="prev" aria-label="Previous frame" title="Previous frame">‹</button>
+<output id="frame" aria-label="Frame offset">F0</output>
+<button id="next" aria-label="Next frame" title="Next frame">›</button>
+<select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option></select>
+<button id="side" title="See foot and seat contact in profile">Side</button>
+<button id="guide" aria-pressed="false" title="Show the ground moving at the authored speed">Ground</button>
+</div></footer>
+<div id="credit">@CREDIT@</div><div id="status">Loading the model…</div>
+<script type="module">
+import * as T from 'three';
+import {GLTFLoader} from 'loader';
+import {OrbitControls} from 'orbit';
+const el=q=>document.querySelector(q);
+async function run(){
+ const renderer=new T.WebGLRenderer({canvas:el('canvas'),antialias:true,alpha:true});
+ renderer.setPixelRatio(Math.min(2,devicePixelRatio));
+ renderer.shadowMap.enabled=true;
+ renderer.shadowMap.type=T.PCFShadowMap;
+ const scene=new T.Scene(),camera=new T.PerspectiveCamera(31,1,.03,60);
+ const controls=new OrbitControls(camera,renderer.domElement);
+ controls.minDistance=.48;controls.maxDistance=7;controls.maxPolarAngle=Math.PI*.56;
+ const gltf=await new GLTFLoader().parseAsync(await (await fetch('@GLB@')).arrayBuffer(),'');
+ const actor=gltf.scene;
+ let skins=0;
+ actor.traverse(o=>{if(o.isSkinnedMesh){o.castShadow=true;o.frustumCulled=false;skins++}});
+ if(!skins||!gltf.animations.length)throw Error('A skinned GLB with animation clips is required');
+ scene.add(actor);
+ const refs=@REFERENCES@, report=@PLAYBACK@;
+ const rigButton=el('#rig'),jointList=el('#joint');
+ const skeleton=new T.SkeletonHelper(actor);
+ skeleton.setColors(new T.Color(0x104651),new T.Color(0x06716e));
+ skeleton.frustumCulled=false;skeleton.renderOrder=20;
+ const joints=new T.Points(skeleton.geometry,new T.PointsMaterial({color:0x083d47,size:6,
+   sizeAttenuation:false,depthTest:false,depthWrite:false,transparent:true,toneMapped:false}));
+ joints.frustumCulled=false;joints.renderOrder=21;
+ const marker=new T.Points(new T.BufferGeometry().setFromPoints([new T.Vector3()]),
+   new T.PointsMaterial({color:0xe54c13,size:11,sizeAttenuation:false,depthTest:false,depthWrite:false,transparent:true,toneMapped:false}));
+ marker.frustumCulled=false;marker.renderOrder=22;
+ const rigMeshes=[],ghost=new T.MeshStandardMaterial({
+   color:0x839b9e,transparent:true,opacity:.17,roughness:1,depthWrite:false
+ });
+ actor.traverse(obj=>{if(obj.isMesh)rigMeshes.push([obj,obj.material])});
+ skeleton.visible=joints.visible=marker.visible=false;
+ scene.add(skeleton,joints,marker);
+ for(const [index,bone] of skeleton.bones.entries()){
+   jointList.add(new Option(bone.userData.name||bone.name||('Joint '+(index+1)),String(index)))
+ }
+ const initialJoint=skeleton.bones.findIndex(b=>/hips|pelvis/i.test(b.name));
+ jointList.selectedIndex=Math.max(0,initialJoint);
+ rigButton.hidden=!skeleton.bones.length;
+ document.body.dataset.bones=String(skeleton.bones.length);
+ rigButton.onclick=()=>{
+   const on=!skeleton.visible;
+   skeleton.visible=joints.visible=marker.visible=on;
+   for(const [obj,material] of rigMeshes)obj.material=on?(Array.isArray(material)?material.map(()=>ghost):ghost):material;
+   el('#rig-readout').hidden=!on;
+   document.body.classList.toggle('rig-on',on);
+   rigButton.setAttribute('aria-pressed',String(on));
+ };
+ function inspectJoint(){
+   if(!skeleton.visible)return;
+   const bone=skeleton.bones[jointList.selectedIndex];
+   bone.getWorldPosition(marker.position);
+   el('#joint-value').value=['x','y','z'].map(axis=>axis.toUpperCase()+' '+marker.position[axis].toFixed(3)).join('\n');
+ }
+ const head=actor.getObjectByName('Head');
+ let portrait=false,compare=false;
+ const headAt=new T.Vector3(), motionOffset=new T.Vector3();
+ el('#framing').hidden=!head;
+ el('#compare').hidden=!refs.front;
+ const height=new T.Box3().setFromObject(actor).getSize(new T.Vector3()).y;
+ function positionHead(){
+   head.getWorldPosition(headAt);
+   headAt.y+=height*.036;
+ }
+ function resize(){
+   const w=innerWidth*(compare?.58:1),h=innerHeight-(innerWidth<=720?165:116);
+   renderer.setSize(w,Math.max(1,h));camera.aspect=w/Math.max(1,h);camera.updateProjectionMatrix()
+ }
+ function reset(){
+   resize();
+   if(portrait){
+     positionHead();controls.target.copy(headAt);
+     camera.position.copy(headAt).add(new T.Vector3(compare?0:-.12,.036,compare?.62:.52).multiplyScalar(height))
+   }else{
+     camera.position.set((compare?0:-.81)*height,.58*height,(innerWidth<=720?2.46:compare?2.25:2.02)*height);
+     controls.target.set(0,.504*height,0)
+   }
+   controls.update();
+ }
+ function show(){
+   document.body.classList.toggle('compare',compare);
+   el('#source').hidden=!compare;
+   el('#reference-label').hidden=!compare;
+   if(compare)showReference();
+   el('#framing').setAttribute('aria-pressed',portrait);
+   el('#compare').setAttribute('aria-pressed',compare);
+   reset()
+ }
+ el('#framing').onclick=()=>{portrait=!portrait;show()};
+ function showReference(){
+   const kind=portrait?'head':clip?.name==='Walk'&&refs.walk?'walk':
+    ['SitDown','Wave'].includes(clip?.name)&&refs.poses?'poses':'front';
+   el('#source').src=refs[kind];
+   el('#reference-label').textContent='2D reference · '+({head:'Portrait',walk:'Heel contact',poses:'Sit and wave',front:'Standing'})[kind]
+ }
+ el('#compare').onclick=()=>{compare=!compare;show()};
+ window.addEventListener('resize',()=>{if(innerWidth<=900)compare=false;show()});reset();el('#reset').onclick=reset;
+ const sun=new T.DirectionalLight(0xfff4e3,2.1);
+ sun.position.set(-3,4,4);sun.castShadow=true;
+ Object.assign(sun.shadow.camera,{left:-2,right:2,bottom:-2,top:2,near:.1,far:13});
+ sun.shadow.mapSize.set(1024,1024);sun.shadow.normalBias=.003;
+ const edge=new T.DirectionalLight(0xffedcf,1.35);edge.position.set(2,2,-3);
+ scene.add(sun,edge,new T.HemisphereLight(0xfffcf4,0xded9d4,1.84));
+ const floor=new T.Mesh(new T.PlaneGeometry(15,15),new T.ShadowMaterial({opacity:.186}));
+ floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+ const seat=new T.Group();scene.add(seat);
+ function plank(w,h,d,x,y,z){
+   const mesh=new T.Mesh(new T.BoxGeometry(w,h,d),new T.MeshStandardMaterial({color:0x704a30}));
+   mesh.position.set(x,y,z);mesh.castShadow=mesh.receiveShadow=true;seat.add(mesh)
+ }
+ const scale=height/1.70,top=report.seat_height_m??.395*scale;
+ const back=report.seat_center_behind_start_m??.39*scale;
+ const thick=.032*scale,leg=top-thick;
+ plank(.41*scale,thick,.39*scale,0,top-thick/2,-back);
+ for(const x of [-.16,.16])for(const z of [-.16,.16])plank(.036*scale,leg,.036*scale,x*scale,leg/2,z*scale-back);
+ const marks=new T.GridHelper(4,20,0x6e5c4a,0x6e5c4a);
+ marks.material.opacity=.22;marks.material.transparent=true;marks.visible=false;scene.add(marks);
+ const guide=el('#guide');
+ guide.onclick=()=>{marks.visible=!marks.visible;guide.setAttribute('aria-pressed',marks.visible)};
+ el('#side').onclick=()=>{
+   portrait=false;show();camera.position.set(-2.2*height,.5*height,0);
+   controls.target.set(0,.49*height,0);controls.update()
+ };
+ const slider=el('input'), toggle=el('#toggle'),mixer=new T.AnimationMixer(actor);
+ let current,clip,travel=0,loop=false;
+ el('#speed').onchange=()=>{mixer.timeScale=Number(el('#speed').value)};
+ function play(on){current.paused=!on;toggle.textContent=on?'Pause':current.time>=clip.duration?'Replay':'Play'}
+ function choose(c,b){
+   mixer.stopAllAction();clip=c;current=mixer.clipAction(c).reset();
+   const meta=report.clips[c.name];
+   loop=meta?.loop??!['Wave','SitDown'].includes(c.name);
+   current.setLoop(loop?T.LoopRepeat:T.LoopOnce,loop?Infinity:1);current.clampWhenFinished=!loop;
+   travel=meta?.travel||0;
+   const divisions=Math.max(1,Math.round(travel/.2));
+   marks.scale.setScalar(travel?travel/divisions*5:1);
+   guide.textContent=travel?'Ground · '+(travel/c.duration).toFixed(2)+' m/s':'Ground';
+   document.body.dataset.clip=c.name;
+   if(compare)showReference();
+   current.play();play(true);seat.visible=c.name==='SitDown';
+   for(const item of el('nav').children)item.setAttribute('aria-pressed',item===b);
+   slider.max=c.duration;slider.value=0;mixer.update(0)
+ }
+ const order=['Idle','Walk','SitDown','Wave'];
+ const rank=c=>order.includes(c.name)?order.indexOf(c.name):order.length;
+ for(const c of [...gltf.animations].sort((a,b)=>rank(a)-rank(b))){
+   const b=document.createElement('button');b.textContent=c.name==='SitDown'?'Sit down':c.name;
+   b.onclick=()=>choose(c,b);el('nav').append(b);
+   if(!current||c.name==='Idle')choose(c,b)
+ }
+ toggle.onclick=()=>{if(current.time>=clip.duration){current.reset().play();play(true)}else play(current.paused)};
+ function seek(t){
+   current.reset().play();current.time=T.MathUtils.clamp(t,0,clip.duration);
+   slider.value=current.time;play(false);mixer.update(0)
+ }
+ slider.oninput=()=>seek(+slider.value);
+ function step(by){
+   const f=Math.round(current.time*report.fps)+by;
+   seek(f/report.fps)
+ }
+ el('#prev').onclick=()=>step(-1);
+ el('#next').onclick=()=>step(1);
+ mixer.addEventListener('finished',()=>play(false));
+ el('#status').remove();el('footer').hidden=false;
+ let previous=performance.now();
+ renderer.setAnimationLoop(now=>{
+   mixer.update(Math.min(.1,Math.max(0,(now-previous)/1000)));previous=now;
+   slider.value=current.time;el('time').textContent=current.time.toFixed(2)+' s';
+   el('#frame').value='F'+Math.round(current.time*report.fps);
+   marks.position.z=-travel*current.time/clip.duration;
+   if(portrait){
+     motionOffset.copy(headAt);positionHead();motionOffset.subVectors(headAt,motionOffset);
+     camera.position.add(motionOffset);controls.target.add(motionOffset);
+   }
+   controls.update();inspectJoint();renderer.render(scene,camera);
+   document.body.dataset.triangles=renderer.info.render.triangles;
+   document.body.dataset.skins=skins
+ })
+}
+run().catch(e=>{el('#status').textContent=e.message;console.error(e)});
+</script>
+<template id="license">@LICENSE@</template></html>

@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passing shower • Surface study</title>
+<style>
+*{box-sizing:border-box}body{background:#102322;color:#f8f3df;font:16px system-ui;margin:0}main{width:min(100% - 36px,960px);margin:5vh auto}
+header,footer{display:flex;align-items:center;gap:18px;justify-content:space-between}
+h1{font:normal clamp(30px,6vw,56px) Georgia;margin:12px 0 22px}
+small{color:#a9cbc4;letter-spacing:.13em;text-transform:uppercase;font-size:11px}
+canvas{width:100%;display:block;border-radius:6px}button{border:0;padding:10px 20px;background:#ffcc85;color:#102322;border-radius:40px;min-width:90px;cursor:pointer}
+input{flex:1;min-width:30px;accent-color:#ffcc85}footer{margin:22px 0}output,time{font-variant-numeric:tabular-nums}output{display:flex;flex-wrap:wrap;gap:12px 28px}p{color:#a9cbc4;font-size:14px}
+</style><main><small>Material studies &nbsp; / &nbsp; Weather</small><header><h1>Passing shower</h1><time></time></header>
+<canvas width="960" height="540" aria-label="Exposure study of a wall above a strip of paving"></canvas>
+<footer><button type="button">Pause</button><input aria-label="Time in seconds" type="range" min="0" step=".01"></footer>
+<output></output><p id="note"></p></main>
+<script>
+@JS@
+const frames=@FRAMES@, maps=@MAPS@;
+const q=s=>document.querySelector(s), c=q('canvas').getContext('2d'), slider=q('input'), btn=q('button');
+const end=frames.at(-1).time;
+slider.max=end;
+let t=0, playing=true, last=0;
+function setPlay(v){playing=v;btn.textContent=v?'Pause':t>=end?'Replay':'Play'}
+btn.onclick=()=>{if(t>=end)t=0;setPlay(!playing)};
+slider.oninput=()=>{t=+slider.value;setPlay(false);draw()};
+function layer(w,h){
+  const el=document.createElement('canvas');el.width=w;el.height=h;return el.getContext('2d')
+}
+function mask(key,channel,access,color,w,h){
+  const m=layer(w,h);
+  function pixels(id){m.drawImage(maps[id],0,0,w,h);return m.getImageData(0,0,w,h).data}
+  const a=pixels(key), b=pixels(access), p=m.createImageData(w,h);
+  for(let i=0;i<a.length;i+=4){
+    const v=a[i+channel]*b[i+(access==='surface'?2:0)]/255;
+    p.data.set([...color,v],i)
+  }
+  m.putImageData(p,0,0);return m.canvas
+}
+let wallMask, groundMask, pools, wallBase, roadBase;
+function prepare(){
+  const wall=layer(960,392), road=layer(960,148);
+  wall.fillStyle='#d6af78';wall.fillRect(0,0,960,392);
+  if(maps.wall){
+    wall.drawImage(maps.wall,0,0,960,392);
+    wallMask=mask('surface',0,'surface',[11,42,55],960,392);
+    const openings=layer(960,392);
+    openings.drawImage(maps.surface,0,0,960,392);
+    wall.globalCompositeOperation='destination-in';wall.drawImage(openings.canvas,0,0)
+  }else{
+    wall.fillStyle='#f2d096';wall.fillRect(0,0,320,392);
+    wall.fillStyle='#1e4241';wall.fillRect(74,90,174,203);
+    wall.fillStyle='#f6dcaa';wall.fillRect(70,292,182,15);
+    wall.fillRect(34,52,248,13);
+    wallMask=layer(960,392);wallMask.fillStyle='#0b2a37';wallMask.fillRect(320,0,640,392);wallMask=wallMask.canvas
+  }
+  if(maps.road){
+    road.drawImage(maps.road,0,0,960,148);
+    groundMask=mask('physical',1,'access',[12,30,42],960,148);
+    pools=mask('physical',2,'access',[177,208,218],960,148)
+  }else{
+    road.fillStyle='#b5a48e';road.fillRect(0,0,960,148);
+    road.strokeStyle='#877f72';
+    for(let j=0;j<4;j++)for(let i=-1;i<10;i++)road.strokeRect(i*110+j%2*55,j*40,110,40)
+  }
+  wallBase=wall.canvas;roadBase=road.canvas;
+  q('#note').textContent=(maps.wall?'Facade masks':'Sample wall with shelter on the left')+' · '+(maps.road?'Street masks':'Sample paving')+' · Maps shown at review scale. Drag the timeline to compare the same spot.';
+  btn.disabled=slider.disabled=false;draw();requestAnimationFrame(tick)
+}
+function draw(){
+  const f=sampleWeather(frames,t);
+  c.fillStyle='#244847';c.fillRect(0,0,960,540);
+  c.drawImage(wallBase,0,0);c.drawImage(roadBase,0,392);
+  c.globalAlpha=f.wall*.48;c.drawImage(wallMask,0,0);
+  c.globalAlpha=f.ground*.6;
+  if(groundMask)c.drawImage(groundMask,0,392);
+  else{c.fillStyle='#182730';c.fillRect(0,392,960,148)}
+  c.globalAlpha=f.pool*.78;
+  if(pools)c.drawImage(pools,0,392);
+  else{c.fillStyle='#adc2c9';c.beginPath();c.ellipse(615,470,245*f.pool,26*f.pool,0,0,7);c.fill()}
+  c.globalAlpha=f.cloud*.32;c.fillStyle='#243649';c.fillRect(0,0,960,540);
+  c.globalAlpha=.56;c.strokeStyle='#e0f1fc';c.lineWidth=1.4;c.beginPath();
+  for(let i=0;i<Math.floor(f.rain*680);i++){
+    const y=(i*173.7+t*(650+i%17*24))%590-25, x=((i*435.87+y*f.wind*.085)%1080+1080)%1080-60;
+    c.moveTo(x,y);c.lineTo(x+f.wind*1.36,y+16)
+  }
+  c.stroke();c.globalAlpha=1;slider.value=t;
+  q('time').textContent=t.toFixed(1)+' / '+end+' s';
+  q('output').innerHTML=['Rain','Wall','Ground','Pool'].map(k=>'<span>'+k+' '+Math.round(100*f[k.toLowerCase()])+'%</span>').join('')+'<span>Wind '+f.wind.toFixed(1)+' m/s</span>'
+}
+function tick(now){
+  if(playing){if(last)t=Math.min(end,t+(now-last)/1000);draw();if(t===end)setPlay(false)}
+  last=now;requestAnimationFrame(tick)
+}
+btn.disabled=slider.disabled=true;
+Promise.all(Object.keys(maps).map(async k=>{
+  const im=new Image();im.src=maps[k];await im.decode();maps[k]=im
+})).then(prepare).catch(e=>{q('#note').textContent='Map error: '+e.message});
+</script></html>

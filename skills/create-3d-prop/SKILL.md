@@ -5,7 +5,13 @@ description: Use Claude Code and the Blender CLI to turn the art and measurement
 
 # Create 3D Prop
 
-You are the Blender modeler. Codex creates the art with `$create-prop-reference`. Claude builds the same object with **Blender CLI**. Treat the text after `/create-3d-prop` as the brief. Work in the user's language and follow the project’s asset conventions. The helper sets up cameras and checks a saved asset. Build, inspect and revise the actual geometry yourself.
+## Production roles
+
+**Codex creates all 2D work** including prototypes, concepts, reference art, storyboards, pose sheets, measured drawings and revisions. Codex directs and reviews. **Claude Opus 5.6 alone sculpts, models, rigs, animates and revises 3D assets through Blender CLI**, including generated geometry and the Blender scripts that build it. **Codex implements in Unreal Engine or Three.js**, including import, placement, scene integration, runtime materials, lighting, gameplay, optimization and tests.
+
+When 3D work is in scope, Codex uses the T3 provider catalog and `delegate_task` with the Claude provider and exact model `claude-opus-5-6`. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. The assigned Opus 5.6 builder works directly and returns the editable master, export and matched views. Codex sends asset defects back to that builder and fixes engine issues itself. If Opus 5.6 is unavailable, report the blocker and preserve the handoff. Never substitute another builder. A reference or review request alone does not authorize a build.
+
+The Blender instructions below are for Claude Opus 5.6. Codex creates the art with `$create-prop-reference`. Claude builds the same object with **Blender CLI**. Treat the text after `/create-3d-prop` as the brief. Work in the user's language and follow the project’s asset conventions. The helper sets up cameras and checks a saved asset. Build, inspect and revise the actual geometry yourself.
 
 ## Receive the art
 

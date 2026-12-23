@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@NAME@ · Animation study</title>
+<style>
+:root{
+  color-scheme:light dark;
+  --ink:var(--foreground,light-dark(#282923,#e9e8e1));
+  --dim:var(--muted-foreground,light-dark(#62645f,#b2b3aa));
+  --line:var(--border,light-dark(#d9dbd4,#444741));
+  --mark:light-dark(#8a4c1c,#f0b877);
+  --soft:color-mix(in srgb,var(--mark) 8%,transparent);
+  --sans:var(--font-sans,"Segoe UI",system-ui,sans-serif);
+  --mono:var(--font-mono,"Cascadia Mono",Consolas,monospace);
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:15px/1.45 var(--sans);-webkit-font-smoothing:antialiased}
+main{display:grid;grid-template-columns:minmax(0,1.27fr) minmax(253px,1fr);gap:clamp(18px,4.2vw,54px);align-items:center;max-width:935px;margin:clamp(8px,2.4vw,42px) auto}
+figure{margin:0;min-width:0}
+.screen{overflow:hidden;position:relative;border-radius:var(--radius,12px);background:#262724}
+video{display:block;width:100%;aspect-ratio:@ASPECT@;object-fit:contain;cursor:pointer;touch-action:pan-y}
+.screen:fullscreen{display:flex;align-items:center;background:#111}
+.screen:fullscreen video{max-height:100%;width:100%}
+.screen:fullscreen .transport{position:absolute;bottom:0;left:0;right:0;background:#101211dc}
+.transport{display:flex;align-items:center;color:#f8f8f5;height:45px;padding:0 9px;gap:8px;background:#232521}
+.transport[hidden]{display:none}
+button,input,a{font:inherit;color:inherit}
+button,a{touch-action:manipulation}
+button{border:0;background:none;cursor:pointer;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible,video:focus-visible{outline:2px solid var(--mark);outline-offset:3px}
+.transport button{display:grid;place-items:center;width:32px;height:34px}
+.transport button:hover{color:#eec091}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;vertical-align:middle;flex-shrink:0}
+#play svg{fill:currentColor;stroke:none}
+#play[aria-label=Pause] .start,#play[aria-label=Play] .pause{display:none}
+.transport output{font:11px var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+input{appearance:none;min-width:20px;flex:1 1 0px;margin:0 2px;height:24px;cursor:pointer;background:linear-gradient(to right,#f5c58b var(--at,0%),#666963 var(--at,0%)) no-repeat center/100% 3px}
+input::-webkit-slider-thumb{appearance:none;width:11px;height:11px;border-radius:100%;background:#f5c58b}
+input::-moz-range-thumb{width:11px;height:11px;border:none;border-radius:100%;background:#f5c58b}
+section{min-width:0}
+.kicker{display:flex;align-items:center;gap:9px;font:600 10px/1.5 var(--sans);color:var(--mark);letter-spacing:.17em;text-transform:uppercase}
+.kicker:before{content:"";height:1px;width:23px;background:var(--mark)}
+h1{margin:11px 0 9px;font:400 clamp(36px,6vw,65px)/1.03 Georgia,"Times New Roman",serif;letter-spacing:-.045em;text-wrap:balance}
+p{margin:0}
+.credit{font-size:14px}
+.meta{font-size:12px;color:var(--dim);margin-top:4px;font-variant-numeric:tabular-nums}
+nav{margin:clamp(19px,3vw,34px) 0 14px;display:grid;gap:6px}
+nav button{display:grid;grid-template-columns:41px 1fr auto;align-items:center;gap:12px;text-align:left;border:1px solid var(--line);padding:8px 12px 8px 8px;border-radius:var(--radius,9px);font-size:14px;font-weight:500;line-height:1.22}
+nav button img{width:41px;aspect-ratio:3/4;border-radius:5px;object-fit:cover;display:block}
+nav button time{font:11px/1.5 var(--mono);color:var(--dim)}
+nav button:hover{background:var(--soft)}
+nav button[aria-current=true]{border-color:var(--mark);background:var(--soft)}
+nav button[aria-current=true] time{color:var(--mark)}
+.tools{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--dim)}
+.tools>*{display:flex;align-items:center;gap:6px;text-decoration:none;min-height:32px}
+.tools svg{width:15px;height:15px}
+.tools>*:hover,.tools [aria-pressed=true]{color:var(--mark)}
+.tools [aria-pressed=true]{font-weight:650}
+@media(max-width:610px){
+  main{grid-template-columns:minmax(0,412px);justify-content:center;gap:14px;margin:0 auto}
+  .kicker{display:none}
+  h1{margin:0 0 3px;font-size:32px}
+  .meta{margin:0}
+  .credit,.meta{font-size:12px}
+  nav{margin:12px 0 5px;gap:5px}
+  nav button{padding:5px 10px 5px 5px;grid-template-columns:28px 1fr auto;font-size:13px;gap:9px}
+  nav button img{width:28px}
+}
+@media(max-width:340px){.transport{padding:0 4px;gap:4px}.tools{font-size:11px}.transport output{font-size:10px}}
+</style>
+</head>
+<body>
+<main>
+<figure>
+<div class="screen">
+<video id="film" controls loop muted playsinline preload="metadata" poster="@POSTER@" src="@VIDEO@" aria-label="@NAME@ · Animation study"></video>
+<div class="transport" hidden>
+<button id="play" type="button" aria-label="Play" title="Play or pause (Space)">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="start" d="M6 3.8 20 12 6 20.2Z"/><path class="pause" d="M5 4H10V20H5Z M14 4H19V20H14Z"/></svg></button>
+<input type="range" id="seek" min="0" max="@LAST@" value="0" step="1" aria-label="Film frame">
+<output id="clock" aria-live="off">0:00 / @RUNTIME@</output>
+<button type="button" id="full" aria-label="Full screen" title="Full screen">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9 M15 4H20V9 M20 15V20H15 M9 20H4V15"/></svg></button>
+</div>
+</div>
+</figure>
+<section>
+<div class="kicker">Animation study</div>
+<h1>@NAME@</h1>
+<p class="credit">@CREDIT@</p>
+<p class="meta">@SECONDS@ seconds &nbsp;·&nbsp; @FPS@ fps &nbsp;·&nbsp; Silent</p>
+<nav aria-label="Chapters">
+@CHAPTERS@
+</nav>
+<div class="tools">
+<button id="repeat" type="button" aria-pressed="false" title="Repeat just this chapter">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3 20 7 16 11 M20 7H7Q3 7 3 11 M8 21 4 17 8 13 M4 17H17Q21 17 21 13"/></svg>Loop chapter</button>
+<a id="save" download="@DOWNLOAD@" title="Download the complete film">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V16 M7 11 12 16 17 11 M4 17V21H20V17"/></svg>Save MP4</a>
+</div>
+</section>
+</main>
+<script>
+"use strict";
+const one=s=>document.querySelector(s);
+const film=one("#film"), play=one("#play"), repeat=one("#repeat"), seek=one("#seek");
+const buttons=Array.from(document.querySelectorAll("nav button"));
+const fps=@FPSRAW@, count=Number(seek.max)+1;
+const bounds=buttons.map(b=>Number(b.dataset.frame)).concat(count);
+let active=0, repeating=false, drag=null, resume=false;
+function time(sec){
+  const s=Math.floor(sec+0.0001);
+  return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+}
+function chapter(frame){
+  return buttons.reduce((i,b,k)=>frame>=bounds[k]?k:i,0);
+}
+function select(i){
+  active=i;
+  buttons.forEach((b,k)=>b.setAttribute("aria-current",String(k===i)));
+}
+function draw(frame){
+  if(!drag)seek.value=String(frame);
+  seek.style.setProperty("--at",100*frame/(count-1)+"%");
+  const value=time(frame/fps);
+  one("#clock").value=value+" / @RUNTIME@";
+  seek.setAttribute("aria-valuetext",value+", frame "+(frame+1));
+}
+function go(frame){
+  const n=Math.max(0,Math.min(count-1,frame));
+  select(chapter(n));
+  film.currentTime=(n+.02)/fps;
+  draw(n);
+}
+function update(){
+  const n=Math.min(count-1,Math.max(0,Math.floor(film.currentTime*fps+.001)));
+  if(!film.seeking&&!drag){
+    if(repeating&&n>=bounds[active+1]){go(bounds[active]);return}
+    if(!repeating&&chapter(n)!==active)select(chapter(n));
+    draw(n);
+  }
+}
+function start(){film.play().catch(()=>play.focus({preventScroll:true}))}
+function toggle(){if(film.paused)start();else film.pause()}
+function playing(){play.setAttribute("aria-label",film.paused?"Play":"Pause")}
+function tick(){if(!film.paused){update();requestAnimationFrame(tick)}}
+buttons.forEach((b,i)=>b.onclick=()=>{go(bounds[i]);start()});
+repeat.onclick=()=>{
+  repeating=!repeating;
+  repeat.setAttribute("aria-pressed",String(repeating));
+  film.loop=!repeating;
+};
+film.onended=()=>{go(repeating?bounds[active]:0);start()};
+film.onplay=()=>{playing();requestAnimationFrame(tick)};
+film.onpause=playing;
+film.onseeked=update;
+film.onloadedmetadata=update;
+play.onclick=toggle;
+function hold(){resume=!film.paused;film.pause()}
+function release(){if(resume)start();resume=false}
+seek.onpointerdown=hold;
+seek.oninput=()=>go(Number(seek.value));
+seek.onchange=release;
+seek.onpointerup=release;
+seek.onpointercancel=release;
+film.onpointerdown=e=>{
+  if(e.button!==0||!e.isPrimary)return;
+  film.setPointerCapture(e.pointerId);
+  drag={x:e.clientX,n:Number(seek.value),i:active,moved:false};
+};
+film.onpointermove=e=>{
+  if(!drag)return;
+  const dx=e.clientX-drag.x;
+  if(!drag.moved&&Math.abs(dx)<5)return;
+  if(!drag.moved){hold();drag.moved=true}
+  const lo=bounds[drag.i],length=bounds[drag.i+1]-lo;
+  const step=drag.n-lo+Math.round(dx*length/film.clientWidth);
+  const n=lo+((step%length)+length)%length;
+  seek.value=String(n); go(n);
+};
+film.onpointerup=()=>{
+  if(!drag)return;
+  const moved=drag.moved;drag=null;
+  if(moved)release();else toggle();
+};
+film.onpointercancel=()=>{drag=null;release()};
+document.addEventListener("keydown",e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.target.closest("input,button,a"))return;
+  if(e.key===" "){e.preventDefault();toggle()}
+  if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
+    e.preventDefault();film.pause();go(Number(seek.value)+(e.key==="ArrowLeft"?-1:1));
+  }
+});
+one("#full").onclick=async()=>{
+  try{
+    if(document.fullscreenElement)await document.exitFullscreen();
+    else if(document.fullscreenEnabled)await one(".screen").requestFullscreen();
+    else if(film.webkitEnterFullscreen)film.webkitEnterFullscreen();
+  }catch{film.controls=true}
+};
+if(!document.fullscreenEnabled&&!film.webkitEnterFullscreen)one("#full").remove();
+one("#save").href=film.src;
+film.controls=false;
+one(".transport").hidden=false;
+select(0);draw(0);
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)film.play().catch(playing);
+</script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "character": "Edda Vale",
+  "fps": 30,
+  "mode": "in-place",
+  "camera": "Check full body from the side for feet and seat contact. Check the wave from the front.",
+  "scale": "The 1.70 m character height is an estimate. Use the measured rig for the final seat and grip alignment.",
+  "seat_height_m": 0.395,
+  "seat_center_behind_start_m": 0.39,
+  "clips": {
+    "Idle": {
+      "loop": true,
+      "travel_m": 0,
+      "duration_s": 3,
+      "art": "edda-vale/images/body-front.png",
+      "cue": "A quiet pause. Keep both boots planted and the shoulders loose.",
+      "beats": [
+        [
+          0,
+          "Neutral stance"
+        ],
+        [
+          45,
+          "Small inhale"
+        ],
+        [
+          90,
+          "Return to the same stance and speed"
+        ]
+      ]
+    },
+    "Walk": {
+      "loop": true,
+      "travel_m": 0.8,
+      "duration_s": 1,
+      "art": "edda-vale/images/walk-contact.png",
+      "cue": "A purposeful step. Keep each planted foot still against the moving ground.",
+      "beats": [
+        [
+          0,
+          "First heel contact"
+        ],
+        [
+          8,
+          "Pass the planted leg"
+        ],
+        [
+          15,
+          "Opposite heel lands"
+        ],
+        [
+          23,
+          "Pass the other leg"
+        ],
+        [
+          30,
+          "Match the first contact"
+        ]
+      ]
+    },
+    "SitDown": {
+      "loop": false,
+      "travel_m": 0,
+      "duration_s": 1.8,
+      "art": "edda-motion/pose-study.png",
+      "cue": "Read the first two poses. Keep both soles flat. Move the pelvis back while the chest leans forward. Hold the final pose.",
+      "beats": [
+        [
+          0,
+          "Stand in front of the stool"
+        ],
+        [
+          13,
+          "Bend the knees and hinge forward"
+        ],
+        [
+          30,
+          "Lower the hips over the seat"
+        ],
+        [
+          44,
+          "Transfer the weight to the seat"
+        ],
+        [
+          54,
+          "Settle the hands and shoulders"
+        ]
+      ]
+    },
+    "Wave": {
+      "loop": false,
+      "travel_m": 0,
+      "duration_s": 2.4,
+      "art": "edda-motion/pose-study.png",
+      "cue": "Read the rightmost pose. Edda greets someone she knows. Keep her palm visible beside her face.",
+      "beats": [
+        [
+          0,
+          "Find the person with the eyes"
+        ],
+        [
+          17,
+          "Raise the right hand"
+        ],
+        [
+          29,
+          "Palm out, small first sweep"
+        ],
+        [
+          42,
+          "Return across the wrist"
+        ],
+        [
+          54,
+          "Lower the elbow"
+        ],
+        [
+          72,
+          "Rest the hand by the jacket"
+        ]
+      ]
+    }
+  }
+}

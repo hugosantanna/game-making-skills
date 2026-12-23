@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Street Life"
+  short_description: "Stage trades, passersby and daily life on a street"
+  default_prompt: "Use $create-street-life to stage a working street over a day while keeping the walking route clear."

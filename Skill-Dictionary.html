@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skill dictionary · Game Making Skills</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f5ee;color:#252e2c;font:16px/1.45 system-ui,sans-serif;margin:auto;max-width:1120px;padding:clamp(14px,4vw,50px)}h1,h2{font:normal clamp(36px,6vw,68px)/1.1 Georgia,serif;margin:14px 0;letter-spacing:-.035em}h2{font-size:36px;color:var(--c);margin:38px 0 16px}p{max-width:78ch;margin:8px 0 14px}a{color:var(--c,#25595b);text-underline-offset:.2em}nav{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0}nav a{font-weight:600}input{font:inherit;padding:11px;background:white;width:min(100%,560px);border:1px solid #bbb6aa;border-radius:7px}section>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;align-items:start}details{background:white;border:1px solid #dedbd2;border-top:3px solid var(--c);border-radius:7px;padding:17px;break-inside:avoid}summary{cursor:pointer;font-size:18px;font-weight:600}summary span{display:block;margin:5px 0;color:var(--c);font:13px/1.4 monospace;overflow-wrap:anywhere}summary em{font-size:13px;color:#585e58;font-weight:450}dt{font-weight:600;color:var(--c);font-size:.87em;margin-top:10px}dd{margin:2px 0 7px}dl{margin:8px 0}a:focus-visible,summary:focus-visible{outline:2px solid var(--c)}small{letter-spacing:.13em;text-transform:uppercase}footer{margin:32px 0}
+</style>
+<header><small>Game Making Skills &nbsp; / &nbsp; 24 entries</small><h1>Skill dictionary</h1>
+<p>Choose the work you need. Each entry includes the inputs, an example request and a way to check the result. Codex prepares the art and handles engine integration. Claude Opus 5.6 builds and animates in Blender CLI.</p>
+<input type="search" placeholder="Search skills, inputs and outputs" aria-label="Find a skill"><nav><a href="#Building" style="--c:#88401e">Building</a><a href="#Character" style="--c:#6a4888">Character</a><a href="#Object" style="--c:#145a8f">Object</a><a href="#Living" style="--c:#176149">Living</a></nav></header><main>
+<section id="Building" style="--c:#88401e"><h2>Building</h2><div>
+<details id="create-building-reference"><summary>Draw a building blueprint<span>create-building-reference</span><em>Codex</em></summary>
+<p>Give a modeler a measured plan and elevations showing how one building fits together.</p><dl><dt>Start with</dt><dd>Site coordinates, photographs, evidence notes and at least one useful scale reference.</dd>
+<dt>Example request</dt><dd>Draw the bar’s plan and both street elevations. Show the clear opening from the table to the sidewalk and mark estimated dimensions.</dd>
+<dt>Delivers</dt><dd>A dimensioned drawing and blueprint.json describing floor levels, widths, corners and openings.</dd>
+<dt>Check</dt><dd>Confirm that the front, side and plan agree. Label estimates and disagreements before modeling.</dd>
+</dl><a href="skills/create-building-reference/SKILL.md">Read the skill</a></details>
+<details id="create-architectural-kit"><summary>Plan reusable building parts<span>create-architectural-kit</span><em>Codex</em></summary>
+<p>Find the parts of a building that repeat, such as windows, doors and balconies. Draw up one specification per type and mark where each copy goes. Claude uses that list in the 3D building step.</p><dl><dt>Start with</dt><dd>A measured blueprint with front and side widths, floor heights, corner radius and the type of opening at each position.</dd>
+<dt>Example request</dt><dd>From the Copacabana blueprint, group identical windows and balconies. List sizes, how often each is used and where each copy goes. Keep the rounded corner separate.</dd>
+<dt>Delivers</dt><dd>A kit.json parts list and placement schedule. Each placement has a type, side, horizontal position and floor height. Claude builds the meshes in create-3d-building.</dd>
+<dt>Check</dt><dd>Check the ends of both façades, the narrowest opening and the corner. Keep curved, repaired or visibly different pieces separate.</dd>
+</dl><a href="skills/create-architectural-kit/SKILL.md">Read the skill</a></details>
+<details id="create-3d-building"><summary>Build editable architecture<span>create-3d-building</span><em>Claude Opus 5.6</em></summary>
+<p>Turn a reviewed plan or measured drawing into a Blender building. Use it for the actual walls, openings, roof and details.</p><dl><dt>Start with</dt><dd>A measured plan and height for a volume study, or the full blueprint, module schedule, materials and camera for a detailed fit.</dd>
+<dt>Example request</dt><dd>Build the approved corner in Blender CLI. Link identical window meshes, preserve the unique curve and return matched street and close-up views.</dd>
+<dt>Delivers</dt><dd>Claude returns a Blender master, builder, measurements and review renders. Codex imports the approved export into the engine.</dd>
+<dt>Check</dt><dd>Check the silhouette, floor heights, entrance clearance, pivots and repeated pieces in the saved model. A volume study still needs detail work.</dd>
+</dl><a href="skills/create-3d-building/SKILL.md">Read the skill</a></details>
+<details id="create-historical-materials"><summary>Choose period finishes<span>create-historical-materials</span><em>Codex</em></summary>
+<p>Decide what each surface is made of and which colors are supported by the evidence.</p><dl><dt>Start with</dt><dd>Material clues from images, written descriptions, the evidence record and any known paint samples.</dd>
+<dt>Example request</dt><dd>Prepare painted plaster, timber, glass and tile finishes for the street corner. Offer two plausible colors where the source is monochrome.</dd>
+<dt>Delivers</dt><dd>A materials.json finish schedule with evidence, color values and alternatives. Claude applies it in Blender. Codex tunes the runtime materials.</dd>
+<dt>Check</dt><dd>Separate visible surface properties from inferred color, especially when working from black-and-white photos.</dd>
+</dl><a href="skills/create-historical-materials/SKILL.md">Read the skill</a></details>
+<details id="review-art"><summary>Review a building or prop<span>review-art</span><em>Codex</em></summary>
+<p>Compare an existing building or object with its references. Codex gives you a critique and leaves the artwork and project unchanged.</p><dl><dt>Start with</dt><dd>The item to review, reference photos or drawings, and any model renders or game captures you want compared.</dd>
+<dt>Example request</dt><dd>Review the bronze lamp against the museum photograph and drawing. Check the silhouette and lid clearance. Tell me what to keep and what to fix first.</dd>
+<dt>Delivers</dt><dd>A short list of what works, what to fix first and how to check each correction.</dd>
+<dt>Check</dt><dd>Each finding should point to something visible in a specific view. Missing angles or measurements should be called out.</dd>
+</dl><a href="skills/review-art/SKILL.md">Read the skill</a></details>
+<details id="research-historical-city"><summary>Define a place and a date<span>research-historical-city</span><em>Codex</em></summary>
+<p>Start a reconstruction by deciding which period, streets and buildings belong in the scene.</p><dl><dt>Start with</dt><dd>A place, target year, camera position or route, and the story the scene needs to tell.</dd>
+<dt>Example request</dt><dd>Scope the Bar Veloso corner in Ipanema for our fictional 1959 setting. Find the period street names and list the three questions most likely to change the model.</dd>
+<dt>Delivers</dt><dd>A research brief with boundaries, period street names, a timeline and open questions. The saved file is brief.json.</dd>
+<dt>Check</dt><dd>Check that older and newer evidence is dated separately. An idealized period choice belongs in the brief.</dd>
+</dl><a href="skills/research-historical-city/SKILL.md">Read the skill</a></details>
+<details id="collect-historical-references"><summary>Find the source images<span>collect-historical-references</span><em>Codex</em></summary>
+<p>Gather photographs, plans and maps that show the actual location or a comparable building.</p><dl><dt>Start with</dt><dd>The place brief, any leads and the views you need to recover.</dd>
+<dt>Example request</dt><dd>Find period views of Rua Montenegro at Prudente de Morais. Prioritize the doorway, pavement and sightline from a table inside the bar.</dd>
+<dt>Delivers</dt><dd>A catalog called sources.json with source identifiers, dates, links, image details and notes on private originals.</dd>
+<dt>Check</dt><dd>Check that the actual image shows the claimed location. Keep the date of the photograph separate from the date it was published.</dd>
+</dl><a href="skills/collect-historical-references/SKILL.md">Read the skill</a></details>
+<details id="catalog-historical-evidence"><summary>Separate evidence from guesses<span>catalog-historical-evidence</span><em>Codex</em></summary>
+<p>Decide how much confidence to put in each detail before drawing it.</p><dl><dt>Start with</dt><dd>The site brief, source catalog and proposed claims about the building or street.</dd>
+<dt>Example request</dt><dd>Check the bar’s sign, awning, window divisions and furniture against the dated photos. Flag anything borrowed from another decade.</dd>
+<dt>Delivers</dt><dd>An evidence.json file linking each claim to its source, reasoning and uncertainty.</dd>
+<dt>Check</dt><dd>Every important claim should lead back to evidence or carry an explicit assumption.</dd>
+</dl><a href="skills/catalog-historical-evidence/SKILL.md">Read the skill</a></details>
+<details id="reconstruct-historical-map"><summary>Recover streets and footprints<span>reconstruct-historical-map</span><em>Codex</em></summary>
+<p>Turn an old map or survey into a local layout in metres, using points you can identify in more than one source.</p><dl><dt>Start with</dt><dd>A historical map, matching landmarks, known distances or coordinates and the source catalog.</dd>
+<dt>Example request</dt><dd>Recover the intersection, curb lines and bar footprint in metres. Mark any boundary that depends on a later map.</dd>
+<dt>Delivers</dt><dd>A site.json file with a local origin, orientation, measured footprint and alignment checks.</dd>
+<dt>Check</dt><dd>Check a known distance that was not used to set the scale. Identify which edges remain approximate.</dd>
+</dl><a href="skills/reconstruct-historical-map/SKILL.md">Read the skill</a></details>
+<details id="match-historical-camera"><summary>Recover a photograph’s viewpoint<span>match-historical-camera</span><em>Codex</em></summary>
+<p>Work out where to place a camera so a model can be compared with an archival photograph.</p><dl><dt>Start with</dt><dd>The reference image, the building blueprint and points visible in both, such as window corners.</dd>
+<dt>Example request</dt><dd>Match the old corner photo using ten wall joints and hold five other points back to check the resulting view.</dd>
+<dt>Delivers</dt><dd>A camera.json file with a fitted camera, lens estimates and saved check points.</dd>
+<dt>Check</dt><dd>Reserve several points for testing. A close camera match does not prove every real-world dimension.</dd>
+</dl><a href="skills/match-historical-camera/SKILL.md">Read the skill</a></details>
+<details id="validate-historical-reconstruction"><summary>Check the reconstruction<span>validate-historical-reconstruction</span><em>Codex</em></summary>
+<p>Measure how well a saved model lines up with a historical image and identify what still needs evidence.</p><dl><dt>Start with</dt><dd>The solved camera, reopened model measurements, reference photo and reserved landmarks.</dd>
+<dt>Example request</dt><dd>Compare the reopened Copacabana model with the photograph. Report the five held-out errors and tell me which features still need field measurements.</dd>
+<dt>Delivers</dt><dd>A comparison page and residuals.json with individual landmark errors, overall error and limitations.</dd>
+<dt>Check</dt><dd>Read the worst mismatch as well as the average. Look for a consistent drift along rooflines or windows.</dd>
+</dl><a href="skills/validate-historical-reconstruction/SKILL.md">Read the skill</a></details>
+</div></section>
+
+<section id="Character" style="--c:#6a4888"><h2>Character</h2><div>
+<details id="create-character-reference"><summary>Design a character in 2D<span>create-character-reference</span><em>Codex</em></summary>
+<p>Design a person or creature once. A bystander, ally and enemy can share the same character design. Add combat poses when the role calls for them.</p><dl><dt>Start with</dt><dd>A character description, visual style, distinguishing features and any references you can use.</dd>
+<dt>Example request</dt><dd>Draw Edda Vale, a fictional lighthouse keeper, in a realistic style. Keep her silver temple, teal kerchief and ochre jacket consistent across modeling views.</dd>
+<dt>Delivers</dt><dd>Consistent views, poses and an illustrated reference pack. Optional creature studies show attack warnings and recovery poses.</dd>
+<dt>Check</dt><dd>Check proportions, costume and left-right details across angles. For combat, the player should be able to read the warning from the game camera.</dd>
+</dl><a href="skills/create-character-reference/SKILL.md">Read the skill</a></details>
+<details id="create-3d-character"><summary>Sculpt and rig a 3D character<span>create-3d-character</span><em>Claude Opus 5.6</em></summary>
+<p>Sculpt and rig a person or creature from approved views. Match the anatomy, surface details and joints to the way this character moves.</p><dl><dt>Start with</dt><dd>A verified reference pack, chosen proportions, scale, intended close-up distance and movement needs.</dd>
+<dt>Example request</dt><dd>Reproduce Edda’s approved design in Blender CLI. Match her front and profile and show the face, hands and jacket in close-up before animation.</dd>
+<dt>Delivers</dt><dd>An editable rigged Blender master, game export, measurements and matched review views. A new identity requires a fresh fit.</dd>
+<dt>Check</dt><dd>Compare the untextured head and finished portrait to the source. Check jaw, ears, hairline, fingers, silhouette and clothing during movement.</dd>
+</dl><a href="skills/create-3d-character/SKILL.md">Read the skill</a></details>
+<details id="animate-reference"><summary>Storyboard the movement<span>animate-reference</span><em>Codex</em></summary>
+<p>Draw the key poses before animating. Decide when the feet plant, the weight shifts and the hands touch a chair or prop.</p><dl><dt>Start with</dt><dd>The character design, action, camera, reference poses and any object measurements.</dd>
+<dt>Example request</dt><dd>Storyboard Edda sitting down at 30 frames per second. Show her lean, the first seat contact and the moment she settles. Use the existing character design.</dd>
+<dt>Delivers</dt><dd>A 2D storyboard, a timing plan and notes on contacts, body weight and gaze. Missing poses are marked.</dd>
+<dt>Check</dt><dd>Read the poses in order. Check where the character’s weight goes and whether the first and last poses make a clean loop.</dd>
+</dl><a href="skills/animate-reference/SKILL.md">Read the skill</a></details>
+<details id="animate-model"><summary>Animate the rig in Blender<span>animate-model</span><em>Claude Opus 5.6</em></summary>
+<p>Claude Opus 5.6 uses Blender CLI to turn the storyboard into motion on an existing character rig.</p><dl><dt>Start with</dt><dd>A reviewed rig, storyboard, measured contacts, timing and the requested actions.</dd>
+<dt>Example request</dt><dd>Have Claude Opus 5.6 animate Edda’s eyes, blink, smile and six-second head turn in Blender CLI. Return the editable master, exported actions and curve checks.</dd>
+<dt>Delivers</dt><dd>An editable Blender animation, exported clips, a timing report and views of key moments.</dd>
+<dt>Check</dt><dd>Look at planted feet, the seat, fingers and clothing throughout the movement. Check both ends of a loop.</dd>
+</dl><a href="skills/animate-model/SKILL.md">Read the skill</a></details>
+<details id="animate-implement"><summary>Play the animation in the game<span>animate-implement</span><em>Codex</em></summary>
+<p>Connect existing clips to controls and interactions in Three.js or Unreal. Match walking speed to stride length and keep a seated character seated.</p><dl><dt>Start with</dt><dd>The exported animation, its timing report, target engine and desired controls.</dd>
+<dt>Example request</dt><dd>Take Edda’s Blender performances into Unreal. Show facial motion, a whole-body turn and a portrait turn. Deliver the Unreal sequence, MP4 and offline player.</dd>
+<dt>Delivers</dt><dd>Engine playback with tested controls or an animation study with an editable sequence, a film and a chapter player.</dd>
+<dt>Check</dt><dd>Reopen the project. Check the eyelids, iris reflections, skin, foot contact and both sides of every cut. Verify the player offline.</dd>
+</dl><a href="skills/animate-implement/SKILL.md">Read the skill</a></details>
+</div></section>
+
+<section id="Object" style="--c:#145a8f"><h2>Object</h2><div>
+<details id="create-prop-reference"><summary>Design an object in 2D<span>create-prop-reference</span><em>Codex</em></summary>
+<p>Define the shape, dimensions, construction and working states before modeling one object.</p><dl><dt>Start with</dt><dd>A real reference when available, desired style, purpose, measurements and any moving parts.</dd>
+<dt>Example request</dt><dd>Start from a real period café chair. Draw front, side, top and three-quarter views. Dimension the seat, legs and backrest.</dd>
+<dt>Delivers</dt><dd>A reference pack with consistent views, material notes, a dimensioned blueprint when requested and a modeling handoff.</dd>
+<dt>Check</dt><dd>Compare front, side and top dimensions. For moving pieces, verify the same hinge and clearances in every state.</dd>
+</dl><a href="skills/create-prop-reference/SKILL.md">Read the skill</a></details>
+<details id="create-3d-prop"><summary>Build a 3D object in Blender<span>create-3d-prop</span><em>Claude Opus 5.6</em></summary>
+<p>Model a measured prop with usable pivots, materials and moving parts.</p><dl><dt>Start with</dt><dd>A reviewed prop pack, blueprint, target scale and movement limits.</dd>
+<dt>Example request</dt><dd>Model the bronze lamp from its approved pack. Give the shell lid a real hinge and show closed, partly open and fully open states.</dd>
+<dt>Delivers</dt><dd>An editable Blender prop and checked export. Codex connects game interaction to the supplied pivots.</dd>
+<dt>Check</dt><dd>Measure the saved object. Check contact, thickness and movement between both end stops.</dd>
+</dl><a href="skills/create-3d-prop/SKILL.md">Read the skill</a></details>
+</div></section>
+
+<section id="Living" style="--c:#176149"><h2>Living</h2><div>
+<details id="create-city"><summary>Lay out a playable district<span>create-city</span><em>Codex + Claude Opus 5.6</em></summary>
+<p>Design the street network, building plots, protected areas and a player route, or extend an existing site.</p><dl><dt>Start with</dt><dd>The intended activity, terrain, known street grid, protected features and route constraints.</dd>
+<dt>Example request</dt><dd>Use the registered Ipanema street plan. Design one walkable block that keeps the view from the table to the pavement open.</dd>
+<dt>Delivers</dt><dd>Codex prepares a plan and walk cameras. Claude makes any 3D blockout. Codex implements and tests the route in the engine.</dd>
+<dt>Check</dt><dd>Walk the approach and return. Check blocked doors, dead ends, steep grades and sightlines before expanding.</dd>
+</dl><a href="skills/create-city/SKILL.md">Read the skill</a></details>
+<details id="create-street-life"><summary>Give people a daily routine<span>create-street-life</span><em>Codex + Claude Opus 5.6</em></summary>
+<p>Give a street changing uses, objects and daily rhythms. Keep a believable route through them.</p><dl><dt>Start with</dt><dd>An existing street, entrance positions, occupations, trading hours and clear zones.</dd>
+<dt>Example request</dt><dd>Plan a café morning, lunchtime and closing time. Place tables and deliveries while preserving the entrance and a clear walking line.</dd>
+<dt>Delivers</dt><dd>A staging plan and placement list for different times of day. Claude handles 3D staging. Codex implements schedules and behavior in the game.</dd>
+<dt>Check</dt><dd>Check a busy hour and a quiet hour at eye level. Confirm props leave doors and walking paths usable.</dd>
+</dl><a href="skills/create-street-life/SKILL.md">Read the skill</a></details>
+<details id="create-weathering"><summary>Put wear on the ground<span>create-weathering</span><em>Codex + Claude Opus 5.6</em></summary>
+<p>Show where feet, wheels, water and work leave marks on streets and paving.</p><dl><dt>Start with</dt><dd>Paving type, ground slope, paths, drainage, activity and areas to keep clean.</dd>
+<dt>Example request</dt><dd>Show polished paving at the entrance, runoff near the curb and a worn route to the tables. Keep the indoor floor dry.</dd>
+<dt>Delivers</dt><dd>Ground wear and water masks, with dry, rainy and drying studies. Claude handles any Blender detailing. Codex applies and checks the materials in the engine.</dd>
+<dt>Check</dt><dd>Check how water reaches the gutter and where people actually walk. A static rainy surface needs a separate weather controller for changes over time.</dd>
+</dl><a href="skills/create-weathering/SKILL.md">Read the skill</a></details>
+<details id="create-building-decay"><summary>Age walls and façades<span>create-building-decay</span><em>Codex + Claude Opus 5.6</em></summary>
+<p>Place persistent stains, chipped paint, cracks and repairs where there is a reason for them.</p><dl><dt>Start with</dt><dd>A measured wall, finish, exposure, maintenance history and areas to protect such as windows or signs.</dd>
+<dt>Example request</dt><dd>Give this maintained 1950s storefront subtle splash damage near the pavement and one repaired leak. Protect the sign and all openings.</dd>
+<dt>Delivers</dt><dd>A wall brief and maps for color, roughness, damage, repair and exposure. Claude handles physical damage to a mesh. Codex applies the maps in the engine.</dd>
+<dt>Check</dt><dd>Trace each stain to a source. Keep windows, signs and recent repairs free of inappropriate wear.</dd>
+</dl><a href="skills/create-building-decay/SKILL.md">Read the skill</a></details>
+<details id="create-dynamic-weather"><summary>Make weather change during play<span>create-dynamic-weather</span><em>Codex</em></summary>
+<p>Control how clouds, wind, rain, ground water and drying develop over time.</p><dl><dt>Start with</dt><dd>Timed weather cues, outdoor exposure, shelter and optional wall and street masks.</dd>
+<dt>Example request</dt><dd>Create a short coastal shower. Keep the covered entrance dry, let puddles build gradually and show the pavement drying after the rain stops.</dd>
+<dt>Delivers</dt><dd>A timeline, portable curves, offline preview and a Three.js material adapter. Codex implements particles, sound and engine-specific behavior.</dd>
+<dt>Check</dt><dd>Compare the same view before, during and after rain. Check shelter, puddle timing and replay. Verify Unreal integration separately.</dd>
+</dl><a href="skills/create-dynamic-weather/SKILL.md">Read the skill</a></details>
+<details id="urban-fabric"><summary>Fix recurring problems in a city<span>urban-fabric</span><em>Codex + Claude Opus 5.6</em></summary>
+<p>Trace repeated visible defects back to a placement rule, geometry, material or runtime issue.</p><dl><dt>Start with</dt><dd>A screenshot, camera position, affected location, source project and nearby features to protect.</dd>
+<dt>Example request</dt><dd>Find why the storefront awning floats and chairs block the pavement. Repair the source and check every occurrence on the block.</dd>
+<dt>Delivers</dt><dd>A diagnosis, a repair to the owning source, matched before-and-after views and a check of other affected locations. Claude revises meshes. Codex fixes engine behavior.</dd>
+<dt>Check</dt><dd>Return to the same camera and walk both directions. Verify other instances of the faulty piece as well.</dd>
+</dl><a href="skills/urban-fabric/SKILL.md">Read the skill</a></details>
+</div></section>
+</main><footer><a href="README.md">Installation and examples</a></footer><script>
+const search=document.querySelector('input');
+search.oninput=()=>{const q=search.value.trim().toLocaleLowerCase();
+for(const section of document.querySelectorAll('section')){
+ for(const card of section.querySelectorAll('details')) card.hidden=!card.textContent.toLowerCase().includes(q);
+ section.hidden=!section.querySelector('details:not([hidden])');
+}};
+function focusSkill(){const card=document.getElementById(location.hash.slice(1));if(card?.tagName==='DETAILS'){card.open=true;card.scrollIntoView()}}
+window.onhashchange=focusSkill;focusSkill();
+</script></html>

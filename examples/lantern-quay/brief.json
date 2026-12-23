@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "name": "Lantern Quay",
+  "seed": 21,
+  "story": "A port street climbs from a ferry to a market hall. The back lane serves the workshops.",
+  "evidence": "An invented example. Replace the street graph and reservations with site evidence.",
+  "grade": [
+    0,
+    0.026,
+    -0.012
+  ],
+  "nodes": {
+    "Quay": [
+      0,
+      0
+    ],
+    "Turn": [
+      31,
+      -4
+    ],
+    "Market": [
+      63,
+      4
+    ],
+    "Hall": [
+      95,
+      7
+    ],
+    "Kilns": [
+      25,
+      42
+    ],
+    "Yard": [
+      59,
+      48
+    ],
+    "Well": [
+      93,
+      44
+    ]
+  },
+  "districts": {
+    "landing": {
+      "uses": [
+        "sail loft",
+        "warehouse",
+        "oil seller"
+      ],
+      "floors": [
+        1,
+        3
+      ],
+      "frontage": [
+        6,
+        11
+      ],
+      "depth": [
+        6,
+        10
+      ],
+      "roofs": [
+        "gable",
+        "flat"
+      ]
+    },
+    "merchants": {
+      "uses": [
+        "draper",
+        "scribe",
+        "metalworker"
+      ],
+      "floors": [
+        2,
+        4
+      ],
+      "frontage": [
+        5,
+        9
+      ],
+      "depth": [
+        7,
+        11
+      ],
+      "roofs": [
+        "gable",
+        "hip"
+      ]
+    },
+    "workshops": {
+      "uses": [
+        "potter",
+        "cartwright",
+        "dyer"
+      ],
+      "floors": [
+        1,
+        2
+      ],
+      "frontage": [
+        7,
+        12
+      ],
+      "depth": [
+        5,
+        9
+      ],
+      "roofs": [
+        "gable",
+        "flat",
+        "hip"
+      ]
+    }
+  },
+  "streets": [
+    [
+      "Quay",
+      "Turn",
+      9,
+      "landing"
+    ],
+    [
+      "Turn",
+      "Market",
+      10,
+      "merchants"
+    ],
+    [
+      "Market",
+      "Hall",
+      8,
+      "merchants"
+    ],
+    [
+      "Turn",
+      "Kilns",
+      5,
+      "workshops"
+    ],
+    [
+      "Kilns",
+      "Yard",
+      6,
+      "workshops"
+    ],
+    [
+      "Yard",
+      "Well",
+      5,
+      "workshops"
+    ],
+    [
+      "Yard",
+      "Market",
+      5,
+      "merchants"
+    ],
+    [
+      "Well",
+      "Hall",
+      6,
+      "merchants"
+    ]
+  ],
+  "sites": [
+    {
+      "name": "Cloth exchange",
+      "kind": "landmark",
+      "xy": [
+        106,
+        8
+      ],
+      "size": [
+        11,
+        16
+      ],
+      "height": 15
+    },
+    {
+      "name": "Market steps",
+      "kind": "square",
+      "xy": [
+        63,
+        5
+      ],
+      "size": [
+        21,
+        22
+      ]
+    },
+    {
+      "name": "Old cistern",
+      "kind": "reserve",
+      "xy": [
+        43,
+        23
+      ],
+      "size": [
+        10,
+        9
+      ]
+    }
+  ],
+  "walk": [
+    "Quay",
+    "Turn",
+    "Market",
+    "Hall"
+  ],
+  "destinations": {
+    "Hall": "Cloth exchange"
+  },
+  "camera": {
+    "eye": 1.65,
+    "spacing": 24,
+    "lens_mm": 32
+  },
+  "pilot_m": 85
+}

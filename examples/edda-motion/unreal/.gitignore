@@ -1,0 +1,8 @@
+/Binaries/
+/Content/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/SourceArt/
+*.log
+.ruff_cache/

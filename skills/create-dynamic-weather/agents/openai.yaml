@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Dynamic Weather"
+  short_description: "Animate rain, puddles, wind and delayed drying"
+  default_prompt: "Use $create-dynamic-weather to preview an afternoon shower and recovery on my street."

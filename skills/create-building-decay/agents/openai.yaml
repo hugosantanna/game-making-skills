@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Building Decay"
+  short_description: "Bake wall wear from leaks, repairs and exposure"
+  default_prompt: "Use $create-building-decay to age a maintained plaster facade and protect its windows."

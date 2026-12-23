@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create 3D Character"
+  short_description: "Build and skin a game character using Blender CLI"
+  default_prompt: "Use $create-3d-character to build a rigged biped from my character reference pack."

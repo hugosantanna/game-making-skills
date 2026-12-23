@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Film & Video",
+  "Description": "Edda Vale animation study",
+  "Plugins": [
+    {"Name":"PythonScriptPlugin","Enabled":true},
+    {"Name":"EditorScriptingUtilities","Enabled":true},
+    {"Name":"SequencerScripting","Enabled":true},
+    {"Name":"MovieRenderPipeline","Enabled":true}
+  ]
+}

@@ -156,7 +156,7 @@ class Pipeline(unittest.TestCase):
         survey = read(RIO / "survey.json")
         survey["checks"][0] = survey["control"][0]
         run(
-            "survey",
+            ROOT / "skills/reconstruct-historical-map/scripts/survey.py",
             write(self.path / "bad-map", survey),
             self.out / "sources.json",
             self.path / "site",

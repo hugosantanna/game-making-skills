@@ -1,0 +1,4 @@
+interface:
+  display_name: "Urban Fabric"
+  short_description: "Repair real streets, building joins and cloth at the source"
+  default_prompt: "Use $urban-fabric to trace these F12 captures to their shared sources and stage verified repairs for the affected streets, architecture and cloth."
