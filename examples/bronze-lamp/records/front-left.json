@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "front-left",
+    "group": "Form",
+    "guide": "Halfway between front and left. Show the overlap at the near corner without looking down.",
+    "references": [
+      "front",
+      "left",
+      "hero"
+    ],
+    "target": {
+      "azimuth_deg": -45,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/front-left.png",
+  "format": "png",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "1e444cc625feb7c152b01064a7ba622c235605cbf8cbbd44004d8a8f957783b1",
+  "prompt": "Use case: product-mockup. A clean ultra-realistic reference photograph for building this exact Byzantine bronze lamp in 3D. The missing 45-degree horizontal camera angle, halfway between references 1 and 2, on a light warm-neutral gray seamless sweep. Image 1 is the full length profile (spout left). Image 2 looks straight down the length at the nozzle end. Give me the in-between shot. The spout points diagonally toward us and to the LEFT, the handle to the upper RIGHT in the distance. Camera horizontal, lens level with the shell lid, very long telephoto, all of the lamp in crisp focus at once. Photo 3 supplies the exact lamp identity, colors and materials. Keep the spout foreshortened but still prominent, extending to the left of the round belly, the far half of the little ring is hidden by the bowl, the two tiny outward bird faces on the pierced cross and finial at a slight oblique angle. Square frame with this precise silhouette: nozzle lip centered around x=23%, y=62%, foot centered x=51% y=88%, tip of the finial around x=80%, y=6%. The entire lamp including wide rounded nozzle and pierced handle occupies 72% of frame width and 88% of frame height. Correct proportions are more important than filling the frame. One dark reddish bronze reservoir, red-brown patina with flecks of turquoise, one closed shell lid, low round foot. Soft directional light and a soft shadow right under the foot. No additional objects, no wick or flame, no text, measurements, diagrams, annotations, guides or watermarks.",
+  "source": null,
+  "inputs": {
+    "front": "09aec8aaf0d5b6973a4d1116b3c4a18f648b90643ff71bd7a06e809236d552a7",
+    "left": "d4464d9c97a142c3c520bc144832426f4c1f0f6f7c9eddaf01271d58e37702fc",
+    "hero": "138c92a3beba78359271802af36fc7b8ab950c99f403a07959d3fed8755c1691"
+  },
+  "note": "The near spout overlaps the left shoulder of the reservoir. More of the mouth is visible than a level camera should show. Use Left and Front to set the rim."
+}

@@ -1,0 +1,155 @@
+{
+  "references": [
+    {
+      "view": "hero",
+      "file": "images/hero.jpg",
+      "kind": "photo",
+      "role": "form",
+      "credit": "The Met · sf47-100-43s1",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "The spout comes toward the left foreground. Use this view for the shell-shaped lid, the transition into the nozzle and the color of the reservoir."
+    },
+    {
+      "view": "front",
+      "file": "images/front.jpg",
+      "kind": "photo",
+      "role": "form",
+      "credit": "The Met · sf47-100-43s5",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "Broadside convention. The spout is on the left. The finger ring, short brace and backward sweep of the crest are clearest here."
+    },
+    {
+      "view": "right",
+      "file": "images/right.jpg",
+      "kind": "photo",
+      "role": "form",
+      "credit": "The Met · sf47-100-43s6",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "From the ring end the brace cuts across the birds and ends at the cross. The spout is hidden behind the reservoir."
+    },
+    {
+      "view": "back",
+      "file": "images/back.jpg",
+      "kind": "photo",
+      "role": "form",
+      "credit": "The Met · sf47-100-43s7",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "On the opposite broadside the ring is to the left, the spout to the right. Check the steep rise of the outer lip against this photo."
+    },
+    {
+      "view": "left",
+      "file": "images/left.jpg",
+      "kind": "photo",
+      "role": "form",
+      "credit": "The Met · sf47-100-43s4",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "Seen from the nozzle, the flared cross sits above a pair of outward-facing bird heads. The rim overlaps the lower bowl."
+    },
+    {
+      "view": "top",
+      "file": "images/top.jpg",
+      "kind": "photo",
+      "role": "form",
+      "credit": "The Met · sf47-100-43s9",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "Closed, seen from overhead. The spout, cap hinge and finial lie on a common long axis. Compare with Alternate to locate the filling hole."
+    },
+    {
+      "view": "feature",
+      "file": "images/feature.jpg",
+      "kind": "photo",
+      "role": "construction",
+      "credit": "The Met · sf47-100-43d1",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "Check the two incised eyes and the metal between the beaks. The small asymmetries are easier to see in this close-up than in the end views."
+    },
+    {
+      "view": "join",
+      "file": "images/join.jpg",
+      "kind": "photo",
+      "role": "construction",
+      "credit": "The Met · sf47-100-43s2",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "The shell pivots toward the crest. Zoom into the opening to see the rim and lid joint. The full photo retains the orientation of the open lid."
+    },
+    {
+      "view": "surface",
+      "file": "images/surface.jpg",
+      "kind": "photo",
+      "role": "material",
+      "credit": "The Met · sf47-100-43s8",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "Zoom into the nozzle rim and shoulder. Light catches the smooth red-brown belly while traces of green collect around the opening and crest."
+    },
+    {
+      "view": "support",
+      "file": "images/support.jpg",
+      "kind": "photo",
+      "role": "construction",
+      "credit": "The Met · sf47-100-43s3",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "The turned-over lamp shows a worn circular foot with a squarish socket. Use this photograph for the recess and the way the ring meets the body."
+    },
+    {
+      "view": "alternate",
+      "file": "images/alternate.jpg",
+      "kind": "photo",
+      "role": "use",
+      "credit": "The Met · sf47-100-43s10",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "Open lid from above. The aperture is round. Compare with Top to see which parts stay fixed. The angle of travel is unmeasured."
+    },
+    {
+      "view": "in-use",
+      "file": "images/in-use.jpg",
+      "kind": "photo",
+      "role": "use",
+      "credit": "The Met · DP147197",
+      "rights": "CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/468205",
+      "note": "The lamp sits above a separate stand. Use the silhouette for placement only. The stand is outside the lamp dimensions."
+    }
+  ],
+  "name": "Bronze oil lamp",
+  "description": "A sixth-century Byzantine lamp with a ribbed lid and two birds tucked into the openwork above its finger ring.",
+  "style": {
+    "kind": "ultra-realistic",
+    "direction": "Museum photography with soft, even light. Preserve the worn bronze and small deposits of green patina."
+  },
+  "front": "Broadside with the nozzle on the left and the ring on the right.",
+  "rest_state": "Upright, shell lid shut, unlit, off its stand.",
+  "alternate_state": "Lid raised toward the crest with the filling hole exposed.",
+  "contact": "The rim of the round foot bears on the surface. Leave the recessed socket clear.",
+  "dimensions_cm": {
+    "width": 17.8,
+    "depth": 7.8,
+    "height": 18.4
+  },
+  "dimension_basis": "The Metropolitan Museum of Art, Fletcher Fund, 1947, accession 47.100.43. Lamp only.",
+  "identity": [
+    "One swelling reservoir leading into a short nozzle with an upturned lip.",
+    "A ribbed shell over the round filling hole, hinged on the ring side.",
+    "A single finger ring, a slender brace, a pierced crest with two bird heads, a cross and a small terminal.",
+    "Flaring foot under the reservoir with a recessed center."
+  ],
+  "generator": "OpenAI built-in image generator for the six missing directions. All photographs are from The Metropolitan Museum of Art.",
+  "assumptions": [
+    "The broadside names and nominal angles are modeling conventions. The museum photographs retain their original crops and perspective.",
+    "The generated views interpolate the lamp’s present appearance. They do not reconstruct its finish when new."
+  ],
+  "limitations": [
+    "Fit the silhouette to Front, Back, Left, Right and Top first. The generated angles vary in foreshortening, ring width and patina.",
+    "Use Support and Right to build the socket and rear brace. Inspect the hinge in Join and Alternate before choosing an opening angle."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "join",
+    "group": "Detail",
+    "guide": "The shell pivots toward the crest. Zoom into the opening to see the rim and lid joint. The full photo retains the orientation of the open lid.",
+    "references": []
+  },
+  "file": "images/join.jpg",
+  "format": "jpg",
+  "width": 2182,
+  "height": 1857,
+  "sha256": "ee536186862be43d4e0bcde3da2b93c916be54b8d680bc1330f4075614e73692",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "construction",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s2",
+  "inputs": {},
+  "note": "The shell pivots toward the crest. Zoom into the opening to see the rim and lid joint. The full photo retains the orientation of the open lid."
+}

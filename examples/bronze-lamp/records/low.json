@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "low",
+    "group": "Form",
+    "guide": "Low rear-right three-quarter. Show the underside meeting the sides and the gap below overhangs, with the ground removed.",
+    "references": [
+      "support",
+      "back",
+      "right"
+    ],
+    "target": {
+      "azimuth_deg": 135,
+      "elevation_deg": -25
+    }
+  },
+  "file": "images/low.png",
+  "format": "png",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "de2eb1ee0f6de213cdc6ceffc9b628924d5988e5f9ab517b4c71d3eba1ab18a4",
+  "prompt": "Use case: product-mockup. One photorealistic museum study of exactly this small dark bronze oil lamp suspended against a warm soft gray backdrop for an unobstructed underside inspection. Use all three views as references for the same object. Create the missing low three-quarter view with the camera BELOW the lamp tilted UP about 25 degrees, halfway between the viewpoints of images 2 and 3. The narrow upright back brace on the openwork handle and the cast finger loop are CLOSE to us at screen LEFT. The spout is on the far side pointing AWAY to screen RIGHT, shortened, with its smooth curved underside visible. Look up past the foot to the dark smooth belly of the vessel, the brace and pierced cross, with its little turned finial. Show the underside of the foot as a shallow foreshortened ellipse, as if just above us. The top of the shell lid and the wick mouth cannot be seen from below. Image 1 shows the real shallow irregular recessed circular base with a small square socket, the continuous bronze under the spout and dark red mottled patina, but should ONLY guide material and under-surface details. The lamp appears fully upright, never lying on its side. Preserve the low flared foot under the bulbous reservoir, the slim single metal strut running from the finger ring up the back as in image 3. Diffuse studio light, long lens, focus sharp from near to far, generous margin around the full outline, square format. Plain, empty gray background. No stand, ground plane, supports, cord, text or other objects.",
+  "source": null,
+  "inputs": {
+    "support": "bbde90572b130c580cdab613edc2471acebbaa9bdf23ada0fa53baa099e0b3bb",
+    "back": "8e0a7072eccde6318c2c9f9a58bfbd982fb82bf962ab1240cfae0104385de30c",
+    "right": "c80a348cb85d7345db4433e3b926443f2dd7ba20b2e61c5381968afc0f1dcd98"
+  },
+  "note": "The lip of the foot clears the curved belly. This view suggests the overlap from below. Check the ring attachment in Back before modeling."
+}

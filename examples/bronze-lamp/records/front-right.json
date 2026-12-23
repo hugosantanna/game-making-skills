@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "front-right",
+    "group": "Form",
+    "guide": "Halfway between front and right. Show the overlap at the near corner without looking down.",
+    "references": [
+      "right",
+      "front",
+      "hero"
+    ],
+    "target": {
+      "azimuth_deg": 45,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/front-right.png",
+  "format": "png",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "1028e4a6ca66666a0695914098dbbb50497c794e8d25ad119edf79be17660095",
+  "prompt": "Use case: product-mockup. Create one ultra-realistic museum photo of this very same Byzantine oil lamp, from a new camera angle halfway between the first two photographs. View the lamp from behind its openwork handle, with the finger ring CLOSE to the camera at screen RIGHT and nozzle receding diagonally AWAY to the LEFT. Looking horizontally at lamp mid-height, make a 45 degree oblique view of the BACK of the openwork crest in image 1. The narrow vertical brace lies in front of and partially hides the two little bird heads and the lower part of the cross. Show the oblique thickness on the crest. Image 2 fixes the side elevation, but the spout is now foreshortened as its tip is farthest from the camera. The small finger loop at the near right reads as an ellipse and its left edge overlaps the reservoir. Image 3 gives patina and materials only, shot from the other end. Match the low flared circular foot and bulbous dark reddish-brown cast bronze reservoir, its closed radially ribbed shell cap, slender raised nozzle, patinated green-black openwork and distinctive narrow finial. Preserve real proportions. The dark openwork crest is one thin sheet tipped away from the nozzle, with the single small round finger ring below it and a narrow rear brace leading up from this ring to the central cross. No wick or flame. Diffuse light, restrained perspective, long lens, tight soft contact shadow. Full object in a square frame with clear margin on all sides against a warm gray seamless backdrop. One centered catalog photograph only, no labels, borders, stands or props.",
+  "source": null,
+  "inputs": {
+    "right": "c80a348cb85d7345db4433e3b926443f2dd7ba20b2e61c5381968afc0f1dcd98",
+    "front": "09aec8aaf0d5b6973a4d1116b3c4a18f648b90643ff71bd7a06e809236d552a7",
+    "hero": "138c92a3beba78359271802af36fc7b8ab950c99f403a07959d3fed8755c1691"
+  },
+  "note": "The brace overlaps the birds and the nozzle recedes to the left. The far lip is soft and a little high. Use Front to set the nozzle height."
+}

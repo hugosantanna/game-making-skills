@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "right",
+    "group": "Form",
+    "guide": "From the ring end the brace cuts across the birds and ends at the cross. The spout is hidden behind the reservoir.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 90,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/right.jpg",
+  "format": "jpg",
+  "width": 2448,
+  "height": 3264,
+  "sha256": "c80a348cb85d7345db4433e3b926443f2dd7ba20b2e61c5381968afc0f1dcd98",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "form",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s6",
+  "inputs": {},
+  "note": "From the ring end the brace cuts across the birds and ends at the cross. The spout is hidden behind the reservoir."
+}

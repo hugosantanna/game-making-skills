@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "rear-left",
+    "group": "Form",
+    "guide": "Halfway between back and left. Show how the far silhouette joins the near face. Keep the same part count.",
+    "references": [
+      "left",
+      "back",
+      "hero"
+    ],
+    "target": {
+      "azimuth_deg": -135,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/rear-left.png",
+  "format": "png",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "b7c86ef846d00e168f083cf47a2153872b40bb4fad11efd8203e6df984cc015c",
+  "prompt": "Use case: product-mockup. Produce exactly one highly photorealistic collection photo from the missing level angle halfway between images 1 and 2 of this same old bronze oil lamp. Start at the nozzle end in image 1, orbit horizontally 45 degrees toward the viewpoint of image 2. The foreshortened spout is closest and projects OUT toward us to screen RIGHT. The far tall pierced crest at upper LEFT is seen obliquely with the tiny bird heads and cross facing the camera and no brace on its near face. Same resting state, the top of the nozzle almost invisible, the lid shut. Lamp mid-height horizontal camera axis, NOT looking down. Geometric check: the nozzle overlaps the right third of the reservoir in this view, its rightmost edge is only about a foot radius past the belly. Reference 3 is for patina and shell lid construction only. Use the dark reddish finish of the photos without new ornament. Complete outline visible on warm gray studio sweep. Long lens, soft contact shadow, naturally aged metal, diffuse illumination, sharp throughout, one centered object on a square canvas with small margins. No writing, hands, flame, wick or extra parts.",
+  "source": null,
+  "inputs": {
+    "left": "d4464d9c97a142c3c520bc144832426f4c1f0f6f7c9eddaf01271d58e37702fc",
+    "back": "8e0a7072eccde6318c2c9f9a58bfbd982fb82bf962ab1240cfae0104385de30c",
+    "hero": "138c92a3beba78359271802af36fc7b8ab950c99f403a07959d3fed8755c1691"
+  },
+  "note": "The near nozzle is on the right and the ring recedes behind the body. Compare Surface for actual wear and Feature for eye spacing."
+}

@@ -1,0 +1,31 @@
+{
+  "shot": {
+    "id": "bottom",
+    "group": "Form",
+    "guide": "Directly underneath. Front edge at the top, right side on screen right. Hide the support surface. Resolve the underside, recesses and actual bearing edges.",
+    "references": [
+      "support",
+      "right",
+      "front",
+      "top"
+    ],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": -90
+    }
+  },
+  "file": "images/bottom.png",
+  "format": "png",
+  "width": 1849,
+  "height": 851,
+  "sha256": "ac5d832c6071e009a8fc3a621c368e8068ed5077b477000d1f4869fba49dbcb7",
+  "prompt": "Use case: product-mockup. Create a single museum collection photograph of the BOTTOM of the exact same unlit bronze oil lamp, camera vertically underneath looking straight UP. Long horizontal composition with the underside of the bulbous nozzle pointing LEFT and the underside of the pierced crest on the RIGHT. Use image 1 for the underside of the spout, the reddish belly, rough hollow brass-gray foot interior and its small square central socket. The low foot viewed from below is a complete circle a little smaller than the reservoir behind it. No visible lid, no visible wick hole. Image 2 and image 3 are crucial for the underside of the crest. A short narrow straight rear support runs along the centerline from the finger ring ONLY AS FAR AS THE CROSSBAR, terminating at the intersection of the arms of the cross. Past the crossbar leave the little triangular gap completely OPEN. The gap immediately in front of the finial must be open, with just the grey background visible through it. The finger loop is a vertical wheel aligned along the lamp length, so in this view it appears edge-on as a slim short HORIZONTAL bar, aligned with and overlapping the brace. No extra bars or rings. Image 4 supplies ONLY the outer footprint and the correct direction on screen, spout left. Preserve all surfaces realistically, soft diffuse light, neutral gray backdrop, entire object in frame in a wide landscape composition. Sole object, no visible support, no labels or graphics.",
+  "source": null,
+  "inputs": {
+    "support": "bbde90572b130c580cdab613edc2471acebbaa9bdf23ada0fa53baa099e0b3bb",
+    "right": "c80a348cb85d7345db4433e3b926443f2dd7ba20b2e61c5381968afc0f1dcd98",
+    "front": "09aec8aaf0d5b6973a4d1116b3c4a18f648b90643ff71bd7a06e809236d552a7",
+    "top": "157f1a2db60742aac54bd653a300367031e58c8e0e5876bf3b65c78f3c422bb9"
+  },
+  "note": "The square socket sits inside the round foot. The brace ends at the cross and the triangular opening stays clear. Use Support for the actual socket edge and Right for the brace."
+}

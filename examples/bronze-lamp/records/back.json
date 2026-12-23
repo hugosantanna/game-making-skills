@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "back",
+    "group": "Form",
+    "guide": "On the opposite broadside the ring is to the left, the spout to the right. Check the steep rise of the outer lip against this photo.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 180,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/back.jpg",
+  "format": "jpg",
+  "width": 3264,
+  "height": 2448,
+  "sha256": "8e0a7072eccde6318c2c9f9a58bfbd982fb82bf962ab1240cfae0104385de30c",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "form",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s7",
+  "inputs": {},
+  "note": "On the opposite broadside the ring is to the left, the spout to the right. Check the steep rise of the outer lip against this photo."
+}

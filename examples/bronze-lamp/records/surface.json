@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "surface",
+    "group": "Detail",
+    "guide": "Zoom into the nozzle rim and shoulder. Light catches the smooth red-brown belly while traces of green collect around the opening and crest.",
+    "references": []
+  },
+  "file": "images/surface.jpg",
+  "format": "jpg",
+  "width": 3264,
+  "height": 2448,
+  "sha256": "87547709a32305c6f041e238d0dc0698fbffe221b944caa1001f908e554e3832",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "material",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s8",
+  "inputs": {},
+  "note": "Zoom into the nozzle rim and shoulder. Light catches the smooth red-brown belly while traces of green collect around the opening and crest."
+}

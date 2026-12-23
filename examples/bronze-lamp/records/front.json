@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "front",
+    "group": "Form",
+    "guide": "Broadside convention. The spout is on the left. The finger ring, short brace and backward sweep of the crest are clearest here.",
+    "references": [],
+    "target": {
+      "azimuth_deg": 0,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/front.jpg",
+  "format": "jpg",
+  "width": 3264,
+  "height": 2448,
+  "sha256": "09aec8aaf0d5b6973a4d1116b3c4a18f648b90643ff71bd7a06e809236d552a7",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "form",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · sf47-100-43s5",
+  "inputs": {},
+  "note": "Broadside convention. The spout is on the left. The finger ring, short brace and backward sweep of the crest are clearest here."
+}

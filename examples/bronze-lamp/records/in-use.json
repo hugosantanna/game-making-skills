@@ -1,0 +1,23 @@
+{
+  "shot": {
+    "id": "in-use",
+    "group": "Use",
+    "guide": "The lamp sits above a separate stand. Use the silhouette for placement only. The stand is outside the lamp dimensions.",
+    "references": []
+  },
+  "file": "images/in-use.jpg",
+  "format": "jpg",
+  "width": 3000,
+  "height": 4000,
+  "sha256": "84abd016ae7c7515da13dc967afc604806773a158361a3fdd823554cb735313a",
+  "prompt": null,
+  "provenance": {
+    "kind": "photo",
+    "role": "use",
+    "rights": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/468205"
+  },
+  "source": "The Met · DP147197",
+  "inputs": {},
+  "note": "The lamp sits above a separate stand. Use the silhouette for placement only. The stand is outside the lamp dimensions."
+}

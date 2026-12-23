@@ -1,0 +1,29 @@
+{
+  "shot": {
+    "id": "rear-right",
+    "group": "Form",
+    "guide": "Halfway between back and right. Show how the far silhouette joins the near face. Keep the same part count.",
+    "references": [
+      "right",
+      "back",
+      "hero"
+    ],
+    "target": {
+      "azimuth_deg": 135,
+      "elevation_deg": 0
+    }
+  },
+  "file": "images/rear-right.png",
+  "format": "png",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "bffad668346fdb6ebd07c8b26565fc87eb81cc0d2a17c4aa9fe486afe60de99b",
+  "prompt": "Use case: product-mockup. One ultra-realistic studio photograph of this exact ancient lamp. Interpolate a new 45-degree view between the first two photos with the back of the tall handle CLOSE to the viewer at screen LEFT, nozzle receding diagonally AWAY from us to screen RIGHT, horizontally level at the midpoint of the lamp. Take the angle of image 1 and move halfway around the lamp toward image 2. The three-dimensional central upright rib from image 1 faces us and partly hides the bases of the bird heads and the lower cross. Show the back face of the pierced handle at an oblique angle and the near finger loop as a narrow ellipse, overlapping the reservoir slightly. Match the silhouette of image 2, allowing for true foreshortening of the spout. Image 3 only supplies the surface texture and colors, the requested angle faces the other way. Match the low flared circular foot and bulbous dark reddish-brown cast bronze reservoir, its closed radially ribbed shell cap, slender raised nozzle, patinated green-black openwork and distinctive narrow finial. Preserve real proportions. The dark openwork crest is one thin sheet tipped away from the nozzle, with the single small round finger ring below it and a narrow rear brace leading up from this ring to the central cross. No wick or flame. Diffuse light, restrained perspective, long lens, tight soft contact shadow. Full object in a square frame with clear margin on all sides against a warm gray seamless backdrop. One centered catalog photograph only, no labels, borders, stands or props.",
+  "source": null,
+  "inputs": {
+    "right": "c80a348cb85d7345db4433e3b926443f2dd7ba20b2e61c5381968afc0f1dcd98",
+    "back": "8e0a7072eccde6318c2c9f9a58bfbd982fb82bf962ab1240cfae0104385de30c",
+    "hero": "138c92a3beba78359271802af36fc7b8ab950c99f403a07959d3fed8755c1691"
+  },
+  "note": "The ring projects in front of the body. Its opening looks narrow here. Use Back for the radius and Right for the centerline of the brace."
+}
