@@ -1,9 +1,15 @@
 ---
 name: create-3d-building
-description: Build editable historical architecture with Blender CLI, including a plan-only massing study or a modular rounded corner with matched camera. Use in Claude Code or Codex for a repeatable 3D building from measured inputs.
+description: Build editable historical architecture with Blender CLI, including a plan-only massing study or a modular rounded corner with matched camera. Claude Opus 5.6 builds from measured inputs and Codex verifies the result.
 ---
 
 # Create a 3D building
+
+## Production roles
+
+**Codex creates all 2D work** including prototypes, concepts, reference art, storyboards, pose sheets, measured drawings and revisions. Codex directs and reviews. **Claude Opus 5.6 alone sculpts, models, rigs, animates and revises 3D assets through Blender CLI**, including generated geometry and the Blender scripts that build it. **Codex implements in Unreal Engine or Three.js**, including import, placement, scene integration, runtime materials, lighting, gameplay, optimization and tests.
+
+When 3D work is in scope, Codex uses the T3 provider catalog and `delegate_task` with the Claude provider and exact model `claude-opus-5-6`. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. The assigned Opus 5.6 builder works directly and returns the editable master, export and matched views. Codex sends asset defects back to that builder and fixes engine issues itself. If Opus 5.6 is unavailable, report the blocker and preserve the handoff. Never substitute another builder. A reference or review request alone does not authorize a build.
 
 > $create-3d-building Build this measured corner in Blender CLI and verify the saved mesh.
 

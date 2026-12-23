@@ -1,5 +1,9 @@
 # Game Making Skills
 
+## Production roles
+
+Codex directs, draws the 2D prototypes, art, storyboards and measured sheets, and reviews the result. Claude Opus 5.6 creates and revises 3D assets through Blender CLI. Codex handles implementation in Unreal Engine or Three.js, including world integration and runtime tests. Each skill carries this rule independently.
+
 Reusable skills for taking a game character from an idea to production. Each skill lives in its own folder and works independently.
 
 ## Historical reconstruction

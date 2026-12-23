@@ -1,4 +1,4 @@
 interface:
   display_name: "Create Character Reference"
-  short_description: "Create matched character views for 3D modeling and animation"
+  short_description: "Design characters, NPCs and creatures for 3D and animation"
   default_prompt: "Use $create-character-reference to turn my character description into a multi-angle reference pack for Blender and animation."

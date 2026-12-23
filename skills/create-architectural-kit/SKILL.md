@@ -5,6 +5,12 @@ description: Design reusable architectural modules and schedule their placement 
 
 # Create an architectural kit
 
+## Production roles
+
+**Codex creates all 2D work** including prototypes, concepts, reference art, storyboards, pose sheets, measured drawings and revisions. Codex directs and reviews. **Claude Opus 5.6 alone sculpts, models, rigs, animates and revises 3D assets through Blender CLI**, including generated geometry and the Blender scripts that build it. **Codex implements in Unreal Engine or Three.js**, including import, placement, scene integration, runtime materials, lighting, gameplay, optimization and tests.
+
+When 3D work is in scope, Codex uses the T3 provider catalog and `delegate_task` with the Claude provider and exact model `claude-opus-5-6`. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. The assigned Opus 5.6 builder works directly and returns the editable master, export and matched views. Codex sends asset defects back to that builder and fixes engine issues itself. If Opus 5.6 is unavailable, report the blocker and preserve the handoff. Never substitute another builder. A reference or review request alone does not authorize a build.
+
 > $create-architectural-kit Separate repeated bays from corner pieces and check that each run closes.
 
 Mark architectural repeats in the elevations. Group pieces only when silhouette, structure, width, height and attachment match. Keep terminations, curved pieces and later repairs separate. Preserve visibly irregular spacing.

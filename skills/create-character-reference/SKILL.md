@@ -1,9 +1,15 @@
 ---
 name: create-character-reference
-description: Create consistent, high-resolution character reference images from a description or supplied design for game art, 3D modeling, rigging and animation. Use for turnarounds, multi-angle portraits, costume and anatomy studies, expression sheets, and action poses. Ask for visual style when missing. Use a modeling skill for mesh or rig edits.
+description: Create consistent, high-resolution character reference images for players, NPCs, enemies and creatures from a description or supplied design. Use for game art, 3D modeling, rigging and animation. Use for turnarounds, multi-angle portraits, costume and anatomy studies, expression sheets, and action poses. Ask for visual style when missing. Use a modeling skill for mesh or rig edits.
 ---
 
 # Create Character Reference
+
+## Production roles
+
+**Codex creates all 2D work** including prototypes, concepts, reference art, storyboards, pose sheets, measured drawings and revisions. Codex directs and reviews. **Claude Opus 5.6 alone sculpts, models, rigs, animates and revises 3D assets through Blender CLI**, including generated geometry and the Blender scripts that build it. **Codex implements in Unreal Engine or Three.js**, including import, placement, scene integration, runtime materials, lighting, gameplay, optimization and tests.
+
+When 3D work is in scope, Codex uses the T3 provider catalog and `delegate_task` with the Claude provider and exact model `claude-opus-5-6`. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. The assigned Opus 5.6 builder works directly and returns the editable master, export and matched views. Codex sends asset defects back to that builder and fixes engine issues itself. If Opus 5.6 is unavailable, report the blocker and preserve the handoff. Never substitute another builder. A reference or review request alone does not authorize a build.
 
 Turn the user's character into a coordinated set of original images another artist or model can work from. A description after `$create-character-reference` is the brief. Work in the user's language. Keep the output separate from the skill installation.
 
@@ -14,6 +20,8 @@ Turn the user's character into a coordinated set of original images another arti
 - If the user says only “stylized” or “non-photorealistic”, ask which look they want. If the user delegates the choice, pick and state a concrete direction. If the character description is missing too, request both in the same message. Do not ask again once the direction is clear.
 
 ## Design one character
+
+Choose the same character workflow for the player, an ally, a bystander, a rival or a creature. A character can change allegiance without changing their face, costume or rig. Keep the neutral design reusable. If the character fights, add silhouettes at gameplay distance and poses for anticipation, contact and recovery. Show the supporting limbs, the player's opportunity to respond and any vulnerable marking. Skip these additions for a peaceful scene.
 
 1. Extract fixed facts, user-supplied sources and any approved images. Inspect supplied images first. Identify each as identity, style, construction or pose guidance. Keep these roles distinct.
 2. Use the current model's visual imagination to fill genuine gaps. Connect occupation and movement to silhouette, construction, wear and expression. Choose a few distinctive, repeatable traits. Preserve the requested age, proportions, palette, equipment and any asymmetry. Record what is invented. For historical briefs distinguish documented evidence from interpretation.
@@ -34,4 +42,4 @@ Use the host's native image generator with image references. In Codex with Astra
 
 Compare views side by side at full resolution. Check facial spacing, ear and nape silhouettes, sides of markings, garment seams, hands, load-bearing feet, props and contact points. For stylized designs check the shape language and proportions as closely as likeness. Separate neutral geometry guides from deformation examples.
 
-Deliver the actual images, offline review gallery, machine-readable manifest and short handoff. Include the exact prompts and reference lineage, visible discrepancies, scale assumptions and generator used. Validate files with the helper and review the images visually. For a standard human modeling handoff, verify with `--require-modeling` and inspect the remaining gaps. When Blender is available and a Blender handoff was requested, build and reopen the optional reference board. Never claim calibrated cameras, measured hidden anatomy, a rig or motion capture from generated stills. Stop at the reference stage unless the user asks to go further.
+Deliver the actual images, offline review gallery, machine-readable manifest and short handoff. Include the exact prompts and reference lineage, visible discrepancies, scale assumptions and generator used. Validate files with the helper and review the images visually. For a standard human modeling handoff, verify with `--require-modeling` and inspect the remaining gaps. When a Blender reference board is requested, assign its creation and reopening to Claude Opus 5.6 through Blender CLI. Never claim calibrated cameras, measured hidden anatomy, a rig or motion capture from generated stills. Stop at the reference stage unless the user asks to go further.

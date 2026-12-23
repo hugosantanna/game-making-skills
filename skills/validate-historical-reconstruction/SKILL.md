@@ -5,6 +5,12 @@ description: Audit historical scene reconstruction against plans, photo landmark
 
 # Validate a historical reconstruction
 
+## Production roles
+
+**Codex creates all 2D work** including prototypes, concepts, reference art, storyboards, pose sheets, measured drawings and revisions. Codex directs and reviews. **Claude Opus 5.6 alone sculpts, models, rigs, animates and revises 3D assets through Blender CLI**, including generated geometry and the Blender scripts that build it. **Codex implements in Unreal Engine or Three.js**, including import, placement, scene integration, runtime materials, lighting, gameplay, optimization and tests.
+
+When 3D work is in scope, Codex uses the T3 provider catalog and `delegate_task` with the Claude provider and exact model `claude-opus-5-6`. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. The assigned Opus 5.6 builder works directly and returns the editable master, export and matched views. Codex sends asset defects back to that builder and fixes engine issues itself. If Opus 5.6 is unavailable, report the blocker and preserve the handoff. Never substitute another builder. A reference or review request alone does not authorize a build.
+
 > $validate-historical-reconstruction Check this saved building against the original view and list what remains uncertain.
 
 Start with the scope, source dates, control selection and tolerances. Check dimensions, phase and orientation against the plan. For a plan-only model compare vertices, independent spans and sections after reopening. Report photo alignment as unavailable. Never substitute a generated view for a missing photograph.
