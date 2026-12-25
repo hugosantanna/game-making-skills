@@ -40,7 +40,7 @@ A farmer’s callused hands grip a hoe in one scene and a spear in the other. Th
 
 [![Edda looks from side to side in Unreal Engine](examples/edda-motion/head-turn.gif)](examples/edda-motion/README.md)
 
-[Create 3D Character](skills/create-3d-character/SKILL.md) turns the approved character views into a skinned model with an editable rig. For a rigged character, choose the animation step you need.
+[Create 3D Character](skills/create-3d-character/SKILL.md) turns the approved character views into a skinned model with an editable rig. For close-ups, its [head, eyelids and hair guide](skills/create-3d-character/references/face.md) starts from a head with working expressions, proves that the eyes close and judges the hair without the face. For a rigged character, choose the animation step you need.
 
 | Skill | Owner | Delivers |
 |---|---|---|

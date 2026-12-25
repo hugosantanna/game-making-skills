@@ -42,8 +42,10 @@ Check actual reach and ground contact during anticipation, impact and recovery. 
 
 For the optional adult biped helper read [the builder contract](references/builder.md). It checks and assembles an artist-authored fit for a particular pack. For other proportions, clothing, rigs or styles, write a dedicated builder and retain the same review checks.
 
+For a head seen up close, read [Head, eyelids and hair](references/face.md). It compares starting heads, including Google's GNM with its own eyes, teeth, tongue and expressions. It also has a check that proves the lids close on the final surface and one that shows the hair in plain grey over a bare head. Run the blink check whenever the character blinks, and the hair check before adding fine strands.
+
 ## Codex review before animation
 
-Compare the original and reopened model at matched scale in front, rear, profile and three-quarter views. Inspect a face close-up, fingers and a second lighting direction. Compare the clay silhouette separately. View the actual GLB in the target renderer. Check foot height, scale, normals, weights, skinning, missing textures and frame cost. Record findings by camera and feature. Correct conspicuous likeness, seam, hair, garment and deformation defects before presenting a showcase. Tests of file integrity or skeletal motion cannot establish visual quality.
+Compare the original and reopened model at matched scale in front, rear, profile and three-quarter views. Inspect a face close-up, fingers and a second lighting direction. Compare the clay silhouette separately. View the actual GLB in the target renderer. Check foot height, scale, normals, weights, skinning, missing textures and frame cost. Record findings by camera and feature. Correct conspicuous likeness, seam, hair, garment and deformation defects before presenting a showcase. Tests of file integrity or skeletal motion cannot establish visual quality. Where the helpers apply, open the clay blink pictures and the grey hair views as well as their reports.
 
 Deliver the matched images, source and export paths, actual builder, tested rig capabilities, limitations and remaining revisions. Respect any approval points in the user's workflow. Transfer the reviewed bind master and physical interaction dimensions to animate-reference for planning or animate-model for an already planned performance.

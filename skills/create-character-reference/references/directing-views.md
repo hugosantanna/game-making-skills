@@ -42,6 +42,20 @@ A high-angle prompt can return another front portrait with direct eye contact. N
 
 For an occluded region, request a targeted extra view such as a raised arm showing the sleeve gusset, a bare hand next to its glove, or an isolated bag and attachment. Add intermediate azimuths only where a silhouette remains ambiguous. Many near-duplicates can amplify identity drift.
 
+### Hair for a 3D artist
+
+Hair is hard to build from a portrait alone, because an attractive face draws the eye. When the hair will be modeled, add three studies drawn from the accepted head views.
+
+- **Hair alone.** The same front, side and back views with the face left as a flat grey shape. Keep the hairline, part, loose hairs and ears.
+- **Outline.** The outer shape in solid black against a plain background, including the gaps the light passes through.
+- **Flow.** The large locks as separate color areas, with an arrow from root to tip in each. Mark the part, the whorl and any braid or tie.
+
+Keep these studies out of the identity chain. They explain the approved hair and must not redesign it.
+
+### Parts used by more than one character
+
+A hairstyle, outfit, pair of shoes or pose can serve several characters. Record each as its own Source view on a plain background, with one item per image, a short description and its origin. Attach it with an explicit role, for example “Image 3 supplies the coat only. Ignore the person wearing it.” Check that the new character keeps their own face, body and height. Reuse only parts you made or may use, and carry the credit with them.
+
 ## Use image references deliberately
 
 A useful follow-up prompt identifies the function of each image, the single change, the constants and the visual test. Here is a working prompt.
