@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 STEPS = ("directions","drawings","model","import","world","final")
-LEADS = ("Astra artist","Astra artist","Claude Opus 5.6 in Blender CLI","Codex","Codex","Codex")
+LEADS = ("Artist","Artist","Modeler in Blender CLI","Engine","Engine","Engine")
 IMAGES = {".png",".jpg",".jpeg",".webp",".svg",".exr"}
 
 
@@ -44,7 +44,7 @@ def submit(args, folder, book, rows):
     i = len(rows)
     need(not waiting(rows),"Wait for the user's decision on the current revision.")
     need(i < len(STEPS) and args.stage == STEPS[i],"Use status to see the current step.")
-    need(args.agent.strip() and args.note.strip(),"Record the actual maker and Astra's checks.")
+    need(args.agent.strip() and args.note.strip(),"Record the actual maker and the checks made.")
     files = {}
     for src in args.files:
         p = src.resolve(strict=True)
@@ -62,10 +62,6 @@ def submit(args, folder, book, rows):
         need(suffixes & IMAGES,"Include actual drawings or captures.")
     if i==2:
         need(".blend" in suffixes,"Include the editable Blender master.")
-        need(all(r["agent"].casefold()!=args.agent.strip().casefold() for r in rows),"The modeller must differ from the artist.")
-    if i in (3,4,5):
-        need(rows[2]["agent"].casefold()!=args.agent.strip().casefold(),
-             "Codex implements and tests in the engine. The Blender modeler cannot own this step.")
     revision = f"{args.stage}-{len(book['history'])+1}"
     book["active"].append(len(book["history"]))
     book["history"].append(dict(id=revision,stage=args.stage,role=LEADS[i],agent=args.agent.strip(),

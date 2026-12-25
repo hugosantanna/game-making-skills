@@ -1,6 +1,6 @@
 ---
 name: create-3d-character
-description: Reproduce a character from a create-character-reference pack as an editable, textured, skinned Blender character. Use for likeness, anatomy, clothing, grooming, rigging, weights and GLB delivery. Claude Opus 5.6 builds through Blender CLI. Use animate-model for performances.
+description: Reproduce a character from a create-character-reference pack as an editable, textured, skinned Blender character. Use for likeness, anatomy, clothing, grooming, rigging, weights and GLB delivery. Builds through Blender CLI. Use animate-model for performances.
 ---
 
 # Create a 3D character
@@ -9,9 +9,9 @@ Preserve the chosen identity, proportions, age, materials, asymmetry and style. 
 
 ## Production roles
 
-**Codex creates all 2D work** including prototypes, concepts, reference art, storyboards, pose sheets, measured drawings and revisions. Codex directs and reviews. **Claude Opus 5.6 alone sculpts, models, rigs, animates and revises 3D assets through Blender CLI**, including generated geometry and the Blender scripts that build it. **Codex implements in Unreal Engine or Three.js**, including import, placement, scene integration, runtime materials, lighting, gameplay, optimization and tests.
+**The user decides who does each step.** Claude or Codex can do any of it: 2D references, storyboards and drawings, modeling, rigging and animation through Blender CLI, engine work in Unreal Engine or Three.js, and review. Follow the user's choice. If they name nobody, the agent they asked does the work itself. Never refuse or hand off a step because of an agent's name. Where this skill, its references or its generated files say Codex, Astra, Claude or Opus, read it as whoever the user chose for that step.
 
-When 3D work is in scope, Codex uses the T3 provider catalog and `delegate_task` with the Claude provider and exact model `claude-opus-5-6`. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. The assigned Opus 5.6 builder works directly and returns the editable master, export and matched views. Codex sends asset defects back to that builder and fixes engine issues itself. If Opus 5.6 is unavailable, report the blocker and preserve the handoff. Never substitute another builder. A reference or review request alone does not authorize a build.
+When the user asks for a handoff, use the agent and model they name. In T3 that is `delegate_task` with the matching provider and model from its catalog. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. If the chosen agent or a needed tool such as an image generator is unavailable, say so and ask. Never substitute another agent without asking. A reference or review request alone does not authorize a build.
 
 ## Prepare the handoff
 
@@ -23,7 +23,7 @@ Record the intended lens, viewing distance and most demanding performance before
 
 Reuse the approved character regardless of allegiance. Match nonhuman joint layout, stance, support limbs and attack reach to the actual drawings. Use the creature’s neutral views and footprint for fitting. The adult human preset only applies to human anatomy.
 
-For a compatible stalker, brute or skitter study, Claude Opus 5.6 can use the optional helpers below from this skill’s root. These are articulated prototypes. A finished character still needs fitted topology, deformation, materials and a reviewed rig.
+For a compatible stalker, brute or skitter study, use the optional helpers below from this skill’s root. These are articulated prototypes. A finished character still needs fitted topology, deformation, materials and a reviewed rig.
 
 ```sh
 blender -b --factory-startup --disable-autoexec --offline-mode --python-exit-code 1 -P scripts/creatures/blender_enemy.py -- ENCOUNTER/monster.json STUDY.blend --render STUDY.png
@@ -32,7 +32,7 @@ blender -b --factory-startup --disable-autoexec --offline-mode --python-exit-cod
 
 Check actual reach and ground contact during anticipation, impact and recovery. Send the approved rig, reference poses and timing to the animation skill.
 
-## Claude's modeling pass
+## Modeling pass
 
 1. Start with an appropriately licensed anatomical mesh or a custom sculpt. Keep provenance. Fit the skull, jaw, brow, nose, lips, ear height and silhouette to multiple views. Check an untextured head against profile, front and three-quarter references. Preserve eyelid thickness, eye depth and the mouth corners. Fit the body and hands to the same person.
 2. Build clothes around the body with real depth at collars, overlaps, closures, hems, pockets and soles. Check reach and bend clearance. Give hair a hairline, direction, density and silhouette at the actual presentation scale. Preserve characteristic marks. Use real geometry for features that affect silhouettes, contact or parallax.
@@ -44,7 +44,7 @@ For the optional adult biped helper read [the builder contract](references/build
 
 For a head seen up close, read [Head, eyelids and hair](references/face.md). It compares starting heads, including Google's GNM with its own eyes, teeth, tongue and expressions. It also has a check that proves the lids close on the final surface and one that shows the hair in plain grey over a bare head. Run the blink check whenever the character blinks, and the hair check before adding fine strands.
 
-## Codex review before animation
+## Review before animation
 
 Compare the original and reopened model at matched scale in front, rear, profile and three-quarter views. Inspect a face close-up, fingers and a second lighting direction. Compare the clay silhouette separately. View the actual GLB in the target renderer. Check foot height, scale, normals, weights, skinning, missing textures and frame cost. Record findings by camera and feature. Correct conspicuous likeness, seam, hair, garment and deformation defects before presenting a showcase. Tests of file integrity or skeletal motion cannot establish visual quality. Where the helpers apply, open the clay blink pictures and the grey hair views as well as their reports.
 

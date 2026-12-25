@@ -2,13 +2,24 @@
 
 ## Production roles
 
-Codex directs, draws the 2D prototypes, art, storyboards and measured sheets, and reviews the result. Claude Opus 5.6 creates and revises 3D assets through Blender CLI. Codex handles implementation in Unreal Engine or Three.js, including world integration and runtime tests. The separate review-art skill is a Codex-only critique.
+You decide who does each step. Every skill installs for both Claude and Codex, and either can draw, build in Blender, work in the engine or review. If you name nobody, the agent you ask does the work. The names in the examples below show who made them.
 
 Reusable skills for taking game characters, [props](#create-prop-reference) and places from an idea to production. Each skill lives in its own folder and works independently.
 
-**[Explore the 24 skills](Skill-Dictionary.html)** · [Try Edda’s performance](examples/edda-motion/README.md) · [Drag the lamp lid](examples/bronze-lamp-3d/README.md) · [Rebuild the Rio corner](examples/rio-1959/README.md)
+**[Explore the 25 skills](Skill-Dictionary.html)** · [Try Edda’s performance](examples/edda-motion/README.md) · [Drag the lamp lid](examples/bronze-lamp-3d/README.md) · [Rebuild the Rio corner](examples/rio-1959/README.md)
 
 Download the repository and open `Skill-Dictionary.html` locally to browse by subject and see the inputs, example prompts, outputs and review checks. The examples are separate from the installable skills.
+
+## Start here: Master Build
+
+Not sure which skill you need? [Master Build](skills/master-build/SKILL.md) asks **“What do you want to build today?”**, studies your project and picks the skills. You choose who does each step and at what effort. It prepares a project folder that Claude and Codex share, with one set of rules, the chosen skills, a start-up hook and a live `PROJECT-SCOPE.md`. It then draws a flowchart and starts the work, stopping only where you need to decide.
+
+```sh
+python install.py master-build --claude
+python install.py master-build
+```
+
+Install the other skills you want it to use as well. Start it with `/master-build` in Claude Code or `$master-build` in Codex.
 
 ## Create Character Reference
 

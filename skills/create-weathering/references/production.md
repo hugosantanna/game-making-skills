@@ -1,4 +1,6 @@
-# Astra → Claude → Astra
+# Direct → build → verify
+
+The user decides who directs, builds and verifies. Astra (Codex) and Claude below are example names for those three jobs. One agent may do them all.
 
 Each installation stands on its own. Use a writable job folder outside the skill. The scripts make local proposals. The director runs the production workflow in T3 and records actual decisions. For a planning-only request, stop at the requested output. A generated file, a tool exit code and a critic’s verdict cannot stand in for a decision.
 

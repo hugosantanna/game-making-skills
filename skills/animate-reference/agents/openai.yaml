@@ -1,4 +1,4 @@
 interface:
   display_name: "Animate Reference"
-  short_description: "Storyboard a character’s movement in 2D with Codex"
+  short_description: "Storyboard a character’s movement in 2D"
   default_prompt: "Use $animate-reference to storyboard Edda sitting down, with the support foot, seat height and contact moments marked."

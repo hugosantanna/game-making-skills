@@ -262,9 +262,7 @@ class Packages(unittest.TestCase):
             with self.assertRaises(ValueError):
                 submit("model","modeler",3,4)
             invoke("decide","drawings-2","--reply","drawing reply")
-            with self.assertRaises(ValueError):
-                submit("model","artist",3,4)
-            submit("model","modeler",3,4)
+            submit("model","artist",3,4)  # one agent may do every step
             with self.assertRaises(ValueError):
                 submit("import","director",5)
             Path(files[3]).write_text("modified",encoding="utf8")
@@ -276,9 +274,7 @@ class Packages(unittest.TestCase):
                 invoke("decide","model-3","--reply","old reply")
             invoke("decide","model-4","--reply","new reply")
             submit("import","director",5)
-            with self.assertRaises(ValueError):
-                submit("world","modeler",6)
-            submit("world","director",6)
+            submit("world","modeler",6)
             submit("final","director",7)
             invoke("status")
             book=json.loads((folder/"production.json").read_text(encoding="utf8"))

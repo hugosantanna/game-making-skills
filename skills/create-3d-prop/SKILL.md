@@ -1,17 +1,17 @@
 ---
 name: create-3d-prop
-description: Use Claude Code and the Blender CLI to turn the art and measurements from create-prop-reference into an editable 3D game prop. Use for mesh construction, real scale, materials, pivots, working states and matched render checks. For reference images alone use create-prop-reference. Leave character rigging and level import to their own workflows.
+description: Use the Blender CLI to turn the art and measurements from create-prop-reference into an editable 3D game prop. Use for mesh construction, real scale, materials, pivots, working states and matched render checks. For reference images alone use create-prop-reference. Leave character rigging and level import to their own workflows.
 ---
 
 # Create 3D Prop
 
 ## Production roles
 
-**Codex creates all 2D work** including prototypes, concepts, reference art, storyboards, pose sheets, measured drawings and revisions. Codex directs and reviews. **Claude Opus 5.6 alone sculpts, models, rigs, animates and revises 3D assets through Blender CLI**, including generated geometry and the Blender scripts that build it. **Codex implements in Unreal Engine or Three.js**, including import, placement, scene integration, runtime materials, lighting, gameplay, optimization and tests.
+**The user decides who does each step.** Claude or Codex can do any of it: 2D references, storyboards and drawings, modeling, rigging and animation through Blender CLI, engine work in Unreal Engine or Three.js, and review. Follow the user's choice. If they name nobody, the agent they asked does the work itself. Never refuse or hand off a step because of an agent's name. Where this skill, its references or its generated files say Codex, Astra, Claude or Opus, read it as whoever the user chose for that step.
 
-When 3D work is in scope, Codex uses the T3 provider catalog and `delegate_task` with the Claude provider and exact model `claude-opus-5-6`. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. The assigned Opus 5.6 builder works directly and returns the editable master, export and matched views. Codex sends asset defects back to that builder and fixes engine issues itself. If Opus 5.6 is unavailable, report the blocker and preserve the handoff. Never substitute another builder. A reference or review request alone does not authorize a build.
+When the user asks for a handoff, use the agent and model they name. In T3 that is `delegate_task` with the matching provider and model from its catalog. Send the skill, approved inputs, scale, cameras, output paths and acceptance checks. Confirm the executed model. If the chosen agent or a needed tool such as an image generator is unavailable, say so and ask. Never substitute another agent without asking. A reference or review request alone does not authorize a build.
 
-The Blender instructions below are for Claude Opus 5.6. Codex creates the art with `$create-prop-reference`. Claude builds the same object with **Blender CLI**. Treat the text after `/create-3d-prop` as the brief. Work in the user's language and follow the project’s asset conventions. The helper sets up cameras and checks a saved asset. Build, inspect and revise the actual geometry yourself.
+The art comes from `create-prop-reference`. Build the same object with **Blender CLI**. Treat the text after `/create-3d-prop` as the brief. Work in the user's language and follow the project’s asset conventions. The helper sets up cameras and checks a saved asset. Build, inspect and revise the actual geometry yourself.
 
 ## Receive the art
 

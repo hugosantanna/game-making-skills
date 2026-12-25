@@ -1,0 +1,4 @@
+interface:
+  display_name: "Master Build"
+  short_description: "Interview, pick the skills, draw the plan and start"
+  default_prompt: "Use $master-build to ask me what I want to build today, then plan it and start."

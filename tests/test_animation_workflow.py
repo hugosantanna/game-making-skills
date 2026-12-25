@@ -45,9 +45,9 @@ class AnimationWorkflow(unittest.TestCase):
 
     def test_three_standalone_roles(self):
         for skill, lead, path in [
-            ("animate-reference", "Codex owns this step", "storyboard.py"),
-            ("animate-model", "Claude Opus 5.6 owns this step in Blender CLI", "animate.py"),
-            ("animate-implement", "Codex owns this step", "viewer.py"),
+            ("animate-reference", "The user decides who does each step", "storyboard.py"),
+            ("animate-model", "The user decides who does each step", "animate.py"),
+            ("animate-implement", "The user decides who does each step", "viewer.py"),
         ]:
             root = SKILLS / skill
             self.assertIn(lead, (root/"SKILL.md").read_text(encoding="utf8"))

@@ -1,11 +1,11 @@
 ---
 name: review-art
-description: Review a building or prop against reference images, measured drawings, Blender renders or views from Unreal or Three.js. Use for visual feedback, scale checks, mechanical fit, comparisons and prioritized fixes. Codex performs the review directly.
+description: Review a building or prop against reference images, measured drawings, Blender renders or views from Unreal or Three.js. Use for visual feedback, scale checks, mechanical fit, comparisons and prioritized fixes. The agent you ask performs the review directly.
 ---
 
 # Review a building or prop
 
-**Codex only.** Inspect the supplied work and give the user a critique. Do not delegate, create or revise an asset, run Blender, import into an engine, start production, or request or record approval. A review ends with findings. Treat any subsequent request to fix them as a separate task.
+**The agent the user asked does the review.** Inspect the supplied work and give the user a critique. Do not delegate, create or revise an asset, run Blender, import into an engine, start production, or request or record approval. A review ends with findings. Treat any subsequent request to fix them as a separate task.
 
 ## Compare the actual work
 
@@ -13,7 +13,7 @@ description: Review a building or prop against reference images, measured drawin
 2. Compare matching views at comparable scale. Inspect silhouettes at the intended gameplay size, then inspect native-resolution details. Separate visible faults from uncertainty about the lens, lighting, pose or an unseen side. Distinguish a measured dimension from an estimate.
 3. For a **building**, check the footprint, façade rhythm, openings, floor heights, roofline, wall thickness, street contact, material scale and visibility at walking height. Compare corners from both approaches.
 4. For a **prop**, check the outline, thickness, support points, construction, material response and scale beside a hand or its surroundings. For moving parts compare closed, partly open and fully open views. Flag missing evidence of clearance, contact or pivot alignment.
-5. Compare source renders with engine captures when available. Report where a defect first appears. Name the exact view, region and revision. If Codex made the work, identify the review as a self-check.
+5. Compare source renders with engine captures when available. Report where a defect first appears. Name the exact view, region and revision. If you made the work, identify the review as a self-check.
 
 ## Give a useful verdict
 

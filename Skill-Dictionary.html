@@ -4,9 +4,17 @@
 <style>
 *{box-sizing:border-box}body{background:#f7f5ee;color:#252e2c;font:16px/1.45 system-ui,sans-serif;margin:auto;max-width:1120px;padding:clamp(14px,4vw,50px)}h1,h2{font:normal clamp(36px,6vw,68px)/1.1 Georgia,serif;margin:14px 0;letter-spacing:-.035em}h2{font-size:36px;color:var(--c);margin:38px 0 16px}p{max-width:78ch;margin:8px 0 14px}a{color:var(--c,#25595b);text-underline-offset:.2em}nav{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0}nav a{font-weight:600}input{font:inherit;padding:11px;background:white;width:min(100%,560px);border:1px solid #bbb6aa;border-radius:7px}section>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;align-items:start}details{background:white;border:1px solid #dedbd2;border-top:3px solid var(--c);border-radius:7px;padding:17px;break-inside:avoid}summary{cursor:pointer;font-size:18px;font-weight:600}summary span{display:block;margin:5px 0;color:var(--c);font:13px/1.4 monospace;overflow-wrap:anywhere}summary em{font-size:13px;color:#585e58;font-weight:450}dt{font-weight:600;color:var(--c);font-size:.87em;margin-top:10px}dd{margin:2px 0 7px}dl{margin:8px 0}a:focus-visible,summary:focus-visible{outline:2px solid var(--c)}small{letter-spacing:.13em;text-transform:uppercase}footer{margin:32px 0}
 </style>
-<header><small>Game Making Skills &nbsp; / &nbsp; 24 entries</small><h1>Skill dictionary</h1>
-<p>Choose the work you need. Each entry includes the inputs, an example request and a way to check the result. Codex prepares the art and handles engine integration. Claude Opus 5.6 builds and animates in Blender CLI.</p>
-<input type="search" placeholder="Search skills, inputs and outputs" aria-label="Find a skill"><nav><a href="#Building" style="--c:#88401e">Building</a><a href="#Character" style="--c:#6a4888">Character</a><a href="#Object" style="--c:#145a8f">Object</a><a href="#Living" style="--c:#176149">Living</a></nav></header><main>
+<header><small>Game Making Skills &nbsp; / &nbsp; 25 entries</small><h1>Skill dictionary</h1>
+<p>Choose the work you need. Each entry includes the inputs, an example request and a way to check the result. You decide whether Claude or Codex does each step. The names shown are suggestions.</p>
+<input type="search" placeholder="Search skills, inputs and outputs" aria-label="Find a skill"><nav><a href="#Start" style="--c:#7a2f3b">Start</a><a href="#Building" style="--c:#88401e">Building</a><a href="#Character" style="--c:#6a4888">Character</a><a href="#Object" style="--c:#145a8f">Object</a><a href="#Living" style="--c:#176149">Living</a></nav></header><main>
+<section id="Start" style="--c:#7a2f3b"><h2>Start</h2><div>
+<details id="master-build"><summary>Plan and run a whole build<span>master-build</span><em>Claude or Codex</em></summary>
+<p>Say what you want to build. It studies the project, picks the skills, asks who does each step and at what effort, prepares a folder that Claude and Codex share, draws a flowchart and starts.</p><dl><dt>Start with</dt><dd>An idea, and a project folder if you have one.</dd>
+<dt>Example request</dt><dd>I want a waiter who puts a coffee on the table.</dd>
+<dt>Delivers</dt><dd>Shared rules, skills and a live PROJECT-SCOPE.md, a flowchart that shows progress, then the finished work from each step.</dd>
+<dt>Check</dt><dd>Every step shows the agent and effort you chose. Work waits wherever the flowchart says “You decide”.</dd>
+</dl><a href="skills/master-build/SKILL.md">Read the skill</a></details>
+</div></section>
 <section id="Building" style="--c:#88401e"><h2>Building</h2><div>
 <details id="create-building-reference"><summary>Draw a building blueprint<span>create-building-reference</span><em>Codex</em></summary>
 <p>Give a modeler a measured plan and elevations showing how one building fits together.</p><dl><dt>Start with</dt><dd>Site coordinates, photographs, evidence notes and at least one useful scale reference.</dd>

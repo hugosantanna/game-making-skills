@@ -74,4 +74,4 @@ Keep the previous version, and show the reference, the old hair and the new hair
 
 ## 4. Work in rounds
 
-Claude Opus 5.6 builds and renders. Codex compares with the reference and returns a short list, each item naming the view, the feature and the size of the difference. Claude corrects and renders the same views again. Change one area at a time and number the rounds. Stop when a round brings no visible gain, and tell the user what is still different. A passing number never replaces looking at the picture.
+The builder models and renders. The reviewer, or the builder in a separate pass, compares with the reference and returns a short list, each item naming the view, the feature and the size of the difference. The builder corrects and renders the same views again. Change one area at a time and number the rounds. Stop when a round brings no visible gain, and tell the user what is still different. A passing number never replaces looking at the picture.
