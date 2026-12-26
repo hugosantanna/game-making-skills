@@ -37,6 +37,6 @@ The builder saves and reopens `model/Corner.blend`, checks actual wall vertices,
 
 ## Adapt to another building
 
-Copy the builder into the project. Replace the outline, opening assemblies, roof and surroundings to match the local construction system. Keep evidence and context separate. Check wall thicknesses, stairs and doors in section. Inspect clipped geometry, visible repetition, floating details and silhouettes from the street. Reopen each revision and remeasure identifiable vertices. Report proxy geometry and omissions. Collision, interiors, UVs and game export are separate deliverables.
+Copy the builder into the project. Replace the outline, opening assemblies, roof and surroundings to match the local construction system. Keep evidence and context separate. Check wall thicknesses, stairs and doors in section. Inspect clipped geometry, visible repetition, floating details and silhouettes from the street. Reopen each revision and remeasure identifiable vertices. Report proxy geometry and omissions. Collision, interiors, UVs and game export are separate deliverables. For image textures, use the surface guide in `create-historical-materials` when it is installed.
 
 Run the command with paths relative to this skill or use absolute paths. Keep inputs in your project and choose a fresh output path.

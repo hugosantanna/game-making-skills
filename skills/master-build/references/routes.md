@@ -18,6 +18,7 @@ Each line is the usual full order. Enter where the project already is and stop w
 | A new street or district | `create-city` → `create-street-life` + `create-weathering` |
 | A street that feels lived in | `create-street-life` |
 | Dirt, mud and wear on the ground | `create-weathering` |
+| Textures for a wall, floor, cloth or prop | `create-historical-materials` |
 | Old, damp or cracked walls | `create-building-decay` |
 | Rain that starts, stops and dries | `create-dynamic-weather` |
 | Something in the city looks broken | `urban-fabric` |

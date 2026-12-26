@@ -27,7 +27,7 @@ Run Blender as a **fresh background command** for setup, modeling, corrections, 
 - Write a per-asset Blender Python builder in the work folder and execute it with Blender’s `-P` flag. Keep it with the editable master. Follow [construction and review](references/construction.md). Block in proportions and negative spaces, compare a clay render against the most informative views, then resolve secondary forms, joinery and finish. Never use reference cards as the model.
 - Arrange parts by construction and motion. Keep pivots on the actual hinge, axle or grip. Check the motion between endpoints. Give surfaces thickness where it shows. Match edge treatment and material scale to the viewing distance. Preserve useful modifiers and editable parts. Keep any simplified export separate.
 - When a user wants to try a hinged part, follow [the interactive hinge test](references/hinge.md). Build the working joint in Blender first. Export its evaluated geometry and two poses, then test opening, reversing, holding halfway and closing with the body fixed.
-- Use the agreed dimensions and art direction. Avoid invented ornament or random noise that obscures the form. For a game-ready delivery, handle the requested budget, UVs, textures, collision and export convention. Reimport requested exports and inspect the result.
+- Use the agreed dimensions and art direction. Avoid invented ornament or random noise that obscures the form. For a game-ready delivery, handle the requested budget, UVs, textures, collision and export convention. Reimport requested exports and inspect the result. For image textures, use the surface guide in `create-historical-materials` when it is installed.
 
 ## Check and deliver
 
